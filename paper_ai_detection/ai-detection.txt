@@ -1,0 +1,79 @@
+ABSTRACT:
+- McNemar’s test demonstrates the superiority of tri-domain fusion over single-domain configurations (p < 0.001) and confirms predictive parity between Logistic Regression and Support Vector Machine (p = 1.0000).
+
+I. INTRODUCTION - Paragraf 1:
+- This accuracy gap stems from imbalanced training data distribution characteristics as well as visual feature representations that lack robustness against phenotypic variations and environmental illumination [5]. The limitations of conventional systems in handling such visual variations highlight the need for novel representation approaches that model race and gender interactions in an integrated manner.
+
+I. INTRODUCTION - Paragraf 2:
+- Consequently, classification performance degradation on these specific demographic intersections is often overlooked by conventional aggregate accuracy metric audits [9].
+- This intersectional classification modeling demands rich visual representations capable of separating decision boundaries between phenotypically overlapping subgroups [10].
+
+I. INTRODUCTION - Paragraf 3:
+- In the CNN era, prior research explored demographic feature extraction utilizing middle-face regions [11], as well as multi-scale multi-task frameworks for age and gender estimation [12]. In addition, deep CNN models were developed to enhance the accuracy of facial image-based ethnicity recognition [13].
+- Recent developments include the integration of parallel attention modules [16], as well as the utilization of ViTs for facial gender classification [17]. Furthermore, exploration of multi-axis transformer architectures has been proposed to enrich the diversity of hierarchical visual representation modeling [18].
+- Despite these rapid advancements, the literature review identifies several methodological challenges that still require integrated empirical investigation.
+
+I. INTRODUCTION - Paragraf 4:
+- Seluruh paragraf.
+
+I. INTRODUCTION - Paragraf 6:
+2. Establishment of an identity-leakage-free evaluation benchmark on the DemogPairs dataset and a comparative data leakage ablation study to quantify the effects of facial identity memorization.
+3. Paired inferential statistical significance evaluation validating the significant superiority of multi-domain representations over single-domain baselines, demonstrating predictive parity between the top-performing linear and non-linear models, and uncovering linear age feature complementarity versus non-linear asymptotic representation saturation.
+4. Presentation of a comprehensive computational efficiency profile encompassing ViT extraction time, training cost, inference latency, and memory footprint, realizing ultra-lightweight downstream classification heads for practical deployment.
+
+I. INTRODUCTION - Paragraf 7:
+The remainder of this article is organized as follows: Section II reviews the literature synthesis on facial demographic recognition and transformer architectures.
+
+II. RELATED WORKS - A. DEMOGRAPHIC FACE RECOGNITION:
+- Seluruhnya terdeteksi AI-generated.
+
+II. RELATED WORKS - B. VISION TRANSFORMERS IN FACE ANALYSIS - Paragraf 1:
+- with Q, K, an√d V representing the Query, Key, and Value matrices, and dk denoting the scaling factor. This attention mechanism has been effectively applied to facial gender classification [17], while MaxViT enriches the representational hierarchy through block and grid attention [18].
+
+II. RELATED WORKS - B. VISION TRANSFORMERS IN FACE ANALYSIS - Paragraf 2:
+- Seluruh paragraf.
+
+II. RELATED WORKS - C. MULTI-DOMAIN FEATURE FUSION - Paragraf 1:
+- Seluruh paragraf.
+
+II. RELATED WORKS - C. MULTI-DOMAIN FEATURE FUSION - Paragraf 2:
+- Considering the methodological limitations of prior studies, this study establishes its novelty through an integrated tri-domain fusion combining facial biometric representations, affective emotional expressions, and biological age from pretrained ViT models with frozen backbone weights. Distinct from prior literature that evaluated performance on image level random partitioning schemes susceptible to identity leakage, this framework is rigorously evaluated under a Strict Subject-Disjoint Partitioning protocol to ensure generalization validity on unseen subjects.
+
+III. MATERIALS AND METHODS:
+- These three 768-dimensional latent representations are unified through a direct concatenation fusion operation to form a 2,304-dimensional tri-domain joint representation vector. This fused vector is then fed into a chained modular processing pipeline optimized via 5-Fold StratifiedGroupKFold Grid Search Cross-Validation (GridSearchCV) at the isolated fold level to classify the six demographic subgroups objectively and without bias.
+
+III. MATERIALS AND METHODS - A. DATASET - Paragraf 1:
+- Seluruh paragraf.
+
+III. MATERIALS AND METHODS - A. DATASET - Paragraf 2:
+- To guarantee evaluation integrity and completely eliminate the risk of identity leakage (0% leakage), this study implements a Strict Subject-Disjoint Partitioning protocol. A total of 600 unique identities are deterministically partitioned into 480 training subjects (8,640 images) and 120 held-out test subjects (2,160 images). This stratified partitioning yields a balanced allocation of 80 training subjects and 20 test subjects per subgroup, as detailed in Table 1.
+
+III. MATERIALS AND METHODS - C. RANDOM FOREST - Paragraf 1:
+- The RF ensemble model aggregates predictions from a collection of independent decision trees to classify facial features based on the principles of bootstrap aggregating (bagging) and the random subspace method [30]. This approach reduces prediction variance by constructing B classification trees from random samples of the training data [31]. Each node split restricts feature selection to a random subset of size max_features ∈ {’sqrt’, ’log2’} to suppress inter-tree correlation [32].
+
+III. MATERIALS AND METHODS - H. EVALUATION METRICS - Paragraf 1:
+- Global Accuracy in (17) calculates the total ratio of correct predictions, whereas Macro Precision in (18), Macro Recall in (19), and Macro F1-Score in (20) are averaged without weights across the K = 6 subgroups to ensure evaluation parity.
+
+III. MATERIALS AND METHODS - H. EVALUATION METRICS - Paragraf 2:
+- The validation of comparative significance between models is evaluated through McNemar’s paired inferential hypothesis test with Edwards continuity correction in (21) [44]. The χ2 statistic is computed on a 2 × 2 contingency table based on discordant pairs, where b and c record differences in correct–incorrect classifications between models, reinforced by a two-sided binomial exact test.
+
+IV. RESULTS AND DISCUSSION - A. GLOBAL PERFORMANCE - Paragraf 1:
+- The empirical evaluation of the RF classifier across seven feature configuration schemes on the held-out test set under the Strict Subject-Disjoint protocol is summarized in Table 7. The experimental results demonstrate that the Tri-Domain configuration achieves the highest performance with an Accuracy of 85.00%, Precision of 85.06%, Recall of 85.00%, and F1-Score of 84.93%. This achievement outperforms the dual-domain Emotion ⊕ Face scheme (Accuracy of 84.86% and F1-Score of 84.79%) and exceeds the single-domain Face baseline of 84.03%.
+
+IV. RESULTS AND DISCUSSION - A. GLOBAL PERFORMANCE - Paragraf 3:
+- The linear weights of the model establish a stable multiclass separating hyperplane decision boundary via weighted regularization [50], where all configurations retain their full dimensionality without PCA reduction.
+
+IV. RESULTS AND DISCUSSION - A. GLOBAL PERFORMANCE - Paragraf 4:
+- Seluruh paragraf.
+
+IV. RESULTS AND DISCUSSION - A. GLOBAL PERFORMANCE - Paragraf 5:
+- A comparative synthesis across models in Table 7, Table 8, Table 9, and Table 10 confirms that the effectiveness of multi-domain representation fusion strongly depends on the classifier architecture. The linear LR and non-linear SVM models lead the global benchmark with competitive peak performance in the Tri-Domain configuration (Accuracy of 88.66% vs. 88.61%), differing marginally by only a single test image out of the 2,160 total samples.
+
+IV. RESULTS AND DISCUSSION - B. FEATURE ABLATION STUDY - Paragraf 1:
+- These results demonstrate that the 88.66% achievement by LR reflects the genuine demographic generalization bound.
+
+IV. RESULTS AND DISCUSSION - B. FEATURE ABLATION STUDY - Paragraf 2:
+- Paired inferential statistical testing was conducted across all 2,160 independent test samples using Edwards’ continuity-corrected McNemar test and the two-sided exact binomial test, as summarized in Table 14. This inferential analysis reveals four fundamental scientific interpretations concerning the dynamics of the multi-domain representation space. First, multi-domain representation superiority is convincingly confirmed over the single-domain Face baseline for both the LR classifier (χ2 = 19.69, p < 0.001) and the SVM classifier (χ2 = 20.96, p < 0.001), proving that cross-domain integration substantially enriches latent demographic features.
+
+IV. RESULTS AND DISCUSSION - B. FEATURE ABLATION STUDY - Paragraf 3:
+- In the linear LR model, integrating biological age representations on top of the Emotion and Face pair yields a complementary improvement of +1.21 pp from 87.45% to 88.66%. Conversely, the non-linear SVM classifier exhibits asymptotic saturation, where adding the age domain from the Emotion and Face combination (88.43%) to the tri-domain (88.61%) produces only a marginal gain of +0.18 pp.

@@ -46,9 +46,32 @@ terjemahkan paper_latex_id_v2 (Bahasa Indonesia) ke dalam paper_latex_en_v2 (Bah
 - delegasi ke subagent, satu file section satu subagent agar optimal, berikan instruksi yang jelas.
 lakukan dengan sangat amat teliti, jika ada yang ingin dikonfirmasi atau ditanyakan silahkan!
 
+tolong siapkan folder resubmission_upload/:
+1. copy paper_latex_en_v2, rename dan zip
+2. copy juga pdf dan rename sesuai judul
+3. copy juga highlighted
+4. jangan lupa file yg diperlukan seperti response letter dll
+5. jangan lupa ini diignore
+
 # ==============================================================================
 # DAFTAR RIWAYAT PROMPT (PROMPT TERBARU / AKTIF DI BAWAH INI):
 # ==============================================================================
+
+bagaimana jika begini saja:
+1. fokus hanya pada bagian yg terdeteksi.
+2. copy paper_latex_en_v2 ke paper_latex_en_v2_literal.
+3. translate ulang pada bagian yg terdeteksi. bisa delegasikan ke subagent untuk translate ulang.
+4. kemudian build ulang pdf nya.
+
+file "D:\Research\face-race-gender-classification-using-multi-domain-vit\paper_ai_detection\ai-detection.txt" merupakan paragraf-paragraf/kalimat-kalimat yg terdeteksi sebagai AI-generated. workflow saya adalah:
+1. mengerjakan paper_v2 (sekarang paper_v3 untuk membetulkan ai-generated nya).
+2. kemudian menyusun paper_latex_id_v2 (nanti jadinya paper_latex_en_v3).
+3. yg terakhir adalah baru menerjemahkannya ke dalam paper_latex_id_v2 (nantinya jadi paper_latex_en_v3).
+ketika saya mengerjakan paper-paper sebelumnya biasanya saya menerjemahkannya secara manual mengguakan google translate. tapi ketika menggunakan AI Agent hasilnya berbeda. apa yang harus dilakukan?
+
+tidak usah ada tabel pada paper_reviews_ieee/Response-to-Reviewers.md, jangan lupa update paper_reviews_ieee/Response-to-Reviewers_EN.md dan paper_reviews_ieee/Response-to-Reviewers_Access-2026-50857.docx. dan coba juga cek apakah Original Manuscript ID sudah benar atau belum.
+
+tolong audit ulang mengenai penyebutan halaman pada paper_reviews_ieee/Response-to-Reviewers.md apakah sudah sesuai dengan paper_latex_en_v2/access.pdf atau belum.
 
 coba cek paper_reviews_ieee/Response-to-Reviewers.md, apakah ieee access response letter wajib ada naskah yang telah diperbarui dengan sorotan kuning untuk menandai perubahan?
 
