@@ -1,0 +1,43 @@
+\section{Related Works}
+\label{sec:related_works}
+
+\subsection{Demographic Face Recognition}
+\label{sec:demographic_face_recognition}
+
+The development of facial demographic attribute analysis began from using local geometric descriptors and handcrafted features such as Local Binary Patterns and Gabor filters toward CNN-based deep representations. Local region-based approaches use the geometry of the middle face area to recognize ethnicity while reducing image background interference~\cite{ref11}. However, classical convolutional architectures still face robustness challenges against extreme lighting fluctuations and cross-race performance disparities known as the Other-Race Effect. Increasing network depth has been shown to expand the discriminative power of visual features in distinguishing heterogeneous populations~\cite{ref13}. Besides deepening layers, parallel feature-sharing mechanisms with visual attention modules were developed to capture correlations between facial attributes~\cite{ref16}. This strengthened the shift toward representations that are more adaptive to facial morphology diversity.
+
+After feature extraction, choosing the downstream classifier plays an important role in mapping latent representations to the demographic decision space. Conventional models usually rely on end-to-end SoftMax layers to produce class probabilities~\cite{ref11}, \cite{ref18}. However, nonlinear mappings such as Kernel Extreme Learning Machine (KELM) and SVM on frozen representations offer strong separation boundaries without updating backbone weights~\cite{ref13}, \cite{ref12}. The mathematical formula of the KELM decision function is modeled in \eqref{eq:1}:
+\begin{equation}
+f(\mathbf{x}) = \mathbf{h}(\mathbf{x})\boldsymbol{\beta} = \sum_{i=1}^M \beta_i K(\mathbf{x}, \mathbf{x}_i)
+\label{eq:1}
+\end{equation}
+where $\mathbf{h}(\mathbf{x})$ is the latent feature mapping vector, $\boldsymbol{\beta} = [\beta_1, \dots, \beta_M]^T$ represents the optimized weights, $K(\mathbf{x}, \mathbf{x}_i)$ is the nonlinear kernel function for support samples $\mathbf{x}_i$, and $M$ is the number of representation bases. This kernel mapping allows effective nonlinear decision boundary separation in high-dimensional spaces without repeated gradient descent optimization.
+
+\subsection{Vision Transformers in Face Analysis}
+\label{sec:vision_transformers_face}
+
+The application of ViT in facial biometrics introduces global modeling that overcomes the local inductive bias of CNNs~\cite{ref14}. The input image is partitioned into $N$ patches of resolution $P \times P$ with $C$ color channels, and subsequently projected into the latent dimension via the formulation in \eqref{eq:2}:
+\begin{equation}
+\mathbf{x}_p \in \mathbb{R}^{N \times (P^2 \cdot C)}, \quad \mathbf{z}_0 = [\mathbf{x}_{\text{class}}; \, \mathbf{x}_p^1\mathbf{E}; \dots; \, \mathbf{x}_p^N\mathbf{E}] + \mathbf{E}_{\text{pos}}
+\label{eq:2}
+\end{equation}
+where $N = HW/P^2$ denotes the number of patches, $P$ is the patch size, $C$ represents the color channels, $\mathbf{E} \in \mathbb{R}^{(P^2 \cdot C) \times D}$ is the projection matrix, $\mathbf{x}_{\text{class}}$ is the class token, and $\mathbf{E}_{\text{pos}}$ denotes the positional encoding. Global inter-patch spatial interactions are modeled through the MHSA mechanism according to \eqref{eq:3}:
+\begin{equation}
+\text{Attention}(\mathbf{Q}, \mathbf{K}, \mathbf{V}) = \text{softmax}\left(\frac{\mathbf{Q}\mathbf{K}^T}{\sqrt{d_k}}\right)\mathbf{V}
+\label{eq:3}
+\end{equation}
+where $\mathbf{Q}$, $\mathbf{K}$, and $\mathbf{V}$ represent the Query, Key, and Value matrices, and $\sqrt{d_k}$ is the scaling factor. This attention is applied effectively to facial gender classification~\cite{ref17}, while MaxViT expands the representation hierarchy through block and grid attention~\cite{ref18}.
+
+The global representation traits produced by transformer architectures have led to close study of demographic bias propagation in computer vision systems. Testing on a balanced data corpus provides controlled experimental conditions to compare performance gaps between subgroups without distortion from unequal class sample counts. Even when data distributions are equalized, that balance does not automatically remove social biases built into the model. Studies of latent representations show that transformer architectures can reproduce and multiply social biases that come from large-scale pre-training corpora~\cite{ref14}. To handle this imbalance, a generative view approach based on StyleGAN2 was used to increase phenotypic diversity across demographic groups~\cite{ref15}. Combining these methods shows that testing representation fairness and aligning data distributions are very important in designing modern facial biometric models.
+
+\subsection{Multi-Domain Feature Fusion}
+\label{sec:multidomain_feature_fusion}
+
+The limits of single-domain representations pushed the development of multi-task learning and cross-representation fusion. Multi-task learning has worked well to map age and gender estimation correlations together~\cite{ref12}, while representation-sharing schemes help extract several affective attributes at the same time~\cite{ref16}. Next, integrating ViT-based latent features showed the benefit of combining the biometric domain with emotional expression~\cite{ref19} and biological age~\cite{ref20}. This orthogonal multi-domain representation fusion is written using the direct sum operation in \eqref{eq:4}:
+\begin{equation}
+\mathbf{z}_{\text{fused}} = \mathbf{z}_{\text{face}} \oplus \mathbf{z}_{\text{emotion}} \oplus \mathbf{z}_{\text{age}} \in \mathbb{R}^{D_{\text{total}}}
+\label{eq:4}
+\end{equation}
+where the operator $\oplus$ means direct concatenation of equal-weight feature vectors from the biometric domain $\mathbf{z}_{\text{face}}$, affective expression $\mathbf{z}_{\text{emotion}}$, and biological age $\mathbf{z}_{\text{age}}$, with a combined dimension of $D_{\text{total}} = 2{,}304$. This integration combines static identity cues, dynamic expression changes, and natural aging patterns together.
+
+Given the methodological limits of earlier studies, this study sets its novelty through a unified tri-domain fusion that combines facial biometric representations, affective emotional expressions, and biological age from pre-trained ViT models with frozen backbone weights. Unlike earlier work that tested performance on random image-level splits with a risk of identity leakage, this framework is tested strictly under a Strict Subject-Disjoint Partitioning protocol to guarantee valid generalization on unseen subjects. Furthermore, the contributions of this study encompass a systematic exploration of seven feature representation ablation schemes across four classical machine learning classifier families, leakage-free fold-isolated preprocessing optimization, and a formal inferential characterization of the nonlinear representation saturation phenomenon versus linear complementarity.
