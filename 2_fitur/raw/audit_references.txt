@@ -1,0 +1,36 @@
+# Audit Daftar Pustaka JEEEMI (`references.txt`)
+
+Total sitasi diaudit: **86** (`[1]`–`[86]`).
+
+## 1. Sitasi Tidak Sesuai Kriteria Sumber JEEEMI (Wajib Ganti / Perbaiki Berat)
+
+| No. Sitasi | Nama Jurnal / Sumber | Alasan Tidak Sesuai Kriteria |
+| :--- | :--- | :--- |
+| [9] | (Tidak tercantum di teks; CrossRef: *Journal of Intelligent & Robotic Systems*) | Metadata tidak lengkap — nama jurnal (serta `vol. 110`, `no. 2`, dan nomor artikel `45`) hilang pada teks sitasi (DOI valid dan jurnal aslinya aktif terindeks Scopus Q1). |
+| [11] | *Proceedings of the ACM on Human-Computer Interaction* (`Proc. ACM Hum. Comput. Interact.`, `no. CSCW1`) | Termasuk publikasi *proceedings* / terafiliasi konferensi (*ACM CSCW*), meskipun terindeks Scopus dengan tipe *Journal* (ISSN 2573-0142). |
+| [17] | *Engineering, Technology and Applied Science Research* (ETASR) | Jurnal berstatus *discontinued* di Scopus per 7 Agustus 2026 (cakupan Scopus dihentikan setelah Vol. 16 Issue 2, 2026). |
+| [18] | *Journal of Information Engineering and Educational Technology* (JIEET) | Bukan jurnal terindeks Scopus (jurnal nasional terakreditasi SINTA 4, e-ISSN 2549-869X). |
+| [23] | (Tidak tercantum di teks; CrossRef: *Annual Review of Genomics and Human Genetics*) | Metadata tidak lengkap (nama jurnal, `vol. 23`, `no. 1`, dan `pp. 383–412` hilang pada teks sitasi) serta di Scopus/SCImago diklasifikasikan sebagai *Book Series* (bukan regular *Journal*). |
+| [37] | *IEEE Transactions on Visualization and Computer Graphics* (`vol. 29, no. 6`, 2023) | Meskipun TVCG aktif terindeks Scopus Q1, edisi `vol. 29, no. 6` (Juni 2023, `pp. 2888–2900`) merupakan *Special Section* hasil seleksi/presentasi konferensi *IEEE PacificVis 2023* (*Best Paper Honorable Mention*), sehingga berisiko melanggar larangan publikasi berbasis konferensi/simposium. Kurang juga `pp. 2888–2900`. |
+| [40] | *Journal of Computer and Communications* (SCIRP) | Bukan jurnal terindeks Scopus (ISSN 2327-5219 / 2327-5227 tidak terindeks aktif di Scopus maupun ScimagoJR). Kurang juga `pp. 49–59`. |
+| [66] | *Journal of Robotics and Control* (JRC) | DOI tidak valid / tidak teregistrasi di CrossRef dan DOI Handle System (HTTP 404 pada `10.18196/jrc.v5i5.22546`), serta kurang `pp. 1582–1598`, meskipun jurnal JRC aktif terindeks Scopus. |
+
+---
+
+## 2. Anomali, Ketidakakuratan, dan Ketidaklengkapan Metadata (Pada Jurnal Scopus Aktif)
+
+| No. Sitasi | Nama Jurnal / Sumber | Anomali / Ketidakakuratan / Ketidaklengkapan Metadata |
+| :--- | :--- | :--- |
+| [3] | *International Journal of Intelligent Systems* | Tidak mencantumkan nomor isu (`no. 1`) dan ID artikel (`7321175`) yang tercatat di CrossRef. |
+| [6] | *Therapeutic Advances in Ophthalmology* (`Ther. Adv. Ophthalmol.`) | Mencantumkan bulan rilis daring `Dec. 2024` (`published-online: 2024-12-04`), sedangkan `published-print` di CrossRef tercatat `2024-01`; ID artikel (`25158414241302871`) tidak dicantumkan. |
+| [20] | *ACM Computing Surveys* (`ACM Comput. Surv.`) | Mencantumkan tahun rilis daring `2024` (`published-online: 2024-12-23`), sedangkan edisi cetak `vol. 57, no. 4` di CrossRef tercatat `published-print: 2025-04-30`; kurang `pp. 1–39`. |
+| [22] | *IEEE Transactions on Affective Computing* (`IEEE Trans. Affect. Comput.`) | Masih menggunakan metadata Early Access (`2025` tanpa volume/isu/halaman); di CrossRef sudah terbit final sebagai `vol. 17, no. 1, pp. 784–800, Jan. 2026`. |
+| [24] | *JPRAS Open* | Tidak mencantumkan volume (`vol. 48`) dan halaman (`pp. 828–845`) yang sudah tersedia di CrossRef (`published-print: 2026-03`). |
+| [41] | *Technologies* (`Technologies (Basel).`) | Artefak tanda baca titik-koma ganda pada nama jurnal (`Technologies (Basel).,`) serta belum mencantumkan nomor artikel (`32`). |
+| [50] | *Facial Plastic Surgery & Aesthetic Medicine* (`Facial Plast. Surg. Aesthet. Med.`) | Tidak mencantumkan nomor suplemen (`no. S2` / CrossRef `2_suppl`) dan halaman (`pp. S24–S30` / CrossRef `24–30`). |
+| [51] | *Aesthetic Surgery Journal* (`Aesthet. Surg. J.`) | Bulan terbit salah: tertulis `Nov. 2026` (campuran bulan rilis daring `2025-11-03` dengan tahun terbit cetak `2026`), padahal edisi cetak `vol. 46, no. 4` terbit pada `2026-03-17` (edisi `Apr. 2026`); kurang `pp. 415–427`. |
+| [61] | *Mathematical Programming* (`Math. Program.`) | Masih menggunakan metadata Online First (`2024` tanpa volume/isu/halaman); di CrossRef sudah terbit final sebagai `vol. 217, no. 1–2, pp. 79–121, May 2026`. |
+| [70] | *Journal of Robotics and Control* (JRC) | **Urutan penulis salah/terbalik**: tertulis `C. K. Ha and T. A. Nguyen`, sedangkan di CrossRef dan OJS resmi JRC tertulis `Tuan Anh Nguyen` lalu `Chi Kien Ha` (`T. A. Nguyen and C. K. Ha`). String DOI juga memakai huruf kapital (`10.18196/JRC.V6I6.28539`). |
+| [76] | *PLOS ONE* (`PLoS One`) | Artefak ekspor Mendeley pada isu (`no. 8 August, 2021` menggabungkan angka isu dan nama bulan), kapitalisasi jurnal (`PLoS One` vs resmi `PLOS ONE`), serta kurang ID artikel (`e0255570`). |
+| [83] | *Remote Sensing* | Duplikasi teks metadata pada nama jurnal/volume/halaman (`Remote Sensing 2026, Vol. 18, Page 1711, vol. 18, no. 11, p. 1711, May 2026`) serta string DOI memakai huruf kapital (`10.3390/RS18111711`). |
+| Global (82 dari 86 sitasi) | Seluruh daftar pustaka kecuali `[19]`, `[25]`, `[70]`, `[83]` | Tidak mencantumkan nomor halaman (`pp.`) maupun nomor artikel (`Art. no.` / `p.`) meskipun tersedia lengkap pada metadata CrossRef (kecuali `[66]` yang DOI-nya 404). |
