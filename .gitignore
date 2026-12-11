@@ -138,6 +138,8 @@ experiment/code/images-*/
 *.tmp
 *.temp
 *.bak
+~$*
+backup/
 scratch/
 scratch_*
 
