@@ -1,0 +1,121 @@
+tkt 3 ok. ya, sesuaikan dengan template contoh.
+
+1. ketianya ricky. penelitian tesis magister. sumber dana bima, dan dana penelitiannya ganti dengan Rpxx.xxx.xxx. tkt akhir itu apa?
+2. judul: "Pendekatan Multi-Domain Semantic Fusion Berbasis Vision Transformer untuk Pengenalan Ras dan Gender Berdasarkan Citra Wajah".
+3. oh iya, anggotanya hanya Ricky, Yuni, dan Rezky.
+4. untuk bagian hasil, lakukan yg terbaik. untuk luaran penelitian gunakan kalimat umum (jurnal bereputasi terindeks scopus).
+5. tetap pertahankan, tapi jika sudah buat menjadi done.
+apakah ada yg ditanyakan lagi sebelum eksekusi?
+
+"D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\raw\Poster_edit.pptx" merupakan template atau contoh template poster dalam pptx. sekarang tolong buatkan paper berdasarkan "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\raw\Draft ID - JRC - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v2.0.docx". perhatikan:
+- komponen poster:
+  - Judul Penelitian
+  - Nama Perguruan Tinggi
+  - Skema
+  - Dana Penelitian
+  - Tim Peneliti yang terdiri dari Ketua dan Anggota
+  - Tahun Pelaksanaan Penelitian
+  - TKT Akhir
+  - Luaran
+  - Kata Kunci
+  - Ringkasan Penelitian
+  - Gambar/Foto/Ilustrasi hasil
+- untuk foto-foto anggota nya bisa dicari pada "D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\images".
+- daftar anggota:
+1. Rezky Arisanti Putri, S.Kom., M.Kom. ([ORCID: 0009-0000-8021-1833](https://orcid.org/0009-0000-8021-1833))  
+   Department of Informatics, Faculty of Informatics, Universitas Negeri Surabaya, Surabaya 60231, Indonesia
+2. Dr. Ir. Ricky Eka Putra, S.Kom., M.Kom. ([ORCID: 0000-0002-5515-7967](https://orcid.org/0000-0002-5515-7967))  
+   Department of Informatics, Faculty of Informatics, Universitas Negeri Surabaya, Surabaya 60231, Indonesia  
+   Corresponding Author Email: `rickyeka@unesa.ac.id`
+3. Dr. Yuni Yamasari, S.Kom., M.Kom. ([ORCID: 0000-0001-9719-3491](https://orcid.org/0000-0001-9719-3491))  
+   Department of Informatics, Faculty of Informatics, Universitas Negeri Surabaya, Surabaya 60231, Indonesia
+4. Rafy Aulia Akbar, S.Kom., M.Kom. ([ORCID: 0009-0003-6991-0694](https://orcid.org/0009-0003-6991-0694))  
+   Department of Informatics, Faculty of Informatics, Universitas Negeri Surabaya, Surabaya 60231, Indonesia
+5. Assoc. Prof. Dr. Shukor Sanim Mohd Fauzi ([ORCID: 0000-0003-4333-7853](https://orcid.org/0000-0003-4333-7853))  
+   School of Computing Sciences, College of Computing, Informatics and Mathematics, Universiti Teknologi MARA, Cawangan Perlis, Kampus Arau, 02600 Arau, Perlis, Malaysia  
+   Email: `shukorsanim@uitm.edu.my`
+- copy dulu contoh posternya ke "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\Poster 2 fitur.pptx", kemudian baru edit.
+- pertahankan format nya.
+apakah ada yg ditanyakan sebelum eksekusi?
+
+Audit dengan sangat teliti kesesuaian antara:
+- Draft: "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\raw\Draft ID - JRC - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v2.0.docx".
+- Format acuan: "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\raw\Laporan Kemajuan 2026 - Rezky.docx".
+- Laporan kemajuan: "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\Laporan Kemajuan 2026 2 fitur - Rezky.docx".
+Pada laporan penelitian sebelumnya masih digunakan 3 fitur, sedangkan penelitiannya diganti menjadi 2 fitur seperti pada Draft di atas.
+Cek poin berikut (jangan ubah file dulu, laporkan temuan dalam tabel + konfirmasi sebelum eksekusi):
+1. Bebas sisa 3 fitur lama.
+2. Angka & metrik cocok sel-per-sel dengan Draft (dataset, GridSearchCV, seluruh baris CV, seluruh sel Confusion Matrix, Ablation Study, metode pembanding, selisih poin persentase) dengan desimal koma.
+3. Sitasi & Daftar Pustaka selaras dengan klaim di Draft, urut kemunculan pertama [1]..[N], tanpa sitasi yatim/menggantung, dan DOI lengkap.
+4. Format & templat BIMA utuh (permStart/permEnd, tabel putih polos, spasi Normal, cek visual PDF per halaman).
+5. Tautan Ctrl + Klik pada Gambar, Tabel, dan sitasi [X] mengarah ke bookmark yang tepat dengan tampilan teks hitam normal.
+
+1. ya, sitasi seharusnya diselaraskan dengan draft. untuk md-vit untuk saat ini tetap cantumkan dulu.
+2. format seharusnya sesuai dengan format "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\raw\Laporan Kemajuan 2026 - Rezky.docx".
+3. menggunakan koma, karena laporannya untuk indonesia. kalau draft kan nantinya akan ditranslate ke bahasa inggris.
+4. dibuat normal saja agar rapih.
+ada lagi yg ingin dikonfirmasi?
+
+audit ulang mengenai laporan kemajuannya:
+- angka-angka seperti akurasi dll, apakah sudah sesuai dengan "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\raw\Draft ID - JRC - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v2.0.docx" atau belum.
+- audit juga sitasi-sitasi pada laporan kemajuan, apakah sudah sesuai dengan draft atau belum.
+- pertahankan format seperti format laporan kemajuan yg sebelumnya.
+- jika ada seperti gambar atau sitasi pada paragraf, ketika di ctrl + klik seharusnya mengarah ke yang sesuai.
+apakah ada yg ditanyakan sebelum eksekusi?
+
+coba pelajari:
+- "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\raw\Draft ID - JRC - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v2.0.docx"
+- "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\raw\Laporan Kemajuan 2026 - Rezky.docx" (ini yg telah diupload pada progress sebelumnya)
+pada laporan penelitian yg sebelumnya masih menggunakan 3 fitur. sedangkan penelitiannya diganti menjadi 2 fitur seperti yg ada pada "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\raw\Draft ID - JRC - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v2.0.docx".
+sekarang tolong buat "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\Laporan Kemajuan 2026 2 fitur - Rezky.docx". copy dulu laporan yg sebelumnya kemudian edit.
+
+coba cek "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\raw\references.txt".
+terdapat 86 referensi. tugasmu adalah audit satu per satu referensi tersebut. pada jurnal JEEEMI, referensinya wajib jurnal terindeks scopus.
+
+Audit daftar pustaka "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\raw\references.txt" dan verifikasi status indeksasi jurnalnya di database Scopus (cek melalui CrossRef, Scimago, atau sumber resmi penerbit).
+Tampilkan HANYA daftar sitasi yang bermasalah, yaitu:
+1. Bukan jurnal terindeks Scopus (misalnya jurnal nasional non-Scopus, preprint, atau prosiding konferensi).
+2. Jurnal yang berstatus *discontinued* di Scopus.
+3. Metadata tidak lengkap (nama jurnal hilang) atau DOI tidak valid.
+Format output dalam tabel ringkas:
+| No. Sitasi | Nama Jurnal | Status Indeksasi & Keterangan |
+perbaiki prompt di atas. pada jurnal JEEEMI, referensinya wajib jurnal terindeks scopus. jadi cukup daftar sitasi yg tiak sesuai kriteria. dan tulis ke dalam file.
+
+Microsoft Word
+Word found unreadable content in "Draft EN - JEEEMI - Cross-Domain Feature Fusion of Emotion...".
+Do you want to recover the contents of this document?
+If you trust the source of this document, click Yes.
+Yes | No
+ketika dibuka muncul seperti di atas.
+
+Jawaban no 1:
+1. Rezky Arisanti Putri, S.Kom., M.Kom. ([ORCID: 0009-0000-8021-1833](https://orcid.org/0009-0000-8021-1833))  
+   Department of Informatics, Faculty of Informatics, Universitas Negeri Surabaya, Surabaya 60231, Indonesia
+2. Dr. Ir. Ricky Eka Putra, S.Kom., M.Kom. ([ORCID: 0000-0002-5515-7967](https://orcid.org/0000-0002-5515-7967))  
+   Department of Informatics, Faculty of Informatics, Universitas Negeri Surabaya, Surabaya 60231, Indonesia  
+   Corresponding Author Email: `rickyeka@unesa.ac.id`
+3. Dr. Yuni Yamasari, S.Kom., M.Kom. ([ORCID: 0000-0001-9719-3491](https://orcid.org/0000-0001-9719-3491))  
+   Department of Informatics, Faculty of Informatics, Universitas Negeri Surabaya, Surabaya 60231, Indonesia
+4. Rafy Aulia Akbar, S.Kom., M.Kom. ([ORCID: 0009-0003-6991-0694](https://orcid.org/0009-0003-6991-0694))  
+   Department of Informatics, Faculty of Informatics, Universitas Negeri Surabaya, Surabaya 60231, Indonesia
+5. Assoc. Prof. Dr. Shukor Sanim Mohd Fauzi ([ORCID: 0000-0003-4333-7853](https://orcid.org/0000-0003-4333-7853))  
+   School of Computing Sciences, College of Computing, Informatics and Mathematics, Universiti Teknologi MARA, Cawangan Perlis, Kampus Arau, 02600 Arau, Perlis, Malaysia  
+   Email: `shukorsanim@uitm.edu.my`
+Corresponding author: Ricky Eka Putra
+![Rezky Arisanti Putri](images/author_rezky.jpg)
+**REZKY ARISANTI PUTRI** meraih gelar Sarjana Teknik Informatika pada tahun 2019 dengan peminatan bidang Kecerdasan Buatan (Artificial Intelligence) dan telah menuntaskan studi Magister Informatika di Universitas Negeri Surabaya (UNESA). Saat ini, beliau aktif berkiprah sebagai peneliti di Departemen Informatika, Fakultas Informatika, Universitas Negeri Surabaya. Beliau terlibat intensif dalam riset pengenalan atribut demografis wajah berbasis model transformer serta secara aktif mendiseminasikan kontribusi keilmuannya melalui publikasi pada forum konferensi internasional dan jurnal ilmiah bereputasi. Fokus dan minat penelitian beliau mencakup Computer Vision, Deep Learning, Vision Transformer, Facial Attribute Recognition, Natural Language Processing, Machine Learning, dan Algorithmic Fairness. Melalui kegiatan akademik dan eksplorasi riset yang konsisten, beliau terus memperdalam kompetensi keilmuan serta berkontribusi nyata dalam kemajuan teknologi komputasi cerdas.
+![Ricky Eka Putra](images/author_ricky.jpg)
+**RICKY EKA PUTRA** menyelesaikan studi Sarjana, Magister, dan Doktor di bidang Ilmu Komputer di Institut Teknologi Sepuluh Nopember (ITS) masing-masing pada tahun 2008, 2011, dan 2020, serta memperoleh gelar Profesi Insinyur pada tahun 2024. Saat ini, beliau bertugas sebagai dosen dan peneliti di Departemen Informatika, Fakultas Informatika, Universitas Negeri Surabaya. Beliau aktif berkiprah dalam pelaksanaan tridarma perguruan tinggi yang mencakup pengajaran bidang informatika, program pemberdayaan masyarakat, publikasi karya ilmiah pada berbagai jurnal bereputasi, diseminasi riset pada forum seminar ilmiah, serta perolehan Hak Kekayaan Intelektual (HKI). Fokus penelitian utama beliau diarahkan pada pengembangan model kecerdasan buatan terapan yang menjembatani kemajuan metode komputasi cerdas dengan penyelesaian tantangan berbasis data nyata. Bidang minat penelitian beliau meliputi Deep Learning, Computer Vision, Big Data Analytics, aplikasi digital dan user experience, psikologi klinis, intensi perilaku, healthcare informatics, metode statistika, serta pendidikan digital dan anak usia dini.
+![Yuni Yamasari](images/author_yuni.jpg)
+**YUNI YAMASARI** merupakan dosen dan peneliti di Departemen Informatika, Fakultas Informatika, Universitas Negeri Surabaya (UNESA) dengan landasan keilmuan yang kokoh di dunia akademik maupun praktis. Beliau menyelesaikan pendidikan Sarjana, Magister, hingga Doktor di Institut Teknologi Sepuluh Nopember (ITS), dengan kepakaran utama pada bidang Software Engineering dan Data Mining. Aktivitas tridarma beliau ditandai oleh keterlibatan aktif dalam pemberdayaan masyarakat, publikasi artikel ilmiah bereputasi, serta penulisan buku teks akademik. Beliau secara berkala mendiseminasikan temuan penelitiannya di berbagai forum ilmiah nasional maupun internasional dan telah memperoleh beberapa Hak Kekayaan Intelektual (HKI). Dedikasi akademik beliau diarahkan untuk mendorong perkembangan rekayasa perangkat lunak, analisis data komprehensif, dan bidang informatika terapan.
+![Rafy Aulia Akbar](images/author_rafy.jpg)
+**RAFY AULIA AKBAR** menyelesaikan pendidikan Sarjana Teknik Informatika pada tahun 2019 dan meraih gelar Magister Informatika di Universitas Negeri Surabaya dengan konsentrasi pada bidang Ilmu Komputer. Semasa studi, beliau berhasil menorehkan prestasi dengan menerima penghargaan Best Solution Award pada kompetisi regional ASEAN Vocational and Engineering Camp 2017 bertema "Toward School 4.0". Saat ini, beliau aktif mendedikasikan diri sebagai peneliti di Departemen Informatika, Fakultas Informatika, Universitas Negeri Surabaya. Fokus dan minat penelitian beliau terpusat pada domain Computer Vision, Medical Image Analysis, Multimodal Deep Learning, Natural Language Processing, serta arsitektur Vision Transformer, khususnya dalam pengembangan sistem pembangkitan laporan medis otomatis.
+![Shukor Sanim Mohd Fauzi](images/author_shukor.jpg)
+**SHUKOR SANIM MOHD FAUZI** merupakan Senior Lecturer pada Faculty of Computer and Mathematical Sciences, Universiti Teknologi MARA (UiTM), Malaysia. Ia memperoleh Diploma in Computer Science dan Bachelor of Science (Hons.) in Information Systems Engineering dari UiTM, kemudian melanjutkan studi magister di Centre for Advanced Software Engineering, Universiti Teknologi Malaysia, serta meraih gelar doktor (Ph.D.) di bidang Software Engineering dari University of New South Wales (UNSW), Australia. Bidang penelitiannya mencakup software engineering dan empirical software engineering, dengan perhatian khusus pada mining software repositories, social network analysis, socio-technical congruence, computer-supported collaborative work, serta analisis dan pengembangan proses perangkat lunak.
+Jawaban no 2: sesuaikan tapi jangan banyak merubah.
+Jawaban no 3: "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\raw\Draft EN - JRC - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v2.0.docx" itu sudah menggunakan mendeley.
+
+
+"D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\raw\Draft EN - JRC - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v2.0.docx" adalah file draft paper jurnal yg lama. nah rencananya mau diganti ke JEEEMI yg ada pada "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\Draft EN - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.0.docx". tolong bantu saya, perhatikan juga komentar yg ada pada template paper JEEEMI. ada yg ingin ditanyakan sebelum eksekusi?
+
+sekarang fokus pada folder 2_fitur.
