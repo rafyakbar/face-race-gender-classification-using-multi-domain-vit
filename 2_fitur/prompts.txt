@@ -1,3 +1,17 @@
+Judul: Pendekatan Multi-Domain Semantic Fusion Berbasis Vision Transformer untuk Pengenalan Ras dan Gender Berdasarkan Citra Wajah
+Ketua: Dr. Ir. Ricky Eka Putra, M.Kom.
+Angota 1: Dr. Yuni Yamasari, M.Kom.
+Anggota 2: Rezky Arisanti Putri, S.Kom.
+Nama Perguruan Tinggi: Universitas Negeri Surabaya
+Tahun Pelaksana: 2026
+
+fokus pada folder 2_fitur. pahami:
+- "D:\Rafy\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\document_common_Isian_Substansi_Proposal_Penelitian_Dasar_(PDP_Affirmasi_PDP_PPS)__e013dff8_Rezky_0501.docx"
+- "D:\Rafy\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\Draft ID - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.0.docx" (awal proposal 3 fitur, akhirnya dijadikan 2 fitur)
+- "D:\Rafy\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\video_profil\ketentuan.txt"
+- https://motion-graphic.yazidakbar.my.id/#katalog
+cocoknya pakai katalog/style yg mana? pilih salah satu saja!
+
 "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\raw\Draft ID - JRC - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v2.0.docx" adalah file draft paper jurnal yg lama. nah rencananya mau diganti ke JEEEMI yg ada pada "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\Draft ID - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.0.docx". tolong bantu saya, perhatikan:
 - komentar yg ada pada template paper JEEEMI.
 - paper JEEEMI menggunakan mendeley dan draft ID JRC sudah menggunakan mendeley. jadi hati-hati terkait ini.

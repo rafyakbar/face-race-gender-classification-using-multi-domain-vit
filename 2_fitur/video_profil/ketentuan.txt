@@ -1,0 +1,17 @@
+Informasi
+Ketentuan video hasil program penelitian sebagai berikut:
+
+1. Pada awal tayangan video harus memuat informasi-informasi sebagai berikut:
+   a. judul dan skema kegiatan penelitian;
+   b. nama ketua dan anggota disertai NIDN/NIDK;
+   c. nama perguruan tinggi;
+   d. nama mitra (jika ada);
+   e. tahun pelaksanaan.
+
+2. Video durasi maksimal 5 menit dengan ketentuan sebagai berikut:
+   a. mencantumkan logo Kemdiktisaintek (sebagai pemberi dana) dan logo perguruan tinggi;
+   b. video menampilkan narasi latar belakang, tujuan, kebaruan penelitian, dan hasil penelitian;
+   c. resolusi video minimal 720p dengan tipe video landscape (horizontal);
+   d. video dibuat semenarik mungkin.
+
+3. Video diunggah pada Google Drive/Youtube, kemudian cantumkan tautan video di dalam isian yang telah disediakan.

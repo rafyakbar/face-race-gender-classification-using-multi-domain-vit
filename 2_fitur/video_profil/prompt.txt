@@ -1,0 +1,176 @@
+Gunakan skill `bang-motion` dan wajib patuhi seluruh standar di `guide.txt`
+(rujukan tunggal SOP, aturan visual, narasi, audio, render, dan QA) serta
+ketentuan resmi di `ketentuan.txt` untuk memproduksi **Video Hasil Program
+Penelitian (Video Profil)** berikut.
+
+> **ATURAN EKSEKUSI BERTAHAP (WAJIB):**
+> 1. Kerjakan **FASE 1** terlebih dahulu: verifikasi kelengkapan metadata wajib
+>    pembuka (terutama **NIDN/NIDK** ketua/anggota dan status mitra), lalu
+>    susun naskah VO lengkap (`vo-script.md`) dan peta adegan/aset per babak.
+>    **KONFIRMASI** hasil Fase 1 ke user (khususnya jika ada `[ISI ...]` yang
+>    belum terisi) sebelum render final.
+> 2. Setelah data & naskah disetujui, lanjutkan **FASE 2** (audio VO,
+>    sinkronisasi `sync.json`, mixing) dan **FASE 3** (pembangunan `index.html`
+>    bergaya `Visual Journalism`, verifikasi frame kunci, render MP4, dan QA).
+
+================================================================================
+## 1. BRIEF PRODUKSI & DATA PENELITIAN TERVALIDASI
+================================================================================
+- **Direktori Kerja:** `D:\Rafy\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\video_profil\`
+- **Gaya Katalog Terpilih:** **`Visual Journalism`** (`@bang-motion` ·
+  *Bang Motion · Explainer*, starter `assets/starter-explainer-jurnalisme.html`).
+  *Ciri wajib:* kanvas hitam pekat (`#0B0B0D`) dengan *grain* tipis, kliping
+  foto & dokumen nyata bertanda sumber (`IBM Plex Mono`), sapuan stabilo kuning
+  (`#EAB308`), garis anotasi putus-putus & lingkaran bukti (`#DC2626`), rig
+  kamera `#world` investigatif (`into → settle → look → home` + *push-through*),
+  **bukan** slideshow/PPT.
+- **Spesifikasi Teknis Video:**
+  * Orientasi & Resolusi : **Landscape 16:9, `1920 × 1080 px`** (memenuhi syarat
+    minimal `720p` landscape pada `ketentuan.txt`)
+  * Durasi Target        : **`3:30 – 4:15 menit` (`210 – 255 detik`)** — wajib
+    **≤ 5 menit (≤ 300 detik)**
+  * Bahasa               : **Bahasa Indonesia**
+  * Format Output        : MP4 (H.264 `yuv420p`, `30/60 fps`, AAC Stereo `48 kHz`,
+    audio ternormalisasi `-14 LUFS`) siap unggah ke Google Drive / YouTube.
+
+### A. Metadata Wajib Tayangan Awal (`0:00 – 0:15`)
+*(Sesuai `ketentuan.txt` butir 1 & 2a — WAJIB tampil lengkap bersama logo
+Kemdiktisaintek dan logo UNESA pada kartu header terang yang kontras)*
+- **Judul Penelitian:**
+  `Pendekatan Multi-Domain Semantic Fusion Berbasis Vision Transformer untuk Pengenalan Ras dan Gender Berdasarkan Citra Wajah`
+- **Skema Kegiatan Penelitian:**
+  `Penelitian Dasar — Penelitian Pascasarjana (Penelitian Tesis Magister)` *(Sumber Dana: Kemdiktisaintek / BIMA)*
+- **Ketua Peneliti:** `Dr. Ir. Ricky Eka Putra, S.Kom., M.Kom.` — NIDN/NIDK: `[ISI NIDN/NIDK KETUA]`
+- **Anggota Peneliti:**
+  1. `Dr. Yuni Yamasari, S.Kom., M.Kom.` — NIDN/NIDK: `[ISI NIDN/NIDK ANGGOTA 1]`
+  2. `Rezky Arisanti Putri, S.Kom., M.Kom.` — NIM/NIDN/NIDK: `[ISI NIM/NIDN/NIDK ANGGOTA 2]`
+  *(Catatan: Jika anggota/kontributor lain seperti Rafy Aulia Akbar atau mitra
+  riset Assoc. Prof. Dr. Shukor Sanim Mohd Fauzi dari UiTM Malaysia juga ikut
+  dicantumkan sesuai kontrak resmi, konfirmasikan pada Fase 1.)*
+- **Nama Perguruan Tinggi:** `Universitas Negeri Surabaya (UNESA)`
+- **Nama Mitra:** `[ISI NAMA MITRA JIKA ADA / Tidak Ada]`
+- **Tahun Pelaksanaan:** `2026`
+- **Logo Wajib:** `Kemdiktisaintek` (pemberi dana) & `Universitas Negeri Surabaya`
+  *(Siapkan berkas PNG/SVG logo resmi di folder `assets/`; jika belum ada di
+  workspace, minta user atau ambil aset resmi yang terverifikasi.)*
+
+### B. Sumber Kebenaran Ilmiah & Angka Tervalidasi (`2_fitur/`)
+Gunakan HANYA angka dan fakta dari dokumen berikut (dilarang mencampur angka
+dari folder `3_fitur` lama):
+1. **Proposal Awal (Konteks & Latar Belakang):**
+   `../document_common_Isian_Substansi_Proposal_Penelitian_Dasar_(PDP_Affirmasi_PDP_PPS)__e013dff8_Rezky_0501.docx`
+   - Urgensi: keamanan privasi, forensik, diagnosis penyakit genetik berbasis
+     ras, mitigasi bias AI, dukungan SDGs 3 & 17, RIRN 2017–2045, Asta Cita.
+   - Target TKT: meningkat dari **TKT 1 → TKT 3**; luaran: jurnal bereputasi
+     internasional terindeks Scopus (*JEEEMI*).
+   - Konteks evolusi metode: proposal awal merancang 3 domain (`ViT-Face`,
+     `ViT-Age`, `ViT-Emotion`), kemudian dalam pelaksanaan disempurnakan dan
+     difokuskan menjadi **2 fitur lintas domain (`ViT-Emotion` + `ViT-Age`)**.
+2. **Realisasi Metode & Hasil Final (Sumber Angka Utama):**
+   `../Draft ID - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.0.docx`
+   & `../Laporan Kemajuan 2026 2 fitur - Rezky.docx` & `../Poster 2 fitur - Rezky.pptx`
+   - **Arsitektur 2 Fitur (Kebaruan):**
+     * Input citra wajah diubah ukuran menjadi `224 × 224` piksel (`196` patch
+       ukuran `16 × 16` piksel).
+     * Dua backbone ViT *pretrained* **frozen** (tanpa *fine-tuning* berat):
+       1. `ViT-Emotion` (`dima806/facial_emotions_image_detection`) → fitur
+          dinamis ekspresi & aktivasi otot wajah (`768` dimensi `[CLS]`).
+       2. `ViT-Age` (`dima806/facial_age_image_detection`) → fitur morfologis
+          struktural wajah yang stabil: tulang & tekstur kulit (`768` dimensi `[CLS]`).
+     * *Concatenation* menghasilkan vektor fusi **`1.536` dimensi**.
+     * Klasifikasi menggunakan **Support Vector Machine (SVM)** dengan optimasi
+       **Stratified 5-Fold Cross-Validation + GridSearchCV** atas **288
+       konfigurasi** pipeline (scaler, PCA, kernel `rbf`/`poly`/`linear`, `C`,
+       `gamma`, `degree`).
+     * Konfigurasi pemenang: **kernel RBF, `C = 10`, `gamma = scale`, tanpa PCA,
+       tanpa MinMaxScaler** (karena varians minor pada PCA ternyata menyimpan
+       mikrotekstur diskriminatif penting).
+   - **Dataset Benchmark (`DemogPairs`):**
+     * Total **`10.800` citra wajah**, seimbang pada **`6` kelas** (`1.800` citra
+       per kelas): `Asian_Females`, `Asian_Males`, `Black_Females`,
+       `Black_Males`, `White_Females`, `White_Males`.
+     * Pembagian *stratified split* `80:20` (`random_state = 42`): **`8.640`
+       data latih** (`1.440`/kelas) dan **`2.160` data uji** (`360`/kelas).
+   - **Hasil Evaluasi & Perbandingan:**
+     * Akurasi rata-rata 5-Fold CV: **`90,17%`** (rentang `89,41% – 90,97%`).
+     * Performa Data Uji (`2.160` citra): **Akurasi `92,08%`** (`1.989` prediksi
+       tepat, `171` salah / error `7,92%`), **Precision `92,10%`**, **Recall
+       `92,08%`**, **F1-Score `92,09%`**.
+     * **Studi Ablasi:** `ViT-Age` tunggal (`87,64%`) · `ViT-Emotion` tunggal
+       (`90,19%`) → **Fusi `Emotion + Age` (`92,08%`)**, naik **`+4,44`** poin
+       persentase atas Age dan **`+1,89`** poin persentase atas Emotion.
+     * **Perbandingan SOTA:** Mengungguli metode multidomain terdahulu
+       **`MD-ViT` (`89,07%`)** sebesar **`+3,01` poin persentase** secara
+       konsisten di seluruh metrik.
+     * **Analisis Kelas (Confusion Matrix):** Pemisahan tertinggi pada
+       `Black_Males` (F1 `95,12%`) dan `White_Males` (F1 `94,84%`); kelas lain
+       tetap mendekati/melampaui `90%` (`White_Females` F1 `91,88%`,
+       `Asian_Males` F1 `90,76%`, `Asian_Females` F1 `90,33%`, `Black_Females`
+       F1 `89,58%`).
+
+### C. Inventaris Aset Eksperimen Lokal (Wajib Dimanfaatkan)
+Salin/pakai gambar bukti nyata dari `../logbook/ss/` sesuai perannya:
+- `SS-02_Dataset_DemogPairs_dan_Sampel_Kelas.png` -> Sampel wajah 6 kelas DemogPairs
+- `SS-03_Analisis_Distribusi_Dataset_dan_Kebutuhan_Model.png` -> Keseimbangan distribusi 10.800 citra
+- `SS-04_Preprocessing_dan_Stratified_Split_80_20.png` -> Tahapan resize 224×224 & split 80:20
+- `SS-05_Ekstraksi_Fitur_ViT_Emotion_dan_Age.png` -> Ekstraksi fitur paralel 2 domain ViT
+- `SS-06_Integrasi_Fusi_1536D_dan_Alur_Metode.png` -> Alur fusi 1.536-D ke SVM
+- `SS-07_Training_GridSearchCV_SVM_288_Konfigurasi.png` -> Hasil pencarian 288 konfigurasi GridSearchCV
+- `SS-08_Evaluasi_Confusion_Matrix_92_08.png` -> Matriks konfusi data uji (92,08%)
+- `SS-09_Antarmuka_Sistem_Gradio_2_Fitur.png` -> Antarmuka sistem demo 2 fitur
+- `SS-10_Simulasi_Uji_Coba_Prediksi_Sistem.png` & `SS-10_Percobaan_1..6_*.png` -> Uji coba prediksi nyata sistem pada 6 kategori ras & gender
+
+================================================================================
+## 2. INSTRUKSI EKSEKUSI PER FASE
+================================================================================
+
+### FASE 1 — VERIFIKASI METADATA, NASKAH VO & RUNDOWN VISUAL
+1. Periksa bagian **Metadata Wajib Tayangan Awal**: apabila NIDN/NIDK, status
+   mitra, atau berkas logo Kemdiktisaintek & UNESA belum tersedia, daftar dengan
+   jelas poin apa saja yang perlu dilengkapi user.
+2. Susun naskah VO Bahasa Indonesia (`vo-script.md` & `audio_raw.srt`) sepanjang
+   **±450–560 kata** (±`3:30–4:15` menit bicara natural) terbagi dalam 5 babak
+   sesuai `guide.txt` Bagian 2:
+   - Babak 1: Identitas Resmi Pembuka + Hook Permasalahan
+   - Babak 2: Latar Belakang & Keterbatasan Metode Terdahulu
+   - Babak 3: Tujuan & Kebaruan (Penyempurnaan 3 Fitur → 2 Fitur Lintas Domain + 288 Konfigurasi SVM)
+   - Babak 4: Hasil Eksperimen DemogPairs (`92,08%`), Ablasi, Keunggulan `+3,01%` vs `MD-ViT`, & Demo Sistem Gradio
+   - Babak 5: Simpulan Dampak, TKT 3, Luaran Scopus (JEEEMI), & Ucapan Terima Kasih Kemdiktisaintek + UNESA
+3. Susun tabel **Storyboard / Rundown Babak** yang memetakan setiap segmen VO ke
+   elemen visual `Visual Journalism` (foto/kliping aset `SS-*`, vektor diagram
+   SVG, angka berjalan, *highlighter sweep*, dan pergerakan kamera `#world`).
+4. **Laporkan Fase 1 ke user dan minta konfirmasi** (terutama NIDN/NIDK, mitra,
+   logo, serta persetujuan naskah VO) sebelum melangkah ke produksi final.
+
+### FASE 2 — AUDIO VO, SINKRONISASI & MIXING
+1. Siapkan audio VO Bahasa Indonesia (dari rekaman user atau generate TTS
+   berkualitas natural seperti Google AI Studio `gemini-tts` / layanan pilihan)
+   -> simpan `audio_raw.wav`.
+2. Kalibrasi jeda antar kalimat/babak, ukur jeda dengan `scripts/vo-pauses.html`
+   atau `silencedetect`, lalu jalankan alignment timestamp kata/kalimat ->
+   simpan `audio_calibrated.wav` dan `sync.json`.
+3. Lakukan mixing `audio_calibrated.wav` + SFX dokumenter halus + *backsound*
+   ambient-teknologi non-intrusif sesuai `guide.txt` Bagian 5C (sidechain
+   ducking, pemisahan VO `+12 s/d +14 dB`, 2-pass `loudnorm` **`-14 LUFS`**) ->
+   simpan `audio_mixed.wav`.
+
+### FASE 3 — PRODUKSI `index.html`, RENDER MP4 & QA FINAL
+1. Salin dan bangun `index.html` dari `assets/starter-explainer-jurnalisme.html`
+   (`bang-motion`) dengan ukuran panggung **1920 × 1080 px (16:9)**:
+   - Terapkan palet `#0B0B0D` / `#F4F4F5` / `#EAB308` / `#71717A` / `#DC2626`
+     dan header kartu terang `#FAFAFA` khusus untuk lockup resmi logo
+     Kemdiktisaintek + UNESA di awal dan penutup.
+   - Bangun diagram alur 2-fitur ViT, grafik ablasi (`87,64%` · `90,19%` ·
+     `92,08%`), dan perbandingan `MD-ViT` (`89,07%`) vs `Ours` (`92,08%`)
+     sebagai SVG animatif tajam; tampilkan tangkapan layar `SS-02` s/d `SS-10`
+     sebagai kliping bukti bertanda sumber (`IBM Plex Mono`).
+   - Ikat seluruh timeline animasi, angka berjalan, dan sapuan stabilo secara
+     deterministik (`tl.time()`) ke timestamp `sync.json`.
+   - Patuhi penuh hukum anti-PPT di `bang-motion` & `guide.txt` Bagian 3.
+2. Render `index.html?clean=1` frame-by-frame + mux `audio_mixed.wav` menjadi:
+   `result_video_profil_2_fitur_<YYYY-MM-DD-HH-MM>.mp4`
+   (`1920 × 1080 px`, H.264 `yuv420p`, AAC `48 kHz` Stereo, durasi `≤ 5 menit`).
+3. Ambil screenshot verifikasi di detik-detik kunci (opening identitas, alur
+   fusi 2 fitur, grafik hasil `92,08%`, demo Gradio, closing logo) untuk
+   memastikan nol teks terpotong, nol elemen bertabrakan, dan seluruh checklist
+   `guide.txt` Bagian 7 lolos 100%.

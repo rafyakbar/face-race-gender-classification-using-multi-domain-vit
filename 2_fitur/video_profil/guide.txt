@@ -1,0 +1,302 @@
+================================================================================
+PLAYBOOK & STANDAR PRODUKSI VIDEO HASIL PROGRAM PENELITIAN (KEMDIKTISAINTEK)
+Gaya Visual : Visual Journalism (@bang-motion · starter-explainer-jurnalisme)
+Format      : Landscape Horizontal 16:9 (1920×1080 / min 720p) · Durasi ≤ 5 Menit
+================================================================================
+Catatan: File ini adalah rujukan tunggal SOP, aturan visual, struktur narasi,
+audio, render, dan QA untuk memproduksi video profil/hasil penelitian berbasis
+dokumen proposal, naskah artikel ilmiah, dan logbook eksperimen.
+
+ALUR KERJA BERTAHAP (WAJIB):
+- FASE 1 (Verifikasi Metadata, Riset Naskah & Storyboard): Validasi kelengkapan
+  identitas resmi pembuka (terutama NIDN/NIDK & mitra), kunci angka hasil dari
+  dokumen riset tervalidasi, lalu susun naskah VO + rencana visual per babak
+  untuk disetujui user sebelum tahap audio & animasi.
+- FASE 2 (Audio VO, Sinkronisasi & Mixing): Siapkan audio VO Bahasa Indonesia
+  (rekaman user atau TTS yang disetujui), lakukan forced-alignment / deteksi
+  jeda untuk menghasilkan `sync.json`, dan mixing dengan SFX + backsound.
+- FASE 3 (Produksi `index.html`, Render MP4 & QA Final): Bangun motion graphic
+  berbasis starter `Visual Journalism`, verifikasi frame kunci, render MP4
+  landscape ≥ 720p berdurasi ≤ 5 menit, dan lolos seluruh Checklist QA Bagian 7.
+
+--------------------------------------------------------------------------------
+1. KEPATUHAN WAJIB KETENTUAN PELAPORAN (OPENING & IDENTITAS RESMI)
+--------------------------------------------------------------------------------
+Berdasarkan ketentuan video hasil program penelitian (`ketentuan.txt` /
+`ketentuan.jpeg`), seluruh poin di bawah bersifat MUTLAK dan tidak boleh
+terlewat:
+
+A. Informasi Wajib pada Awal Tayangan (0:00 – ±0:15):
+   1. Judul penelitian dan skema kegiatan penelitian (secara lengkap dan resmi).
+   2. Nama ketua peneliti dan seluruh anggota peneliti disertai **NIDN/NIDK**
+      (atau keterangan resmi sesuai kontrak/tim jika ada anggota mahasiswa).
+   3. Nama perguruan tinggi pengusul (`Universitas Negeri Surabaya`).
+   4. Nama mitra (jika ada; jika tidak ada, sesuaikan dengan isian resmi).
+   5. Tahun pelaksanaan penelitian (`2026`).
+   *Catatan keras:* Jika data NIDN/NIDK belum tersedia di folder dokumen, WAJIB
+   minta/konfirmasi kepada user pada Fase 1 — **DILARANG** mengarang nomor NIDN/NIDK.
+
+B. Ketentuan Umum Tayangan & Logo:
+   1. Durasi video **maksimal 5 menit (≤ 300 detik)** — target ideal agar padat,
+      menarik, dan tidak bertele-tele adalah **3:00 – 4:15 menit (180 – 255 dtk)**.
+   2. Mencantumkan **logo Kemdiktisaintek** (sebagai pemberi dana) dan **logo
+      perguruan tinggi (UNESA)** secara jelas pada awal tayangan (dan dapat
+      ditampilkan kembali pada kartu penutup ucapan terima kasih).
+      - Karena latar `Visual Journalism` berwarna hitam pekat (`#0B0B0D`),
+        letakkan logo Kemdiktisaintek dan logo UNESA di atas **pita/kartu header
+        putih bersih (`#FAFAFA`)** atau lencana terang beresolusi tinggi agar
+        seluruh teks dan detail lambang resmi terbaca tajam 100%.
+   3. Narasi video WAJIB mencakup 4 pilar utama:
+      - **Latar Belakang** (permasalahan, kesenjangan riset, urgensi)
+      - **Tujuan** (sasaran metode/teknologi dan target TKT/luaran)
+      - **Kebaruan Penelitian** (inovasi pendekatan dibanding studi terdahulu)
+      - **Hasil Penelitian** (dataset, eksperimen, metrik uji, ablasi, SOTA, demo)
+   4. Resolusi minimal **720p (`1280 × 720 px`)** bertipe **landscape (horizontal
+      16:9)**. Standar produksi direkomendasikan **Full HD `1920 × 1080 px`**
+      (MP4 H.264 `yuv420p`, `30` atau `60 fps`, AAC Stereo `48 kHz`) agar tajam
+      di YouTube maupun Google Drive tanpa artefak kompresi pada teks/tabel.
+
+--------------------------------------------------------------------------------
+2. STRUKTUR NARASI & KURVA RETENSI (5 BABAK · TARGET 3:00 – 4:15 MENIT)
+--------------------------------------------------------------------------------
+Video hasil penelitian harus terasa seperti dokumenter sains/investigasi teknis
+yang menarik ("video dibuat semenarik mungkin"), bukan presentasi PowerPoint
+yang dibacakan:
+
+1. BABAK 1 — OPENING RESMI & HOOK MASALAH (±0:00 – 0:25)
+   - 0:00–0:14: Kartu Identitas Resmi (Logo Kemdiktisaintek + UNESA, judul,
+     skema, ketua & anggota + NIDN/NIDK, perguruan tinggi, mitra, tahun 2026)
+     dengan animasi editorial rapi dan ringkas (maksimal 2 level hirarki per
+     fokus pandangan, tetap terbaca jelas tanpa terasa kaku).
+   - 0:14–0:25: Lempar inti masalah secara visual dan tajam (mengapa pengenalan
+     ras & gender berbasis wajah masih rentan bias dan gagal saat ekspresi,
+     pencahayaan, atau usia berubah).
+
+2. BABAK 2 — LATAR BELAKANG & URGENSI (±0:25 – 1:05)
+   - Konteks aplikasi nyata: keamanan, forensik, diagnosis medis genetik
+     berbasis etnis, hingga *Human-Robot Interaction* (HRI), serta keselarasan
+     strategis (SDGs 3 & 17, RIRN 2017–2045, Asta Cita).
+   - Keterbatasan metode lama (CNN lokal seperti ResNet/VGG vs kebutuhan
+     konteks spasial global; bias dataset tidak seimbang; kelemahan fitur
+     domain tunggal).
+
+3. BABAK 3 — TUJUAN & KEBARUAN PENELITIAN (±1:05 – 2:10)
+   - Jelaskan tujuan riset secara lugas (membangun representasi wajah yang
+     kaya, *robust*, hemat komputasi tanpa *fine-tuning* penuh, mendukung TKT 1→3
+     dan luaran publikasi jurnal bereputasi internasional terindeks Scopus).
+   - Sorot **kebaruan utama & evolusi arsitektur (dari rancangan 3 fitur ke
+     implementasi 2 fitur lintas domain yang lebih terfokus)**:
+     * Mengapa beralih/memfokuskan pada 2 domain komplementer: **ViT-Emotion**
+       (dinamika ekspresi & otot wajah, 768-D) + **ViT-Age** (morfologi
+       struktural wajah stabil: tulang & tekstur kulit, 768-D).
+     * Bagaimana citra `224×224` dipecah menjadi `196` patch (`16×16`) melalui
+       *self-attention* global ViT *frozen* (tanpa *fine-tuning*), digabung via
+       *concatenation* menjadi vektor **1,536-D**, lalu diklasifikasikan dengan
+       **SVM** yang dioptimasi sistematis pada **288 konfigurasi**
+       (*Stratified 5-Fold CV GridSearchCV*) hingga menemukan konfigurasi
+       terbaik (**kernel RBF, `C=10`, `gamma=scale`, tanpa PCA & tanpa
+       MinMaxScaler**).
+
+4. BABAK 4 — HASIL PENELITIAN, ABLASI & DEMO SISTEM (±2:10 – 3:35)
+   - Dataset **DemogPairs** (`10,800` citra wajah seimbang pada 6 kelas @ `1,800`
+     citra; split stratified `80:20` = `8,640` latih / `2,160` uji).
+   - Performa utama: 5-Fold CV **90,17%**, Akurasi Uji **92,08%** (`1,989`
+     benar / `171` salah dari `2,160`), Precision **92,10%**, Recall **92,08%**,
+     F1-score **92,09%**.
+   - **Studi Ablasi:** Bandingkan visual Age tunggal (`87,64%`) & Emotion
+     tunggal (`90,19%`) vs Fusi Emotion + Age (`92,08%`).
+   - **Perbandingan SOTA:** Keunggulan **+3,01 poin persentase** atas `MD-ViT`
+     (`89,07%`) secara konsisten di seluruh metrik, plus cuplikan *Confusion
+     Matrix* & simulasi antarmuka sistem (Gradio 2 fitur).
+
+5. BABAK 5 — KESIMPULAN, LUARAN & PENUTUP (±3:35 – 4:05)
+   - Rangkuman dampak ilmiah & praktis (TKT 3 tercapai, efisiensi komputasi
+     untuk edge/HRI/surveillance/healthcare, kesiapan naskah Scopus *JEEEMI*).
+   - Kartu ucapan terima kasih resmi kepada **Kemdiktisaintek (Direktorat
+     Penelitian dan Pengabdian kepada Masyarakat / BIMA)** dan **Universitas
+     Negeri Surabaya (UNESA)** beserta logo kedua institusi.
+
+--------------------------------------------------------------------------------
+3. IDENTITAS GAYA `VISUAL JOURNALISM` & ATURAN ANTI-PPT (`@bang-motion`)
+--------------------------------------------------------------------------------
+Wajib dimulai dari arsitektur `assets/starter-explainer-jurnalisme.html` pada
+skill `bang-motion` (bukan dari nol dan bukan dari starter opener):
+
+A. Palet Warna Resmi `Visual Journalism`:
+   - Kanvas Utama        : `#0B0B0D` (hitam pekat bertekstur *film grain* halus)
+   - Teks Utama / Judul  : `#F4F4F5` (putih terang kontras tinggi)
+   - Aksen Stabilo Utama : `#EAB308` (kuning keemasan untuk *highlighter sweep*
+     & garis label sumber `.tag`)
+   - Aksen Sekunder      : `#71717A` (abu teknis untuk anotasi, grid, metadata)
+   - Aksen Peringatan    : `#DC2626` (merah editorial untuk lingkaran bukti,
+     kesalahan/bias, stempel, dan garis fokus)
+   - Kartu Terang Khusus : `#FAFAFA` (khusus lockup logo resmi Kemdiktisaintek
+     & UNESA di opening/closing serta kartu dokumen/grafik putih bila diperlukan)
+
+B. Tipografi Editorial (`1920 × 1080` Landscape):
+   - Display / Judul Besar : `Barlow Condensed` (Bold/ExtraBold, ≥ `72–120 px`)
+   - Kicker, Sumber, Angka : `IBM Plex Mono` (`24–32 px`, `tabular-nums` untuk
+     angka statistik berjalan)
+   - Teks Narasi / Tabel   : `Plus Jakarta Sans` (`30–40 px` agar terbaca
+     nyaman bahkan jika ditonton pada resolusi minimum `720p`)
+   - *Aturan keterbacaan:* Tidak ada teks penting di bawah `22 px` pada kanvas
+     `1920×1080`. Jika informasi terlalu padat, pecah ke beat berikutnya —
+     **dilarang** mengecilkan font menjadi kecil dan bertumpuk seperti slide.
+
+C. Bahasa Kamera, Transisi & Koreografi Adegan (Anti-PPT):
+   - **Larangan Slide Deck:** Dilarang menyusun `<section>` yang hanya
+     berganti dengan `opacity`/`autoAlpha` fade. Seluruh dunia visual berada di
+     dalam rig `#world` kontinu (`x`, `y`, `scale`/`z`).
+   - **Pola Kamera Kolase Investigatif:**
+     * Setiap sub-topik berpola `into` (close-up bukti pertama) → `look` (geser
+       kamera ke bukti/diagram pendamping) → `home` (zoom-out penuh agar
+       komposisi utuh terlihat) → teks kalimat & animasi stabilo muncul **setelah**
+       `home` selesai (`≥ 0,1 dtk`).
+     * Transisi antar babak memakai **push-through** (`power2.in` → `power3.out`)
+       atau **whip-pan** di ruang `#world` yang sama, bukan fade-in/out antar slide.
+   - **Prinsip 3–5 Elemen per Adegan (Akresi per Frasa VO):**
+     Setiap frasa VO menambah 1 elemen nyata (foto kliping → kotak anotasi →
+     diagram/grafik → angka statistik → highlight stabilo). Elemen foto nyata
+     memakai `.photo` dengan gerak Ken Burns lembut (`1.0 → 1.12`) + label
+     sumber mono di pojok kiri-bawah.
+   - **Teknik Animasi Khas `Visual Journalism`:**
+     * *Highlighter Sweep (`hl`):* `<i>` di belakang kata kunci memanjang
+       `scaleX: 0 → 1` tepat saat VO mengucapkan kata kunci tersebut.
+     * *Garis Putus-Putus SVG (`drawDash`):* Gunakan `clip-path: inset()` (bukan
+       `stroke-dashoffset` yang membuat garis putus-putus "berjalan").
+     * *Lingkaran / Anotasi Tangan (`draw`):* Sembunyikan (`opacity: 0`) hingga
+       detik mulai agar titik `linecap` tidak bocor lebih awal.
+     * *Angka Statistik Berjalan:* Tween deterministik terikat `tl.time()` untuk
+       angka seperti `10.800`, `1.536`, `288`, `87,64% → 90,19% → 92,08%`, `+3,01%`.
+   - **Deterministik Penuh (`tl.time()`):** Dilarang membaca jam sistem atau
+     `Math.random()` saat animasi berjalan agar rendering frame-by-frame
+     menghasilkan video MP4 yang 100% identik dan presisi.
+
+--------------------------------------------------------------------------------
+4. ATURAN PENYAJIAN DATA ILMIAH & PEMANFAATAN ASET PROYEK
+--------------------------------------------------------------------------------
+- **Kebenaran Data Tunggal (Zero Hallucination):** Seluruh angka, nama model,
+  dataset, hyperparameter, dan metrik WAJIB merujuk langsung pada dokumen
+  valid di `2_fitur/` (khususnya `Draft ID - JEEEMI ... v1.0.docx`, `Laporan
+  Kemajuan 2026 2 fitur - Rezky.docx`, `Poster 2 fitur - Rezky.pptx`, dan
+  catatan eksperimen `logbook/ss/`).
+- **Konsistensi Tanda Desimal Indonesia:** Karena narasi & pelaporan berbahasa
+  Indonesia, gunakan format desimal koma pada teks layar Bahasa Indonesia
+  (mis. `92,08%`, `90,17%`, `+3,01%`, `10.800` citra, `1.536` dimensi) atau
+  jaga konsistensi visual sesuai aturan dokumen laporan kemajuan Indonesia.
+- **Pemanfaatan Aset Eksperimen Asli (`2_fitur/logbook/ss/`):**
+  Utamakan aset visual nyata dari eksperimen alih-alih ilustrasi generatif
+  sembarangan:
+  * Sampel 6 kelas dataset DemogPairs (`SS-02_Dataset_DemogPairs_dan_Sampel_Kelas.png`)
+  * Grafik distribusi & kebutuhan model (`SS-03_Analisis_Distribusi_Dataset_dan_Kebutuhan_Model.png`)
+  * Preprocessing & split 80:20 (`SS-04_Preprocessing_dan_Stratified_Split_80_20.png`)
+  * Ekstraksi fitur ViT-Emotion & ViT-Age (`SS-05_Ekstraksi_Fitur_ViT_Emotion_dan_Age.png`)
+  * Pipeline fusi 1.536-D (`SS-06_Integrasi_Fusi_1536D_dan_Alur_Metode.png`)
+  * Eksplorasi GridSearchCV 288 konfigurasi (`SS-07_Training_GridSearchCV_SVM_288_Konfigurasi.png`)
+  * Confusion Matrix 92,08% (`SS-08_Evaluasi_Confusion_Matrix_92_08.png`)
+  * Antarmuka Gradio 2 fitur (`SS-09_Antarmuka_Sistem_Gradio_2_Fitur.png`)
+  * Simulasi uji coba prediksi 6 kelas (`SS-10_Simulasi_Uji_Coba_Prediksi_Sistem.png`
+    serta `SS-10_Percobaan_1_Asian_Females.png` s/d `SS-10_Percobaan_6_White_Males.png`)
+- **Rebuild Grafik/Diagram Tajam dalam SVG/HTML:** Untuk diagram alur
+  (`224×224 → 196 patches → ViT-Emotion + ViT-Age → 1.536-D → SVM RBF`),
+  grafik batang Ablasi (`87,64%`, `90,19%`, `92,08%`), dan perbandingan `MD-ViT`
+  (`89,07%`) vs `Ours` (`92,08%`), bangun ulang sebagai **vektor SVG/HTML
+  animatif** berlatar gelap khas `Visual Journalism` agar animasinya hidup per
+  elemen, sementara screenshot asli (`SS-02` s/d `SS-10`) ditampilkan sebagai
+  kliping bukti berbingkai & bertanda sumber!
+- **Aset Eksternal / Foto Kontekstual Tambahan:** Jika butuh foto pendukung
+  (aplikasi medis, keamanan/bandara, *Human-Robot Interaction*), gunakan foto
+  berlisensi bebas (Wikimedia Commons / sumber resmi) dengan label sumber mono,
+  dan jangan memakai AI untuk mengarang wajah individu nyata jika tidak perlu.
+
+--------------------------------------------------------------------------------
+5. STANDAR AUDIO, VOICE OVER, SINKRONISASI & MIXING
+--------------------------------------------------------------------------------
+A. Voice Over (VO) Bahasa Indonesia:
+   - Gaya tutur: **informatif, lugas, berwibawa, namun tetap mengalir seperti
+     dokumenter sains populer** (hindari intonasi robotik atau terlalu kaku).
+   - Angka penting di naskah TTS ditulis agar pengucapan wajar (mis. `92 koma
+     08 persen`, `10 ribu 800 citra`, `1.536 dimensi`).
+   - Jeda antar babak ±`0,8–1,0 dtk` agar kamera sempat melakukan *push-through*
+     atau transisi visual tanpa terasa terburu-buru.
+   - Simpan naskah VO bersih di `vo-script.md` dan `audio_raw.srt`.
+
+B. Sinkronisasi Timeline (`sync.json`):
+   - Ukur jeda & segmen ucapan melalui `scripts/vo-pauses.html` (`bang-motion`)
+     atau FFmpeg `silencedetect` + Whisper word-level alignment → simpan ke
+     `sync.json`.
+   - Seluruh cue kamera (`look`, `home`), kemunculan elemen bukti, dan sapuan
+     stabilo (`hlAt`) diikat langsung ke timestamp `sync.json` menggunakan fungsi
+     pemetaan waktu `T(t)` pada `tl` GSAP (jangan hardcode durasi tanpa cek VO).
+   - Tidak wajib menampilkan subtitle bertumpuk di bawah layar jika layar sudah
+     memuat tipografi headline editorial & angka besar yang jelas — atau jika
+     dipakai teks keterangan bawah tipis, pastikan tidak pernah menutupi grafik,
+     tabel, atau label sumber.
+
+C. Backsound, SFX & Mastering (`audio_mixed.wav`):
+   - **Backsound:** Pilih musik *ambient documentary / subtle tech pulse* yang
+     tenang, profesional, dan non-intrusif (tanpa vokal, tanpa ketukan EDM
+     berlebihan). Terapkan *low-pass filter* ringan (`≤ 2,2 kHz`) saat VO aktif
+     agar artikulasi narator tetap 100% bersih.
+   - **SFX Fungsional:** Pakai secara hemat dan presisi pada titik `cuts` &
+     `cues` (suara kertas/kliping masuk, goresan lembut stabilo, *tick* angka
+     statistik, *whoosh* transisi rendah yang halus).
+   - **Sidechain Ducking & Mastering:**
+     * VO aktif tetap dominan dengan pemisahan `VO` di atas `BG+SFX` sekitar
+       **`+12 s/d +14 dB`** (*ducking* backsound turun ke ~`0,38–0,45×` saat VO
+       berbicara, naik halus saat jeda).
+     * Master audio akhir dengan FFmpeg 2-pass `loudnorm` ke target **`-14 LUFS`**
+       (`TP = -1,2 dBTP`, `48 kHz` Stereo), bebas *clipping*, lalu encode ke
+       AAC `192 kbps` saat muxing ke MP4.
+
+--------------------------------------------------------------------------------
+6. SPESIFIKASI RENDER, STRUKTUR FILE & DELIVERABLE UPLOAD
+--------------------------------------------------------------------------------
+- Struktur folder kerja di dalam `2_fitur/video_profil/`:
+  * `ketentuan.txt`, `ketentuan.jpeg` (acuan resmi — jangan diubah)
+  * `guide.txt`, `prompt.txt`
+  * `vo-script.md` (naskah VO terstruktur per babak + catatan aset)
+  * `assets/` (salinan logo Kemdiktisaintek, logo UNESA, kliping pilihan dari
+    `../logbook/ss/`, serta foto pendukung berlisensi)
+  * `index.html` (motion graphic `Visual Journalism` 16:9 `1920×1080`, lengkap
+    dengan mode `?clean=1` untuk render dan `?debug=1` untuk review scrub)
+  * `audio_raw.wav` / `audio_calibrated.wav` / `audio_mixed.wav` / `sync.json`
+  * `result_video_profil_2_fitur_<YYYY-MM-DD-HH-MM>.mp4` (file final siap unggah)
+- Parameter Render MP4 Wajib:
+  * Resolusi   : **`1920 × 1080 px`** (16:9 Landscape — melebihi syarat min 720p)
+  * Frame Rate : **`30 fps` atau `60 fps`** konstan (disarankan `60 fps` jika
+    render frame-by-frame via `export-frames.mjs` berjalan cepat, atau `30 fps`
+    untuk ukuran file optimal unggah GDrive/YouTube)
+  * Codec Video: H.264 (`libx264`, High Profile, `yuv420p`, `-crf 18`, `+faststart`)
+  * Codec Audio: AAC `192 kbps`, `48 kHz`, Stereo
+  * Durasi     : **≤ 300,00 detik (maksimal 5 menit)**
+- Tujuan Upload: Google Drive atau YouTube (pastikan akses tautan disetel
+  *Anyone with the link can view* / *Unlisted* atau *Public* sesuai ketentuan).
+
+--------------------------------------------------------------------------------
+7. CHECKLIST QA PRA-UNGGAH (WAJIB LOLOS 100%)
+--------------------------------------------------------------------------------
+[ ] Awal tayangan (0:00–0:15) menampilkan LENGKAP & JELAS:
+    - Judul penelitian & skema kegiatan penelitian
+    - Nama ketua & seluruh anggota peneliti + NIDN/NIDK (bukan placeholder)
+    - Nama perguruan tinggi (Universitas Negeri Surabaya)
+    - Nama mitra (jika ada) & tahun pelaksanaan (2026)
+[ ] Logo Kemdiktisaintek dan logo UNESA terpasang proporsional, tidak pecah,
+    tidak terpotong, dan kontras terbaca jelas.
+[ ] Total durasi video **≤ 5 menit (≤ 300 detik)**.
+[ ] Tipe video **Landscape (16:9)** dengan resolusi **≥ 720p** (ideal `1920×1080`).
+[ ] Empat narasi wajib tersampaikan utuh: Latar Belakang, Tujuan, Kebaruan
+    (transisi 3 fitur → 2 fitur ViT-Emotion + ViT-Age 1.536-D + SVM RBF), dan
+    Hasil Penelitian (DemogPairs 10.800 citra, 288 konfigurasi, CV 90,17%,
+    Akurasi Uji 92,08%, Ablasi 87,64% & 90,19%, unggul +3,01% atas MD-ViT
+    89,07%, Confusion Matrix & demo Gradio).
+[ ] Seluruh angka di layar & VO 100% sinkron dengan `Draft ID - JEEEMI v1.0`
+    dan `Laporan Kemajuan 2026 2 fitur`.
+[ ] Mematuhi standar `Visual Journalism` (`@bang-motion`): bukan slideshow fade,
+    rig `#world` bergerak halus, stabilo & garis anotasi presisi, nol teks
+    terpotong/tumpang tindih pada pengecekan screenshot detik-detik kunci.
+[ ] Audio VO jernih, sinkron dengan visual, bebas *clipping*, backsound tidak
+    menutupi suara narator (`-14 LUFS`).
+[ ] File MP4 diputar mulus dari awal hingga akhir sebelum diunggah ke Google
+    Drive / YouTube.
+================================================================================
