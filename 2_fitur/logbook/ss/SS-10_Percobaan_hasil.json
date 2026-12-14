@@ -1,0 +1,44 @@
+[
+  {
+    "n": 1,
+    "actual": "Asian_Females",
+    "predicted": "Asian_Females",
+    "confidence": "100%",
+    "file": "SS-10_Percobaan_1_Asian_Females.png"
+  },
+  {
+    "n": 2,
+    "actual": "Asian_Males",
+    "predicted": "Asian_Males",
+    "confidence": "97%",
+    "file": "SS-10_Percobaan_2_Asian_Males.png"
+  },
+  {
+    "n": 3,
+    "actual": "Black_Females",
+    "predicted": "Black_Females",
+    "confidence": "100%",
+    "file": "SS-10_Percobaan_3_Black_Females.png"
+  },
+  {
+    "n": 4,
+    "actual": "Black_Males",
+    "predicted": "Black_Males",
+    "confidence": "100%",
+    "file": "SS-10_Percobaan_4_Black_Males.png"
+  },
+  {
+    "n": 5,
+    "actual": "White_Females",
+    "predicted": "White_Females",
+    "confidence": "82%",
+    "file": "SS-10_Percobaan_5_White_Females.png"
+  },
+  {
+    "n": 6,
+    "actual": "White_Males",
+    "predicted": "White_Males",
+    "confidence": "100%",
+    "file": "SS-10_Percobaan_6_White_Males.png"
+  }
+]
