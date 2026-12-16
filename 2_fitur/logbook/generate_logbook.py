@@ -214,8 +214,8 @@ CHECKLIST_ROWS = [
     ("SS-08", "SS-08_Evaluasi_Confusion_Matrix_92_08.png", "Gambar (PNG)", "Confusion Matrix model 2 fitur (1.989 benar / 92,08%) diambil dari Draft ID JRC v2.0.", "14/09/2026", "Selesai (Sudah ada di logbook/ss/)"),
     ("SS-09", "SS-09_Antarmuka_Sistem_Gradio_2_Fitur.png", "Screenshot UI (PNG)", "Screenshot antarmuka web Gradio 2-fitur (ViT-Emotion + ViT-Age + SVM).", "05/10/2026", "Selesai (Sudah ada di logbook/ss/)"),
     ("SS-10", "SS-10_Simulasi_Uji_Coba_Prediksi_Sistem.png", "Screenshot UI (PNG)", "Screenshot simulasi uji coba prediksi citra wajah pada antarmuka Gradio 2-fitur.", "26/10/2026", "Selesai (Sudah ada di logbook/ss/)"),
-    ("DOC-01", "DOC-01_Laporan_Kemajuan_Poster_dan_Audit_Referensi.pdf", "Ekspor PDF", "Save as PDF dari 2_fitur/Laporan Kemajuan 2026 2 fitur - Rezky.docx dan 2_fitur/Poster 2 fitur - Rezky.pptx.", "08/12/2026", "Siap Ekspor PDF (File DOCX/PPTX sudah ada)"),
-    ("DOC-02", "DOC-02_Draft_Artikel_JEEEMI_2027.pdf", "Ekspor PDF / SS OJS", "Save as PDF dari 2_fitur/Draft ID - JEEEMI ... - v1.0.docx (atau Draft EN JEEEMI terbaru); jika sudah submit, sertakan SS bukti submit OJS JEEEMI.", "12/12/2026", "Siap Ekspor PDF (File DOCX sudah ada)"),
+    ("DOC-01", "DOC-01_Laporan_Kemajuan_Poster_dan_Audit_Referensi.pdf", "Ekspor PDF", "Save as PDF dari 2_fitur/Laporan Kemajuan 2026 2 fitur - Rezky.docx dan 2_fitur/Poster 2 fitur - Rezky.pptx.", "08/12/2026", "Selesai (Sudah ada di logbook/ss/)"),
+    ("DOC-02", "DOC-02_Draft_Artikel_JEEEMI_2027.pdf", "Ekspor PDF / SS OJS", "Save as PDF dari 2_fitur/Draft ID - JEEEMI ... - v1.0.docx (atau Draft EN JEEEMI terbaru); jika sudah submit, sertakan SS bukti submit OJS JEEEMI.", "12/12/2026", "Selesai (Sudah ada di logbook/ss/)"),
 ]
 
 
