@@ -57,6 +57,12 @@ tolong siapkan folder resubmission_upload/:
 # DAFTAR RIWAYAT PROMPT (PROMPT TERBARU / AKTIF DI BAWAH INI):
 # ==============================================================================
 
+fokus pada folder /3_fitur, tolong cek kesesuaian antara:
+- D:/Research/face-race-gender-classification-using-multi-domain-vit/3_fitur/paper_v2 (ini adalah hasil revisi dari reviewer ieee) dan yg akan diupload ulang ada pada D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\resubmission_upload
+- D:/Research/face-race-gender-classification-using-multi-domain-vit/3_fitur/paper_reviews_ieee (ini adalah hasil review dari ieee)
+- D:/Research/face-race-gender-classification-using-multi-domain-vit/3_fitur/revisi/revisi.md (setelah saya merevisi berdasarkan ieee, ini adalah hasil review dari dosen saya, dosen saya juga bilang kalau itu adalah hasil review dari AI)
+coba audit revisi dari dosen saya, apakah sebetulnya paper_v2 atau resubmission_upload sudah memenuhi atau malah melanggar hasil review dari ieee atau sebaliknya.
+
 bagaimana jika begini saja:
 1. fokus hanya pada bagian yg terdeteksi.
 2. copy paper_latex_en_v2 ke paper_latex_en_v2_literal.
