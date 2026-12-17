@@ -13,6 +13,8 @@ Terima kasih telah mengizinkan pengajuan ulang naskah kami dan memberikan kesemp
 
 Kami mengunggah **(a)** tanggapan kami untuk setiap butir komentar di bawah ini (*Author's Response Files*), **(b)** naskah yang telah diperbarui dengan sorotan kuning untuk menandai perubahan (*Highlighted PDF*), dan **(c)** naskah yang telah diperbarui tanpa sorotan dalam format berkas sumber LaTeX dan dokumen utama PDF (*Main Manuscript*).
 
+Seluruh nomor halaman yang dirujuk di bawah ini mengacu pada *Clean Updated Manuscript* (yang memiliki paginasi identik dengan *Highlighted PDF*).
+
 Melalui pengajuan ini, kami juga memohon kepada Editor agar menugaskan penelaah yang sama apabila memungkinkan.
 
 Salam hormat,  
@@ -46,7 +48,7 @@ Kami memperbarui Seksi I (*Introduction*, Halaman 1–2) dengan meringkas paragr
 Para penulis berterima kasih atas saran konstruktif ini. Seksi II (*Related Works*) telah ditata ulang ke dalam tiga subseksi tematik yang runtut, yaitu *(II-A) Demographic Face Recognition*, *(II-B) Vision Transformers in Face Analysis*, dan *(II-C) Multi-Domain Feature Fusion*, disertai penambahan formulasi matematis untuk memperkuat landasan teoretis.
 
 **Tindakan penulis:**  
-Kami memperbarui Seksi II (*Related Works*, Halaman 2–4) dengan menyusun ulang tinjauan pustaka ke dalam Subseksi II-A hingga II-C serta menambahkan empat persamaan formal beserta definisi variabelnya pada Halaman 3: fungsi keputusan kernel KELM [Eq. (1)], proyeksi linear *patch* citra [Eq. (2)], mekanisme *Scaled Dot-Product Attention* dalam *Multi-Head Self-Attention* [Eq. (3)], dan formulasi fusi konkatenasi multi-domain [Eq. (4)], diikuti penegasan posisi kebaruan penelitian di akhir Subseksi II-C (Halaman 3–4).
+Kami memperbarui Seksi II (*Related Works*, Halaman 2–3) dengan menyusun ulang tinjauan pustaka ke dalam Subseksi II-A hingga II-C serta menambahkan empat persamaan formal beserta definisi variabelnya pada Halaman 3: fungsi keputusan kernel KELM [Eq. (1)], proyeksi linear *patch* citra [Eq. (2)], mekanisme *Scaled Dot-Product Attention* dalam *Multi-Head Self-Attention* [Eq. (3)], dan formulasi fusi konkatenasi multi-domain [Eq. (4)], diikuti penegasan posisi kebaruan penelitian di akhir Subseksi II-C (Halaman 3).
 
 ---
 
@@ -57,7 +59,7 @@ Kami memperbarui Seksi II (*Related Works*, Halaman 2–4) dengan menyusun ulang
 Para penulis sepenuhnya setuju bahwa diagram arsitektur sebelumnya kurang jelas. Kami mendesain ulang **Figure 3** menjadi diagram arsitektur beresolusi tinggi yang memetakan tujuh tahapan terpadu secara berurutan: (1) prapemrosesan citra RGB 224 × 224, (2) pemartisian menjadi 196 *patch* 16 × 16, (3) proyeksi linear ke dimensi laten 768, (4) penambahan token `[CLS]` dan *positional embedding* (tahap 1–4 berjalan independen pada tiap *backbone* ViT), (5) ekstraksi paralel token `[CLS]` lapisan ke-12 dari tiga model ViT pra-latih yang dibekukan (`ViT-Face`, `ViT-Emotion`, `ViT-Age`), (6) konkatenasi langsung $\oplus$ menjadi vektor 2,304 dimensi, dan (7) klasifikasi hilir enam kelas menggunakan empat pengklasifikasi klasik.
 
 **Tindakan penulis:**  
-Kami mengganti **Figure 3** (Halaman 6) dengan diagram arsitektur baru dan memperluas penjelasan alur tujuh tahapan tersebut pada Seksi III-B (Halaman 4–5, Eq. (5)–(8)) untuk memperjelas kebaruan kerangka fusi tanpa *fine-tuning* ulang.
+Kami mengganti **Figure 3** (Halaman 5) dengan diagram arsitektur baru dan memperluas penjelasan alur tujuh tahapan tersebut pada Seksi III-B (Halaman 4–6, Eq. (5)–(8)) untuk memperjelas kebaruan kerangka fusi tanpa *fine-tuning* ulang.
 
 ---
 
@@ -68,7 +70,7 @@ Kami mengganti **Figure 3** (Halaman 6) dengan diagram arsitektur baru dan mempe
 Para penulis mengucapkan terima kasih atas masukan ini. Pada Seksi IV-D (*Error Pattern Assessment*), kami memperdalam pembahasan matriks konfusi 6 × 6 Logistic Regression pada 2,160 citra uji *held-out* melintasi tiga tahapan representasi pada **Figure 4(a)–(c)** dengan membedah distribusi sel kesalahan non-diagonal secara kuantitatif.
 
 **Tindakan penulis:**  
-Kami memperbarui **Figure 4(a)–(c)** (Halaman 12) dan memperluas Seksi IV-D (Halaman 11 dan 13) dengan menambahkan analisis dekomposisi kesalahan berikut pada Halaman 13:
+Kami memperbarui **Figure 4(a)–(c)** (Halaman 13) dan memperluas Seksi IV-D (Halaman 12) dengan menambahkan analisis dekomposisi kesalahan berikut pada Halaman 12:
 
 > Dekomposisi kuantitatif terhadap sel-sel off-diagonal matriks konfusi mengungkap bahwa pola kesalahan klasifikasi didominasi oleh misklasifikasi antarras dalam gender yang sama (same-gender cross-race). Pada model tri-domain (245 kesalahan), kebingungan intra-gender lintas-ras mencakup 165 citra (67.35% dari total kesalahan atau 7.64% dari seluruh sampel uji), menurun signifikan dari 194 kasus pada domain tunggal. Sel konfusi terbesar teramati pada Black Males ke Asian Males (23 citra), Black Females ke White Females (23 citra), dan Asian Females ke Black Females (23 citra). Sebaliknya, kesalahan lintas-gender hanya berjumlah 80 citra (32.65% dari total kesalahan atau 3.70% dari seluruh sampel uji). Pola ini selaras dengan profil recall Black Females (84.72%), di mana 37 dari 55 kesalahannya terjadi secara intra-gender menuju White Females (23) dan Asian Females (14).
 
@@ -81,7 +83,7 @@ Kami memperbarui **Figure 4(a)–(c)** (Halaman 12) dan memperluas Seksi IV-D (H
 Para penulis telah menindaklanjuti ketiga aspek tersebut: (1) merinci struktur 600 subjek DemogPairs (10,800 citra seimbang pada 6 kelas; 18 citra/subjek) dan partisi 80/20 *subject-disjoint*, (2) membuktikan kontribusi fusi tri-domain di atas domain tunggal secara inferensial ($p < 0.001$), dan (3) menambahkan profil biaya waktu serta efisiensi komputasi terukur.
 
 **Tindakan penulis:**  
-Kami memperbarui Seksi III-A (Halaman 4), **Figure 2** (Halaman 5), dan **Table 1** (Halaman 6) untuk rincian dataset, Seksi III-I (Halaman 8) untuk spesifikasi perangkat keras pengujian, serta Seksi IV-B dan **Table 14** (Halaman 11–12) untuk validasi statistik kontribusi metode ($p < 0.001$). Selain itu, kami menambahkan **Table 11** (Halaman 10), **Table 12** (Halaman 12), dan Paragraf 6 pada Seksi IV-A (Halaman 9 dan 11) yang melaporkan bahwa ekstraksi ViT *offline* pada GPU RTX 4060 membutuhkan **124.50 ms/citra** (22.41 menit total untuk 10,800 citra), pelatihan 5-fold CV LR Tri-Domain (**54.78 menit**) **9.3× lebih cepat** dari SVM (**511.10 menit**), dan inferensi kepala hilir LR (**0.0046 ms/sampel**) **1,027× (>1,000×) lebih cepat** dari SVM (**4.6785 ms/sampel**).
+Kami memperbarui Seksi III-A (Halaman 4), **Figure 2** (Halaman 5), dan **Table 1** (Halaman 5) untuk rincian dataset, Seksi III-I (Halaman 8) untuk spesifikasi perangkat keras pengujian, serta Seksi IV-B (Halaman 10–11) dan **Table 14** (Halaman 12) untuk validasi statistik kontribusi metode ($p < 0.001$). Selain itu, kami menambahkan **Table 11** (Halaman 11), **Table 12** (Halaman 11), dan Paragraf 6 pada Seksi IV-A (Halaman 10) yang melaporkan bahwa ekstraksi ViT *offline* pada GPU RTX 4060 membutuhkan **124.50 ms/citra** (22.41 menit total untuk 10,800 citra), pelatihan 5-fold CV LR Tri-Domain (**54.78 menit**) **9.3× lebih cepat** dari SVM (**511.10 menit**), dan inferensi kepala hilir LR (**0.0046 ms/sampel**) **1,027× (>1,000×) lebih cepat** dari SVM (**4.6785 ms/sampel**).
 
 ---
 
@@ -103,7 +105,7 @@ Kami memperbarui Seksi IV-E dan **Table 16** (Halaman 13) menjadi 12 entri kompa
 Para penulis berterima kasih atas masukan ini dan telah menulis ulang seluruh Seksi V (*Conclusion*) menjadi dua paragraf terstruktur yang merangkum kontribusi empiris utama, paritas prediktif dan efisiensi komputasi, batasan penelitian, serta arah riset lanjutan.
 
 **Tindakan penulis:**  
-Kami memperbarui Seksi V (*Conclusion*, Halaman 14) menjadi dua paragraf terstruktur; paragraf pertama yang merangkum kesimpulan dan kontribusi utama adalah sebagai berikut (sementara bagian batasan penelitian pada paragraf kedua dikutip pada tanggapan Penelaah #2, Komentar #10):
+Kami memperbarui Seksi V (*Conclusion*, Halaman 13–14) menjadi dua paragraf terstruktur; paragraf pertama yang merangkum kesimpulan dan kontribusi utama adalah sebagai berikut (sementara bagian batasan penelitian pada paragraf kedua dikutip pada tanggapan Penelaah #2, Komentar #10):
 
 > Penelitian ini membuktikan efektivitas fusi representasi multi-domain ViT (Face ⊕ Emotion ⊕ Age) untuk klasifikasi enam kelas interseksional dari tiga kelompok ras makro (Asian, Black, White) pada dataset DemogPairs. Di bawah protokol Strict Subject-Disjoint Partitioning dengan 0% kebocoran identitas (480 subjek latih dan 120 subjek uji held-out), pengklasifikasi LR meraih performa puncak dengan akurasi 88.66%, presisi makro 88.75%, recall makro 88.66%, dan F1-score makro 88.68%, disusul pengklasifikasi SVM dengan akurasi 88.61%, presisi makro 88.71%, recall makro 88.61%, dan F1-score makro 88.63%. Pengujian signifikansi statistik inferensial McNemar berpasangan membuktikan signifikansi fusi tri-domain terhadap representasi domain tunggal Face ($p < 0.001$) serta mengonfirmasi paritas prediktif antara LR dan SVM ($p = 1.0000$, dengan selisih bersih satu sampel dari 2,160 citra). Evaluasi keadilan algoritmik antarsubkelompok menunjukkan stabilitas prediksi dengan rentang recall 84.72% hingga 94.44% serta kesenjangan EOD sebesar 9.72 pp pada kedua model teratas. Dari aspek efisiensi komputasi, pengklasifikasi hilir LR terbukti paling optimal dengan latensi inferensi 0.0046 ms per sampel dan ukuran model 0.11 MB, merealisasikan kepala klasifikasi berbobot sangat ringan untuk implementasi praktis.
 
@@ -118,7 +120,7 @@ Kami memperbarui Seksi V (*Conclusion*, Halaman 14) menjadi dua paragraf terstru
 Para penulis telah memperjelas kebaruan tingkat kerangka kerja (*framework-level novelty*) melampaui konkatenasi fitur sederhana: (1) sinergi tiga ruang laten komplementer (`ViT-Face`, `ViT-Emotion`, `ViT-Age`) secara *offline* dari *backbone* pra-latih yang dibekukan untuk menjaga efisiensi komputasi tanpa *fine-tuning* ulang, (2) investigasi sistematis tujuh skema fitur lintas empat famili pengklasifikasi di bawah validasi silang *5-Fold StratifiedGroupKFold* terisolasi penuh yang membuktikan kesetaraan performa pemisah linear LR terhadap kernel RBF non-linear ($p = 1.0000$), dan (3) karakterisasi empiris efek memorisasi identitas (5.09 pp) serta pembedaan komplementaritas usia linear vs. kejenuhan asimtotik non-linear.
 
 **Tindakan penulis:**  
-Kami memperbarui narasi konseptual penegasan kebaruan pada Seksi I Paragraf 5–6 (Halaman 2), Seksi II-C Paragraf 2 (Halaman 3–4), dan Seksi III Overview (Halaman 4), serta menyajikan pembuktian empiris paritas prediktif ($p = 1.0000$) dan efek memorisasi identitas (5.09 pp) pada Seksi IV-B (Halaman 11–12).
+Kami memperbarui narasi konseptual penegasan kebaruan pada Seksi I Paragraf 5–6 (Halaman 2), Seksi II-C Paragraf 2 (Halaman 3), dan Seksi III Overview (Halaman 3–4), serta menyajikan pembuktian empiris paritas prediktif ($p = 1.0000$) dan efek memorisasi identitas (5.09 pp) pada Seksi IV-B (Halaman 10–11).
 
 ---
 
@@ -126,10 +128,10 @@ Kami memperbarui narasi konseptual penegasan kebaruan pada Seksi I Paragraf 5–
 > *"2. Data leakage and generalization: The image-level stratified split may allow images of the same identity to occur in both training and test sets. Please clarify whether identity overlap exists and provide subject-disjoint evaluation to establish genuine generalization."*
 
 **Tanggapan penulis:**  
-Para penulis mengonfirmasi bahwa partisi acak tingkat citra pada naskah awal menyebabkan tumpang tindih identitas penuh (berdasarkan audit partisi historis internal kami, 593 dari 600 subjek hadir di data latih dan uji sekaligus, yang di dalam naskah Seksi IV-B [Halaman 11] dan **Table 13** [Halaman 12] dirangkum sebagai evaluasi tumpang tindih subjek penuh [*subject-overlap*]). Untuk menyelesaikannya secara tuntas, kami menetapkan protokol **Strict Subject-Disjoint Partitioning** sebagai tolok ukur utama (480 subjek latih / 8,640 citra; 120 subjek uji *held-out* / 2,160 citra; **0% kebocoran identitas**), menggunakan *5-Fold StratifiedGroupKFold* (`groups = subject_id`) untuk seluruh penalaan, penskalaan, dan PCA. Hasil partisi lama tetap disajikan secara transparan sebagai studi ablasi kebocoran data untuk mengukur efek memorisasi identitas wajah (penurunan 5.09 pp pada SVM dari 93.70% ke 88.61%, dan 4.07 pp pada LR dari 92.73% ke 88.66%).
+Para penulis mengonfirmasi bahwa partisi acak tingkat citra pada naskah awal menyebabkan tumpang tindih identitas penuh (berdasarkan audit partisi historis internal kami, 593 dari 600 subjek hadir di data latih dan uji sekaligus, yang di dalam naskah Seksi IV-B [Halaman 10] dan **Table 13** [Halaman 11] dirangkum sebagai evaluasi tumpang tindih subjek penuh [*subject-overlap*]). Untuk menyelesaikannya secara tuntas, kami menetapkan protokol **Strict Subject-Disjoint Partitioning** sebagai tolok ukur utama (480 subjek latih / 8,640 citra; 120 subjek uji *held-out* / 2,160 citra; **0% kebocoran identitas**), menggunakan *5-Fold StratifiedGroupKFold* (`groups = subject_id`) untuk seluruh penalaan, penskalaan, dan PCA. Hasil partisi lama tetap disajikan secara transparan sebagai studi ablasi kebocoran data untuk mengukur efek memorisasi identitas wajah (penurunan 5.09 pp pada SVM dari 93.70% ke 88.61%, dan 4.07 pp pada LR dari 92.73% ke 88.66%).
 
 **Tindakan penulis:**  
-Kami memperbarui Abstrak (Halaman 1), Seksi III Overview (Halaman 4), **Figure 1** (Halaman 5, dengan label *"80:20 Subject-Disjoint Split"* dan *"5-Fold StratifiedGroupKFold Cross-Validation"*), Seksi III-A & **Table 1** (Halaman 4, 6), Seksi III-G (Halaman 7), seluruh benchmark utama pada **Table 7–10** (Halaman 9–10), serta studi ablasi kebocoran data pada Seksi IV-B dan **Table 13** (Halaman 11–12).
+Kami memperbarui Abstrak (Halaman 1), Seksi III Overview (Halaman 3–4), **Figure 1** (Halaman 4, dengan label *"80:20 Subject-Disjoint Split"* dan *"5-Fold StratifiedGroupKFold Cross-Validation"*), Seksi III-A & **Table 1** (Halaman 4 dan 5), Seksi III-G (Halaman 7), seluruh benchmark utama pada **Table 7–10** (Halaman 9–10), serta studi ablasi kebocoran data pada Seksi IV-B dan **Table 13** (Halaman 10–11).
 
 ---
 
@@ -138,12 +140,12 @@ Kami memperbarui Abstrak (Halaman 1), Seksi III Overview (Halaman 4), **Figure 1
 
 **Tanggapan penulis:**  
 Para penulis telah mendokumentasikan spesifikasi teknis reproduktibilitas pada Seksi III-A dan III-B, serta melengkapinya dengan rincian konfigurasi *image processor* berikut:
-1. **Versi *Checkpoint*:** Sebagaimana tercantum pada Seksi III-B Paragraf 2 (Halaman 4), ketiga model merupakan arsitektur ViT-Base/16 (12 lapisan encoder, dimensi laten $D = 768$; dengan 12 *attention heads* per lapisan sesuai konfigurasi standar ViT-Base) turunan `google/vit-base-patch16-224-in21k`: `ViT-Face` (`skutaada/VIT-VGGFace`, versi `e85f0c9`, *fine-tuned* VGGFace2), `ViT-Emotion` (`dima806/facial_emotions_image_detection`, versi `747cf16`, *fine-tuned* FER-2013), dan `ViT-Age` (`dima806/facial_age_image_detection`, versi `ad35933`, *fine-tuned* UTKFace + IMDB-WIKI).
-2. **Prapemrosesan & Normalisasi:** Sebagaimana dijelaskan pada Seksi III-A Paragraf 2 (Halaman 4) dan Seksi III-B Paragraf 2 (Halaman 4), citra wajah terpusat DemogPairs dikonversi ke format RGB 3-kanal, diubah resolusinya menjadi 224 × 224 piksel, dan diproses melalui `AutoImageProcessor` dengan normalisasi kanal seragam $\mu = \sigma = [0.5, 0.5, 0.5]$ tanpa augmentasi sintetis. Sebagai rincian teknis tambahan dari konfigurasi *processor* (`preprocessor_config.json`), korpus DemogPairs telah berformat *pre-cropped* sehingga tidak memerlukan deteksi wajah eksternal (seperti MTCNN), sedangkan `AutoImageProcessor` menerapkan interpolasi bilinear dan penskalaan intensitas $1/255$ sebelum normalisasi ke rentang $[-1, 1]$.
-3. **Ekstraksi `[CLS]` & Fusi:** Sebagaimana dirumuskan pada Seksi III-B Paragraf 3 (Halaman 4–5) dan **Table 2** (Halaman 6), ketiga *backbone* dibekukan (*frozen*, tanpa pembaruan gradien), lalu token `[CLS]` lapisan ke-12 setelah *Layer Normalization* [Eq. (7)] digabungkan menjadi vektor 2,304 dimensi [Eq. (8)].
+1. **Versi *Checkpoint*:** Sebagaimana tercantum pada Seksi III-B Paragraf 2 (Halaman 5), ketiga model merupakan arsitektur ViT-Base/16 (12 lapisan encoder, dimensi laten $D = 768$; dengan 12 *attention heads* per lapisan sesuai konfigurasi standar ViT-Base) turunan `google/vit-base-patch16-224-in21k`: `ViT-Face` (`skutaada/VIT-VGGFace`, versi `e85f0c9`, *fine-tuned* VGGFace2), `ViT-Emotion` (`dima806/facial_emotions_image_detection`, versi `747cf16`, *fine-tuned* FER-2013), dan `ViT-Age` (`dima806/facial_age_image_detection`, versi `ad35933`, *fine-tuned* UTKFace + IMDB-WIKI).
+2. **Prapemrosesan & Normalisasi:** Sebagaimana dijelaskan pada Seksi III-A Paragraf 2 (Halaman 4) dan Seksi III-B Paragraf 2 (Halaman 5), citra wajah terpusat DemogPairs dikonversi ke format RGB 3-kanal, diubah resolusinya menjadi 224 × 224 piksel, dan diproses melalui `AutoImageProcessor` dengan normalisasi kanal seragam $\mu = \sigma = [0.5, 0.5, 0.5]$ tanpa augmentasi sintetis. Sebagai rincian teknis tambahan dari konfigurasi *processor* (`preprocessor_config.json`), korpus DemogPairs telah berformat *pre-cropped* sehingga tidak memerlukan deteksi wajah eksternal (seperti MTCNN), sedangkan `AutoImageProcessor` menerapkan interpolasi bilinear dan penskalaan intensitas $1/255$ sebelum normalisasi ke rentang $[-1, 1]$.
+3. **Ekstraksi `[CLS]` & Fusi:** Sebagaimana dirumuskan pada Seksi III-B Paragraf 3 (Halaman 5–6) dan **Table 2** (Halaman 5), ketiga *backbone* dibekukan (*frozen*, tanpa pembaruan gradien), lalu token `[CLS]` lapisan ke-12 setelah *Layer Normalization* [Eq. (7)] digabungkan menjadi vektor 2,304 dimensi [Eq. (8)].
 
 **Tindakan penulis:**  
-Kami menambahkan spesifikasi *checkpoint* beserta nomor versinya, parameter normalisasi `AutoImageProcessor`, **Eq. (7)–(8)**, dan ringkasan tujuh konfigurasi ablasi pada Seksi III-A Paragraf 2 (Halaman 4), Seksi III-B Paragraf 2–3 (Halaman 4–5), dan **Table 2** (Halaman 6).
+Kami menambahkan spesifikasi *checkpoint* beserta nomor versinya, parameter normalisasi `AutoImageProcessor`, **Eq. (7)–(8)**, dan ringkasan tujuh konfigurasi ablasi pada Seksi III-A Paragraf 2 (Halaman 4), Seksi III-B Paragraf 2–3 (Halaman 5–6), dan **Table 2** (Halaman 5).
 
 ---
 
@@ -159,7 +161,7 @@ Para penulis berterima kasih atas audit aritmatika ini. Audit kode sumber menunj
 5. **Total Keseluruhan:** dikoreksi dari 1,086 kombinasi / 38,010 CV fits menjadi **912 kombinasi per skema** $\times$ 5 folds = **4,560 fits/skema** $\times$ 7 skema fitur = **31,920 CV fits + 28 refits akhir**, dan seluruh bab telah diselaraskan.
 
 **Tindakan penulis:**  
-Kami menyelaraskan rincian ruang pencarian pada **Table 3–6** (Halaman 7), narasi Seksi III-F (Halaman 6–7, mengenai 288 kombinasi grid Cartesian atau **168 konfigurasi unik efektif** SVM dan 1,440 fits), serta Seksi III-G (Halaman 7, `912 kombinasi × 5 folds = 4,560 fits × 7 skema fitur + 28 refits akhir`, yang setara dengan total **31,920** *cross-validation fits*).
+Kami menyelaraskan rincian ruang pencarian pada **Table 3–6** (Halaman 7), narasi Seksi III-F (Halaman 6, mengenai 288 kombinasi grid Cartesian atau **168 konfigurasi unik efektif** SVM dan 1,440 fits), serta Seksi III-G (Halaman 7, `912 kombinasi × 5 folds = 4,560 fits × 7 skema fitur + 28 refits akhir`, yang setara dengan total **31,920** *cross-validation fits*).
 
 ---
 
@@ -173,7 +175,7 @@ Para penulis sepenuhnya setuju dan telah menerapkan uji McNemar berpasangan deng
 3. **Paritas Prediktif LR vs. SVM:** Perbandingan LR Tri-Domain (1,915 benar) dan SVM Tri-Domain (1,914 benar) menghasilkan $\chi^2 = 0.00$, McNemar $p = 1.0000$, dan Exact Binomial $p = 1.0000$ (+1 citra bersih), yang dibingkai sebagai **paritas prediktif**.
 
 **Tindakan penulis:**  
-Kami menambahkan **Table 14** (Halaman 12) dengan nilai McNemar $\chi^2$ $p$-value dan Exact Binomial $p$-value yang terverifikasi, serta mengualifikasikan seluruh klaim statistik secara konsisten di Abstrak (Halaman 1), Seksi IV-A & IV-B (Halaman 8–12), dan Seksi V (Halaman 14).
+Kami menambahkan **Table 14** (Halaman 12) dengan nilai McNemar $\chi^2$ $p$-value dan Exact Binomial $p$-value yang terverifikasi, serta mengualifikasikan seluruh klaim statistik secara konsisten di Abstrak (Halaman 1), Seksi IV-A & IV-B (Halaman 8–11), dan Seksi V (Halaman 13–14).
 
 ---
 
@@ -184,7 +186,7 @@ Kami menambahkan **Table 14** (Halaman 12) dengan nilai McNemar $\chi^2$ $p$-val
 Para penulis sependapat bahwa *Equal Opportunity Difference* (EOD) tidak membuktikan keadilan demografis secara menyeluruh. Kami mengualifikasikan EOD ($9.72\text{ pp}$ antara *White Males* TPR 94.44% dan *Black Females* TPR 84.72%) murni sebagai indikator disparitas performa empiris antarsubkelompok pada data uji DemogPairs.
 
 **Tindakan penulis:**  
-Kami menambahkan definisi batas EOD pada Seksi III-H (Halaman 8, Eq. (23)), menyajikan **Table 15** (Halaman 12), dan menyertakan kalimat kualifikasi berikut pada Seksi IV-C (Halaman 11):
+Kami menambahkan definisi batas EOD pada Seksi III-H (Halaman 7–8, Eq. (23) pada Halaman 8), menyajikan **Table 15** (Halaman 12), dan menyertakan kalimat kualifikasi berikut pada Seksi IV-C (Halaman 11–12; kalimat kualifikasi pada Halaman 12):
 
 > Sebagai komitmen etika Artificial Intelligence (AI) dan delimitasi ruang lingkup (Responsible AI), disparitas ini secara tegas tidak diklaim sebagai jaminan tercapainya keadilan demografis universal (no overclaim of complete demographic fairness), melainkan sebagai audit transparansi performa subkelompok empiris.
 
@@ -213,7 +215,7 @@ Para penulis telah mengukur dan melaporkan kelima dimensi efisiensi pada perangk
 5. **Ukuran Model:** LR **0.11 MB** vs. SVM **36.60 MB** (**>330× lebih ringkas**).
 
 **Tindakan penulis:**  
-Kami menambahkan Seksi III-I (*Experimental Setup*, Halaman 8), **Table 11** (Halaman 10), **Table 12** (Halaman 12), analisis efisiensi pada Seksi IV-A Paragraf 6 (Halaman 9 dan 11), serta Seksi V (Halaman 14), dengan menegaskan bahwa keunggulan 0.11 MB dan 0.0046 ms berlaku pada kepala pengklasifikasi hilir, sementara pengembangan ke depan pada Seksi V Paragraf 2 (Halaman 14) mencakup penerapan teknik kuantisasi atau *knowledge distillation* pada *backbone* ViT.
+Kami menambahkan Seksi III-I (*Experimental Setup*, Halaman 8), **Table 11** (Halaman 11), **Table 12** (Halaman 11), analisis efisiensi pada Seksi IV-A Paragraf 6 (Halaman 10), serta Seksi V (Halaman 13–14), dengan menegaskan bahwa keunggulan 0.11 MB dan 0.0046 ms berlaku pada kepala pengklasifikasi hilir, sementara pengembangan ke depan pada Seksi V Paragraf 2 (Halaman 14) mencakup penerapan teknik kuantisasi atau *knowledge distillation* pada *backbone* ViT.
 
 ---
 
@@ -224,7 +226,7 @@ Kami menambahkan Seksi III-I (*Experimental Setup*, Halaman 8), **Table 11** (Ha
 Para penulis menerima koreksi ini sepenuhnya dan telah menghapus seluruh spekulasi mengenai morfologi kraniofasial, tekstur kerutan epidermis, maupun kontras pencahayaan dari Abstrak, Seksi IV-C, dan Seksi IV-D.
 
 **Tindakan penulis:**  
-Kami memperbarui Abstrak (Halaman 1), Seksi IV-C (Halaman 11), dan Seksi IV-D (Halaman 11 dan 13), termasuk menambahkan paragraf kualifikasi berikut pada Seksi IV-D (Halaman 13):
+Kami memperbarui Abstrak (Halaman 1), Seksi IV-C (Halaman 11–12), dan Seksi IV-D (Halaman 12), termasuk menambahkan paragraf kualifikasi berikut pada Seksi IV-D (Halaman 12):
 
 > Fenomena tumpang tindih visual antarras yang melandasi pola misklasifikasi tersebut dikaji secara objektif murni berdasarkan distribusi variasi visual citra, tanpa menyertakan asumsi kausal biologis yang tidak teruji secara mandiri. Evaluasi empiris menunjukkan bahwa matriks konfusi merefleksikan karakteristik sebaran data observasional pada korpus yang dievaluasi. Penambahan representasi penuaan usia biologis terbukti memberikan kontribusi terukur dalam menekan kebingungan intra-gender lintas-ras dari 185 menjadi 165 kasus, selaras dengan signifikansi statistik uji McNemar (p = 0.0073). Kualifikasi ini menegaskan bahwa keunggulan fusi multi-domain bersumber dari pengayaan kovariat fitur laten yang saling melengkapi, sehingga mampu mengurai ambiguitas visual pada ruang representasi tanpa bertumpu pada spekulasi fenotipik atau kondisi pencahayaan.
 
