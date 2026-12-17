@@ -25,7 +25,7 @@
 [8] Z. S. Marzoog, A. D. Hasan, and H. H. Abbas, "Gender and race classification using geodesic distance measurement," *Indonesian Journal of Electrical Engineering and Computer Science*, vol. 27, no. 2, pp. 820-831, Aug. 2022, doi: 10.11591/ijeecs.v27.i2.pp820-831.
 
 <a id="ref9"></a>
-[9] J. P. Robinson, C. Qin, Y. Henon, S. Timoner, and Y. Fu, "Balancing biases and preserving privacy on Balanced Faces in the Wild," *IEEE Transactions on Image Processing*, vol. 32, pp. 4365-4377, 2023, doi: 10.1109/TIP.2023.3282837.
+[9] J. P. Robinson, C. Qin, Y. Henon, S. Timoner, and Y. Fu, "Balancing biases and preserving privacy on Balanced Faces in the Wild," *IEEE Transactions on Image Processing*, vol. 32, pp. 4365-4377, Aug. 2023, doi: 10.1109/TIP.2023.3282837.
 
 <a id="ref10"></a>
 [10] M. Sohail et al., "Racial identity-aware facial expression recognition using deep convolutional neural networks," *Applied Sciences*, vol. 12, no. 1, Art. no. 88, Dec. 2021, doi: 10.3390/app12010088.
@@ -67,7 +67,7 @@
 [22] Y. Deng, S. Teng, L. Fei, W. Zhang, and I. Rida, "A multifeature learning and fusion network for facial age estimation," *Sensors*, vol. 21, no. 13, Art. no. 4597, 2021, doi: 10.3390/s21134597.
 
 <a id="ref23"></a>
-[23] Z. Wang, L. Xiao, Z. Cao, and H. Lu, "Vision transformer off-the-shelf: a surprising baseline for few-shot class-agnostic counting," in *Proc. AAAI Conf. Artif. Intell.*, Mar. 2024, pp. 5832-5840, doi: 10.1609/aaai.v38i6.28396.
+[23] Z. Wang, L. Xiao, Z. Cao, and H. Lu, "Vision transformer off-the-shelf: a surprising baseline for few-shot class-agnostic counting," in *Proc. AAAI Conf. Artif. Intell.*, vol. 38, no. 6, Mar. 2024, pp. 5832-5840, doi: 10.1609/aaai.v38i6.28396.
 
 <a id="ref24"></a>
 [24] D. Wilimitis and C. G. Walsh, "Practical considerations and applied examples of cross-validation for model development and evaluation in health care: tutorial," *JMIR AI*, vol. 2, Art. no. e49023, Dec. 2023, doi: 10.2196/49023.
@@ -91,7 +91,7 @@
 [30] M. A. Ganaie, M. Tanveer, P. N. Suganthan, and V. Snasel, "Oblique and rotation double random forest," *Neural Networks*, vol. 153, pp. 496-517, 2022, doi: 10.1016/j.neunet.2022.06.012.
 
 <a id="ref31"></a>
-[31] C. Zhao et al., "BoostTree and BoostForest for ensemble learning," *IEEE Transactions on Pattern Analysis and Machine Intelligence*, vol. 45, no. 7, pp. 8110-8126, Jul. 2023, doi: 10.1109/TPAMI.2022.3227370.
+[31] C. Zhao et al., "BoostTree and BoostForest for ensemble learning," *IEEE Transactions on Pattern Analysis and Machine Intelligence*, vol. 45, no. 7, pp. 8110-8126, July 2023, doi: 10.1109/TPAMI.2022.3227370.
 
 <a id="ref32"></a>
 [32] Y.-X. He, S.-H. Lyu, and Y. Jiang, "Interpreting deep forest through feature contribution and MDI feature importance," *ACM Transactions on Knowledge Discovery from Data*, vol. 20, no. 1, Art. no. 15, pp. 1-21, Dec. 2025, doi: 10.1145/3641108.
