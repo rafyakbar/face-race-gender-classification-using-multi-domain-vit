@@ -43,8 +43,8 @@ LOGBOOK_ROWS = [
         "capaian": 100,
         "status_bima": "Perlu Diinput",
         "nama_file": "SS-01_Studi_Literatur_Referensi_Scopus.png",
-        "kebutuhan_ss": "SS folder daftar PDF literatur terkait (related_works) — file sudah tersedia di logbook/ss/.",
-        "sumber": "2_fitur/logbook/ss/SS-01_Studi_Literatur_Referensi_Scopus.png",
+        "kebutuhan_ss": "SS folder daftar PDF literatur terkait (related_works) — file sudah tersedia di logbook/lampiran/.",
+        "sumber": "2_fitur/logbook/lampiran/SS-01_Studi_Literatur_Referensi_Scopus.png",
     },
     {
         "tanggal": "06/05/2026",
@@ -65,8 +65,8 @@ LOGBOOK_ROWS = [
         "capaian": 100,
         "status_bima": "Perlu Diinput",
         "nama_file": "SS-02_Dataset_DemogPairs_dan_Sampel_Kelas.png",
-        "kebutuhan_ss": "Gambar ringkas struktur kelas & sampel 6 kelas DemogPairs — file sudah tersedia di logbook/ss/.",
-        "sumber": "2_fitur/logbook/ss/SS-02_Dataset_DemogPairs_dan_Sampel_Kelas.png",
+        "kebutuhan_ss": "Gambar ringkas struktur kelas & sampel 6 kelas DemogPairs — file sudah tersedia di logbook/lampiran/.",
+        "sumber": "2_fitur/logbook/lampiran/SS-02_Dataset_DemogPairs_dan_Sampel_Kelas.png",
     },
     {
         "tanggal": "20/05/2026",
@@ -76,8 +76,8 @@ LOGBOOK_ROWS = [
         "capaian": 100,
         "status_bima": "Perlu Diinput",
         "nama_file": "SS-03_Analisis_Distribusi_Dataset_dan_Kebutuhan_Model.png",
-        "kebutuhan_ss": "Grafik distribusi kelas dataset DemogPairs (1.800 citra/kelas, total 10.800) — file sudah tersedia di logbook/ss/.",
-        "sumber": "2_fitur/logbook/ss/SS-03_Analisis_Distribusi_Dataset_dan_Kebutuhan_Model.png",
+        "kebutuhan_ss": "Grafik distribusi kelas dataset DemogPairs (1.800 citra/kelas, total 10.800) — file sudah tersedia di logbook/lampiran/.",
+        "sumber": "2_fitur/logbook/lampiran/SS-03_Analisis_Distribusi_Dataset_dan_Kebutuhan_Model.png",
     },
     {
         "tanggal": "26/05/2026",
@@ -98,8 +98,8 @@ LOGBOOK_ROWS = [
         "capaian": 100,
         "status_bima": "Perlu Diinput",
         "nama_file": "SS-04_Preprocessing_dan_Stratified_Split_80_20.png",
-        "kebutuhan_ss": "SS kode AutoImageProcessor & train_test_split 80:20 (8.640 / 2.160) — file sudah tersedia di logbook/ss/.",
-        "sumber": "2_fitur/logbook/ss/SS-04_Preprocessing_dan_Stratified_Split_80_20.png",
+        "kebutuhan_ss": "SS kode AutoImageProcessor & train_test_split 80:20 (8.640 / 2.160) — file sudah tersedia di logbook/lampiran/.",
+        "sumber": "2_fitur/logbook/lampiran/SS-04_Preprocessing_dan_Stratified_Split_80_20.png",
     },
     {
         "tanggal": "06/07/2026",
@@ -109,8 +109,8 @@ LOGBOOK_ROWS = [
         "capaian": 100,
         "status_bima": "Perlu Diinput",
         "nama_file": "SS-05_Ekstraksi_Fitur_ViT_Emotion_dan_Age.png",
-        "kebutuhan_ss": "SS kode & output ekstraksi embedding 768-D (ViT-Emotion & ViT-Age, 10.800 citra) — file sudah tersedia di logbook/ss/.",
-        "sumber": "2_fitur/logbook/ss/SS-05_Ekstraksi_Fitur_ViT_Emotion_dan_Age.png",
+        "kebutuhan_ss": "SS kode & output ekstraksi embedding 768-D (ViT-Emotion & ViT-Age, 10.800 citra) — file sudah tersedia di logbook/lampiran/.",
+        "sumber": "2_fitur/logbook/lampiran/SS-05_Ekstraksi_Fitur_ViT_Emotion_dan_Age.png",
     },
     {
         "tanggal": "27/07/2026",
@@ -120,8 +120,8 @@ LOGBOOK_ROWS = [
         "capaian": 100,
         "status_bima": "Perlu Diinput",
         "nama_file": "SS-06_Integrasi_Fusi_1536D_dan_Alur_Metode.png",
-        "kebutuhan_ss": "SS kode penggabungan fitur 1.536-D & alur metode 2 fitur — file sudah tersedia di logbook/ss/.",
-        "sumber": "2_fitur/logbook/ss/SS-06_Integrasi_Fusi_1536D_dan_Alur_Metode.png",
+        "kebutuhan_ss": "SS kode penggabungan fitur 1.536-D & alur metode 2 fitur — file sudah tersedia di logbook/lampiran/.",
+        "sumber": "2_fitur/logbook/lampiran/SS-06_Integrasi_Fusi_1536D_dan_Alur_Metode.png",
     },
     {
         "tanggal": "10/08/2026",
@@ -131,8 +131,8 @@ LOGBOOK_ROWS = [
         "capaian": 100,
         "status_bima": "Perlu Diinput",
         "nama_file": "SS-07_Training_GridSearchCV_SVM_288_Konfigurasi.png",
-        "kebutuhan_ss": "SS kode GridSearchCV 288 konfigurasi & tabel 5-fold CV (90,17%) — file sudah tersedia di logbook/ss/.",
-        "sumber": "2_fitur/logbook/ss/SS-07_Training_GridSearchCV_SVM_288_Konfigurasi.png",
+        "kebutuhan_ss": "SS kode GridSearchCV 288 konfigurasi & tabel 5-fold CV (90,17%) — file sudah tersedia di logbook/lampiran/.",
+        "sumber": "2_fitur/logbook/lampiran/SS-07_Training_GridSearchCV_SVM_288_Konfigurasi.png",
     },
     {
         "tanggal": "24/08/2026",
@@ -153,8 +153,8 @@ LOGBOOK_ROWS = [
         "capaian": 100,
         "status_bima": "Perlu Diinput",
         "nama_file": "SS-08_Evaluasi_Confusion_Matrix_92_08.png",
-        "kebutuhan_ss": "Confusion Matrix model 2 fitur (1.989 benar / akurasi 92,08%) dari Draft ID JRC v2.0 — file sudah tersedia di logbook/ss/.",
-        "sumber": "2_fitur/logbook/ss/SS-08_Evaluasi_Confusion_Matrix_92_08.png",
+        "kebutuhan_ss": "Confusion Matrix model 2 fitur (1.989 benar / akurasi 92,08%) dari Draft ID JRC v2.0 — file sudah tersedia di logbook/lampiran/.",
+        "sumber": "2_fitur/logbook/lampiran/SS-08_Evaluasi_Confusion_Matrix_92_08.png",
     },
     {
         "tanggal": "05/10/2026",
@@ -164,8 +164,8 @@ LOGBOOK_ROWS = [
         "capaian": 100,
         "status_bima": "Perlu Diinput",
         "nama_file": "SS-09_Antarmuka_Sistem_Gradio_2_Fitur.png",
-        "kebutuhan_ss": "SS antarmuka web Gradio (Face Race Gender v4) untuk model 2 fitur — file sudah tersedia di logbook/ss/.",
-        "sumber": "2_fitur/logbook/ss/SS-09_Antarmuka_Sistem_Gradio_2_Fitur.png",
+        "kebutuhan_ss": "SS antarmuka web Gradio (Face Race Gender v4) untuk model 2 fitur — file sudah tersedia di logbook/lampiran/.",
+        "sumber": "2_fitur/logbook/lampiran/SS-09_Antarmuka_Sistem_Gradio_2_Fitur.png",
     },
     {
         "tanggal": "26/10/2026",
@@ -175,8 +175,8 @@ LOGBOOK_ROWS = [
         "capaian": 100,
         "status_bima": "Perlu Diinput",
         "nama_file": "SS-10_Simulasi_Uji_Coba_Prediksi_Sistem.png",
-        "kebutuhan_ss": "SS hasil simulasi prediksi Gradio pada sampel citra DemogPairs — file sudah tersedia di logbook/ss/.",
-        "sumber": "2_fitur/logbook/ss/SS-10_Simulasi_Uji_Coba_Prediksi_Sistem.png",
+        "kebutuhan_ss": "SS hasil simulasi prediksi Gradio pada sampel citra DemogPairs — file sudah tersedia di logbook/lampiran/.",
+        "sumber": "2_fitur/logbook/lampiran/SS-10_Simulasi_Uji_Coba_Prediksi_Sistem.png",
     },
     {
         "tanggal": "08/12/2026",
@@ -187,7 +187,7 @@ LOGBOOK_ROWS = [
         "status_bima": "Perlu Diinput",
         "nama_file": "DOC-01_Laporan_Kemajuan_Poster_dan_Audit_Referensi.pdf",
         "kebutuhan_ss": "Ekspor PDF Laporan Kemajuan 2 fitur atau SS Poster 2 fitur + file audit_references.txt.",
-        "sumber": "2_fitur/Laporan Kemajuan 2026 2 fitur - Rezky.docx & 2_fitur/Poster 2 fitur - Rezky.pptx",
+        "sumber": "2_fitur/luaran_bima/Laporan Kemajuan 2026 2 fitur - Rezky.docx & 2_fitur/luaran_bima/Poster 2 fitur - Rezky.pptx",
     },
     {
         "tanggal": "12/12/2026",
@@ -198,24 +198,24 @@ LOGBOOK_ROWS = [
         "status_bima": "Perlu Diinput",
         "nama_file": "DOC-02_Draft_Artikel_JEEEMI_2027.pdf",
         "kebutuhan_ss": "Ekspor PDF dari Draft ID/EN JEEEMI (atau SS halaman OJS submit JEEEMI jika sudah diunggah).",
-        "sumber": "2_fitur/Draft ID - JEEEMI ... - v1.0.docx & 2_fitur/Draft EN - JEEEMI ... - v1.0.docx",
+        "sumber": "2_fitur/manuskrip/jeeemi/Draft ID - JEEEMI ... - v1.0.docx & 2_fitur/manuskrip/jeeemi/Draft EN - JEEEMI ... - v1.0.docx",
     },
 ]
 
 
 CHECKLIST_ROWS = [
-    ("SS-01", "SS-01_Studi_Literatur_Referensi_Scopus.png", "Screenshot (PNG)", "SS folder related_works yang memuat daftar PDF literatur acuan penelitian.", "05/05/2026", "Selesai (Sudah ada di logbook/ss/)"),
-    ("SS-02", "SS-02_Dataset_DemogPairs_dan_Sampel_Kelas.png", "Gambar Python (PNG)", "Sampel citra aktual 6 kelas DemogPairs (1.800 citra/kelas, total 10.800) dari dataset lokal.", "13/05/2026", "Selesai (Sudah ada di logbook/ss/)"),
-    ("SS-03", "SS-03_Analisis_Distribusi_Dataset_dan_Kebutuhan_Model.png", "Gambar Python (PNG)", "Grafik batang distribusi kelas DemogPairs (1.800 citra/kelas, total 10.800).", "20/05/2026", "Selesai (Sudah ada di logbook/ss/)"),
-    ("SS-04", "SS-04_Preprocessing_dan_Stratified_Split_80_20.png", "Screenshot Kode (PNG)", "Cuplikan kode AutoImageProcessor & train_test_split 80:20 (8.640 / 2.160).", "15/06/2026", "Selesai (Sudah ada di logbook/ss/)"),
-    ("SS-05", "SS-05_Ekstraksi_Fitur_ViT_Emotion_dan_Age.png", "Screenshot Kode (PNG)", "Cuplikan kode & output ekstraksi [CLS] 768-D untuk ViT-Emotion & ViT-Age (10.800 citra).", "06/07/2026", "Selesai (Sudah ada di logbook/ss/)"),
-    ("SS-06", "SS-06_Integrasi_Fusi_1536D_dan_Alur_Metode.png", "Screenshot Kode (PNG)", "Cuplikan kode penggabungan fitur 1.536-D & diagram alur metode 2 fitur.", "27/07/2026", "Selesai (Sudah ada di logbook/ss/)"),
-    ("SS-07", "SS-07_Training_GridSearchCV_SVM_288_Konfigurasi.png", "Screenshot Kode (PNG)", "Cuplikan kode GridSearchCV 288 konfigurasi & tabel hasil 5-fold CV (90,17%).", "10/08/2026", "Selesai (Sudah ada di logbook/ss/)"),
-    ("SS-08", "SS-08_Evaluasi_Confusion_Matrix_92_08.png", "Gambar (PNG)", "Confusion Matrix model 2 fitur (1.989 benar / 92,08%) diambil dari Draft ID JRC v2.0.", "14/09/2026", "Selesai (Sudah ada di logbook/ss/)"),
-    ("SS-09", "SS-09_Antarmuka_Sistem_Gradio_2_Fitur.png", "Screenshot UI (PNG)", "Screenshot antarmuka web Gradio 2-fitur (ViT-Emotion + ViT-Age + SVM).", "05/10/2026", "Selesai (Sudah ada di logbook/ss/)"),
-    ("SS-10", "SS-10_Simulasi_Uji_Coba_Prediksi_Sistem.png", "Screenshot UI (PNG)", "Screenshot simulasi uji coba prediksi citra wajah pada antarmuka Gradio 2-fitur.", "26/10/2026", "Selesai (Sudah ada di logbook/ss/)"),
-    ("DOC-01", "DOC-01_Laporan_Kemajuan_Poster_dan_Audit_Referensi.pdf", "Ekspor PDF", "Save as PDF dari 2_fitur/Laporan Kemajuan 2026 2 fitur - Rezky.docx dan 2_fitur/Poster 2 fitur - Rezky.pptx.", "08/12/2026", "Selesai (Sudah ada di logbook/ss/)"),
-    ("DOC-02", "DOC-02_Draft_Artikel_JEEEMI_2027.pdf", "Ekspor PDF / SS OJS", "Save as PDF dari 2_fitur/Draft ID - JEEEMI ... - v1.0.docx (atau Draft EN JEEEMI terbaru); jika sudah submit, sertakan SS bukti submit OJS JEEEMI.", "12/12/2026", "Selesai (Sudah ada di logbook/ss/)"),
+    ("SS-01", "SS-01_Studi_Literatur_Referensi_Scopus.png", "Screenshot (PNG)", "SS folder related_works yang memuat daftar PDF literatur acuan penelitian.", "05/05/2026", "Selesai (Sudah ada di logbook/lampiran/)"),
+    ("SS-02", "SS-02_Dataset_DemogPairs_dan_Sampel_Kelas.png", "Gambar Python (PNG)", "Sampel citra aktual 6 kelas DemogPairs (1.800 citra/kelas, total 10.800) dari dataset lokal.", "13/05/2026", "Selesai (Sudah ada di logbook/lampiran/)"),
+    ("SS-03", "SS-03_Analisis_Distribusi_Dataset_dan_Kebutuhan_Model.png", "Gambar Python (PNG)", "Grafik batang distribusi kelas DemogPairs (1.800 citra/kelas, total 10.800).", "20/05/2026", "Selesai (Sudah ada di logbook/lampiran/)"),
+    ("SS-04", "SS-04_Preprocessing_dan_Stratified_Split_80_20.png", "Screenshot Kode (PNG)", "Cuplikan kode AutoImageProcessor & train_test_split 80:20 (8.640 / 2.160).", "15/06/2026", "Selesai (Sudah ada di logbook/lampiran/)"),
+    ("SS-05", "SS-05_Ekstraksi_Fitur_ViT_Emotion_dan_Age.png", "Screenshot Kode (PNG)", "Cuplikan kode & output ekstraksi [CLS] 768-D untuk ViT-Emotion & ViT-Age (10.800 citra).", "06/07/2026", "Selesai (Sudah ada di logbook/lampiran/)"),
+    ("SS-06", "SS-06_Integrasi_Fusi_1536D_dan_Alur_Metode.png", "Screenshot Kode (PNG)", "Cuplikan kode penggabungan fitur 1.536-D & diagram alur metode 2 fitur.", "27/07/2026", "Selesai (Sudah ada di logbook/lampiran/)"),
+    ("SS-07", "SS-07_Training_GridSearchCV_SVM_288_Konfigurasi.png", "Screenshot Kode (PNG)", "Cuplikan kode GridSearchCV 288 konfigurasi & tabel hasil 5-fold CV (90,17%).", "10/08/2026", "Selesai (Sudah ada di logbook/lampiran/)"),
+    ("SS-08", "SS-08_Evaluasi_Confusion_Matrix_92_08.png", "Gambar (PNG)", "Confusion Matrix model 2 fitur (1.989 benar / 92,08%) diambil dari Draft ID JRC v2.0.", "14/09/2026", "Selesai (Sudah ada di logbook/lampiran/)"),
+    ("SS-09", "SS-09_Antarmuka_Sistem_Gradio_2_Fitur.png", "Screenshot UI (PNG)", "Screenshot antarmuka web Gradio 2-fitur (ViT-Emotion + ViT-Age + SVM).", "05/10/2026", "Selesai (Sudah ada di logbook/lampiran/)"),
+    ("SS-10", "SS-10_Simulasi_Uji_Coba_Prediksi_Sistem.png", "Screenshot UI (PNG)", "Screenshot simulasi uji coba prediksi citra wajah pada antarmuka Gradio 2-fitur.", "26/10/2026", "Selesai (Sudah ada di logbook/lampiran/)"),
+    ("DOC-01", "DOC-01_Laporan_Kemajuan_Poster_dan_Audit_Referensi.pdf", "Ekspor PDF", "Save as PDF dari 2_fitur/luaran_bima/Laporan Kemajuan 2026 2 fitur - Rezky.docx dan 2_fitur/luaran_bima/Poster 2 fitur - Rezky.pptx.", "08/12/2026", "Selesai (Sudah ada di logbook/lampiran/)"),
+    ("DOC-02", "DOC-02_Draft_Artikel_JEEEMI_2027.pdf", "Ekspor PDF / SS OJS", "Save as PDF dari 2_fitur/manuskrip/jeeemi/Draft ID - JEEEMI ... - v1.0.docx (atau Draft EN JEEEMI terbaru); jika sudah submit, sertakan SS bukti submit OJS JEEEMI.", "12/12/2026", "Selesai (Sudah ada di logbook/lampiran/)"),
 ]
 
 
@@ -296,7 +296,7 @@ def build_workbook():
         headers1,
     )
 
-    ss_dir = OUT_DIR / "ss"
+    ss_dir = OUT_DIR / "lampiran"
     for idx, row_data in enumerate(LOGBOOK_ROWS, start=1):
         r = 4 + idx
         is_existing = row_data["status_bima"].startswith("Sudah")

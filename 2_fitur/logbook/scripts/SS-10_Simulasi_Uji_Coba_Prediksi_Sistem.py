@@ -11,9 +11,10 @@ from PIL import Image, ImageDraw, ImageFont
 from playwright.sync_api import sync_playwright
 from sklearn.model_selection import train_test_split
 
-SS_DIR = Path(__file__).resolve().parent
-SS09_PY = SS_DIR / "SS-09_Antarmuka_Sistem_Gradio_2_Fitur.py"
-OUT_PNG = Path(__file__).with_suffix(".png")
+SCRIPTS_DIR = Path(__file__).resolve().parent
+SS_DIR = SCRIPTS_DIR.parent / "lampiran"
+SS09_PY = SCRIPTS_DIR / "SS-09_Antarmuka_Sistem_Gradio_2_Fitur.py"
+OUT_PNG = SS_DIR / Path(__file__).with_suffix(".png").name
 CHROME_EXE = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 
 FONT_REG = r"C:\Windows\Fonts\arial.ttf"
@@ -218,7 +219,7 @@ def compose_figure(trials: list[dict], out_path: Path) -> None:
     )
     draw.text(
         (pad, note_y + 32),
-        "Akurasi uji model pada 2.160 citra: 92,08% (1.989 benar). Sumber: 2_fitur/logbook/ss/SS-09_Antarmuka_Sistem_Gradio_2_Fitur.py",
+        "Akurasi uji model pada 2.160 citra: 92,08% (1.989 benar). Sumber: 2_fitur/logbook/scripts/SS-09_Antarmuka_Sistem_Gradio_2_Fitur.py",
         font=f_note,
         fill="#4B5563",
     )

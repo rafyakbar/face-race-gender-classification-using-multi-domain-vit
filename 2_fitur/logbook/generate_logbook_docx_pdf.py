@@ -16,7 +16,7 @@ from generate_logbook import CHECKLIST_ROWS, LOGBOOK_ROWS, OUT_DIR
 
 
 OUT_DOCX = OUT_DIR / "Logbook Rezky 2 Fitur.docx"
-SS_DIR = OUT_DIR / "ss"
+SS_DIR = OUT_DIR / "lampiran"
 SS10_MANIFEST = SS_DIR / "SS-10_Percobaan_hasil.json"
 SS10_MAIN = "SS-10_Simulasi_Uji_Coba_Prediksi_Sistem.png"
 

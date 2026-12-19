@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont
 REPO_ROOT = Path(__file__).resolve().parents[3]
 NB_EMO = REPO_ROOT / "3_fitur" / "experiment" / "code" / "1.1_vit-emotion_demogpairs.ipynb"
 NB_AGE = REPO_ROOT / "3_fitur" / "experiment" / "code" / "1.1_vit-age_demogpairs.ipynb"
-OUT_PNG = Path(__file__).with_suffix(".png")
+OUT_PNG = Path(__file__).resolve().parent.parent / "lampiran" / Path(__file__).with_suffix(".png").name
 
 
 def load_font(candidates, size):

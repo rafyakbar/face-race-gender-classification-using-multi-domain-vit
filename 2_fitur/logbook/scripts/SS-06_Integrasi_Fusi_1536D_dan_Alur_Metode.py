@@ -13,7 +13,7 @@ NB_215 = (
     / "notebook_old"
     / "2.1.5_svm_vit-emotion-age_demogpairs.ipynb"
 )
-OUT_PNG = Path(__file__).with_suffix(".png")
+OUT_PNG = Path(__file__).resolve().parent.parent / "lampiran" / Path(__file__).with_suffix(".png").name
 
 
 def load_font(candidates, size):

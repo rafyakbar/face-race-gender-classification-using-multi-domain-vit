@@ -17,9 +17,10 @@ from sklearn.svm import SVC
 from transformers import AutoImageProcessor, AutoModelForImageClassification
 
 V4_DIR = Path(r"D:\Rafy\Research\Face Race Gender v4")
-SS_DIR = Path(__file__).resolve().parent
-MODEL_PKL = SS_DIR / "clf_demogpairs_svm_vit-emotion-age_SVC.pkl"
-OUT_PNG = Path(__file__).with_suffix(".png")
+LOGBOOK_DIR = Path(__file__).resolve().parent.parent
+SS_DIR = LOGBOOK_DIR / "lampiran"
+MODEL_PKL = LOGBOOK_DIR / "model" / "clf_demogpairs_svm_vit-emotion-age_SVC.pkl"
+OUT_PNG = SS_DIR / Path(__file__).with_suffix(".png").name
 CHROME_EXE = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 
 DEMOGPAIRS_CLASSES = [

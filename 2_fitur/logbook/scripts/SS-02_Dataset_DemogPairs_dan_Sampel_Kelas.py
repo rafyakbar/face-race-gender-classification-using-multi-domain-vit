@@ -2,7 +2,8 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 DATASET_DIR = Path(r"D:\Rafy\Research\Face Race Gender v4\dataset\demogpairs")
-OUT_PNG = Path(__file__).with_suffix(".png")
+OUT_DIR = Path(__file__).resolve().parent.parent / "lampiran"
+OUT_PNG = OUT_DIR / Path(__file__).with_suffix(".png").name
 
 
 def load_font(candidates, size):
