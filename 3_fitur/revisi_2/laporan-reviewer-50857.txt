@@ -1,0 +1,157 @@
+Laporan reviewer — Access-2026-50857 (resubmission)
+Dec 20, 2026 · @S2 Informatika Unesa
+
+Ringkasan penilaian
+Rekomendasi reviewer simulasi: Major Revision. Revisi ini sudah menutup sebagian besar komentar putaran pertama: protokol subject-disjoint, rekonsiliasi grid hyperparameter, uji McNemar, dan profil efisiensi. Namun masih ada empat celah yang hampir pasti ditanyakan kembali oleh Reviewer #2 dan editor.
+Klaim “0% identity leakage” belum aman. DemogPairs disusun dari foto selebritas web, sementara ViT-Face di-fine-tune pada VGGFace2 dan ViT-Age pada IMDB-WIKI. Identitas uji bisa saja sudah dilihat backbone saat pre-training.
+Uji statistik memperlakukan 2.160 citra sebagai sampel independen. Kenyataannya hanya ada 120 subjek uji × 18 citra. McNemar dan Wilson CI menjadi terlalu optimistis.
+“Predictive parity” dan “saturation” disimpulkan dari p yang tidak signifikan. Tidak signifikan tidak sama dengan setara. Selain itu, “predictive parity” adalah istilah fairness baku (kesetaraan PPV antar-grup), jadi pemakaiannya di sini menyesatkan.
+Respons ke Reviewer #1 butir 6 (pembanding) masih lemah. Dari 12 baris Tabel 16, sembilan adalah ablasi internal dan dua lainnya karya penulis sendiri dengan protokol bocor. Belum ada metode eksternal yang diuji ulang pada split subject-disjoint.
+Selain itu, ada sekitar 20 inkonsistensi kecil antara manuskrip dan response letter (angka 1.027×, pasangan p-value, 31.920 fit, MB vs MiB, dll.). Semuanya mudah diperbaiki dan dirinci di bawah.
+Semua angka inti sudah saya verifikasi ulang dan konsisten: akurasi ↔ jumlah benar (1.915/2.160, 1.914/2.160, dst.), Wilson CI, nilai χ² Edwards, jumlah baris confusion matrix (360 per kelas), dekomposisi galat 165 + 80 = 245, serta rata-rata macro di Tabel 15.
+
+Isu mayor pada manuskrip
+Tujuh isu ini menyentuh validitas klaim utama. Masing-masing diberi saran perbaikan konkret.
+
+M1. Potensi kebocoran identitas di level backbone (Sec. III-A, III-B, IV-B, IV-E, V)
+Naskah berulang kali mengklaim “0% identity leakage”, “absolute elimination of identity leakage”, dan “guarantees”. Klaim itu hanya berlaku untuk split train/test classifier hilir. DemogPairs (Hupont & Fernández, 2019) berisi foto selebritas dari dataset wajah web publik. ViT-Face di-fine-tune pada VGGFace2 (9.131 selebritas) dan ViT-Age pada IMDB-WIKI (selebritas IMDb/Wikipedia). Kemungkinan besar sebagian identitas, bahkan citra, DemogPairs sudah dilihat backbone saat fine-tuning.
+
+Saran:
+Periksa dan laporkan sumber citra DemogPairs menurut makalah aslinya [25], lalu tuliskan overlap yang mungkin terjadi dengan VGGFace2 dan IMDB-WIKI.
+Jika bisa, lakukan audit overlap: cocokkan nama identitas DemogPairs dengan daftar identitas VGGFace2, atau gunakan pencocokan embedding.
+Ganti klaim absolut menjadi: “0% subject overlap between the downstream training and test partitions”. Tambahkan backbone-level overlap sebagai limitation.
+Hapus kata “guarantees”, “absolute”, dan “strictly independent” untuk subjek uji.
+
+M2. Unit analisis statistik: citra vs subjek (Sec. III-H, IV-A, IV-B, Tabel 7–10, 14)
+Naskah menulis “all 2,160 independent test samples”. Padahal 18 citra per subjek sangat berkorelasi. Unit independen yang sebenarnya adalah 120 subjek. Akibatnya Wilson CI (±~1,3 pp) terlalu sempit dan p-value McNemar terlalu kecil. Selain itu hanya ada satu split subject-disjoint deterministik, sehingga variasi antar-split tidak diketahui.
+
+Saran:
+Laporkan CI 95% dengan cluster bootstrap pada level subjek (resample 120 subjek, ≥1.000 iterasi). Uji perbedaan antar-model dengan paired cluster bootstrap atau permutation test pada level subjek.
+Ulangi evaluasi pada beberapa split subject-disjoint (mis. 5× dengan seed berbeda, atau nested StratifiedGroupKFold atas 600 subjek). Laporkan mean ± SD.
+Tambahkan koreksi perbandingan berganda (Holm–Bonferroni) untuk lima uji di Tabel 14.
+Jika tetap memakai McNemar per-citra, nyatakan asumsi independensi itu sebagai limitation.
+
+M3. “Predictive parity” dan “inferentially equivalent” (Abstract, Sec. I kontribusi 3, IV-B, V)
+p = 1,0000 hanya berarti tidak ada bukti perbedaan. Itu bukan bukti kesetaraan. Ada dua catatan lain:
+Dengan selisih bersih 1 citra, χ² Edwards selalu 0 dan binomial eksak selalu p = 1, berapa pun jumlah pasangan diskordan (b + c). Kalimat “classification discordance of only a single image” (Sec. IV-B) salah jika b + c > 1. Kemungkinan besar LR dan SVM-RBF berbeda prediksi pada puluhan citra. Laporkan b dan c.
+“Predictive parity” adalah definisi fairness baku (kesetaraan PPV/presisi antar-grup; Chouldechova, 2017). Dalam naskah tentang fairness, istilah ini akan dibaca dengan makna tersebut.
+
+Saran: ganti dengan “statistically indistinguishable accuracy” atau “comparable performance”. Jika ingin klaim kesetaraan, gunakan uji ekuivalensi (TOST) dengan margin yang ditetapkan, mis. ±1 pp, plus CI selisih akurasi. Ganti “proves” dengan “indicates” atau “supports” di Abstract dan Sec. I.
+
+M4. Klaim mekanistik tanpa bukti (“asymptotic saturation”, “orthogonality”, “Hilbert space”)
+Kesimpulan “asymptotic non-linear feature saturation” hanya didasarkan pada satu uji yang tidak signifikan (+0,18 pp, p = 0,734). “Orthogonality of aging information” (Eq. 4 dan Sec. IV-B) juga tidak pernah diukur. Ini persis jenis interpretasi berlebih yang dikritik Reviewer #2 butir 9.
+
+Saran:
+Ubah menjadi pernyataan deskriptif: “adding the age domain yields no statistically detectable gain for the RBF-SVM”.
+Jika ingin mempertahankan klaim komplementaritas, tambahkan analisis sederhana: CKA atau CCA antar-embedding domain, atau korelasi rata-rata antar-blok fitur. Uji juga SVM kernel linear pada fitur yang sama untuk memisahkan efek kernel dari efek fitur.
+Hapus kata “orthogonal” pada Eq. (4); konkatenasi tidak menjamin ortogonalitas.
+
+M5. Pembanding eksternal (Sec. IV-E, Tabel 16)
+Reviewer #1 meminta perbandingan dengan lebih banyak metode. Tabel 16 hanya memuat dua karya penulis sendiri ([19], [20]) dengan protokol bocor, ditambah ablasi internal. Selain itu, label “Proposed Tri-Domain + SVM (Stratified)” bertentangan dengan pernyataan bahwa hasil stratified bersifat pseudo-optimistis.
+
+Saran (minimal dua baseline eksternal, pada split subject-disjoint yang sama):
+Fine-tuning end-to-end ViT-B/16 (in21k) dan/atau ResNet-50 pada 6 kelas.
+Linear probe dari backbone umum (CLIP ViT-B/16 atau DINOv2) untuk menunjukkan nilai tambah backbone domain-spesifik.
+Reproduksi Dual-ViT + SVM [19] dan MD-ViT + XGBoost [20] pada split subject-disjoint. Ini murah karena kodenya milik penulis sendiri, dan langsung menjawab pertanyaan novelty.
+Ubah label baris stratified menjadi “Tri-Domain + SVM (leaky protocol, ablation)”, bukan “Proposed”.
+
+M6. Novelty terhadap MD-ViT [20]
+[20] (penulis yang sama, Des 2025) sudah berjudul “Multidomain vision transformer fusion for fair demographic attribute recognition”. Naskah tidak pernah menjelaskan domain apa yang dipakai [20] dan apa bedanya dengan studi ini. Reviewer #2 butir 1 meminta hal ini secara eksplisit.
+
+Saran: tambahkan satu paragraf atau tabel kecil di akhir Sec. II-C: [19] vs [20] vs studi ini (domain, backbone, classifier, protokol split, uji statistik, analisis efisiensi). Nyatakan delta secara jujur. Jika domain tri-domain sudah ada di [20], kontribusi utama naskah ini adalah protokol evaluasi dan karakterisasi statistik. Framing judul dan abstrak sebaiknya ikut menyesuaikan.
+
+M7. Kerangka fairness (Sec. III-H, IV-C)
+EOD dalam literatur (Hardt et al., 2016) mengukur perbedaan TPR suatu prediksi antar-grup atribut sensitif. Di sini atribut sensitif adalah label target. “EOD” yang dihitung sebenarnya disparitas recall per kelas. Selain itu, dari Gambar 4: EOD single-Face = 13,06 pp (92,78 − 79,72), dual Emotion ⊕ Face = 9,44 pp, dan tri-domain = 9,72 pp. Artinya, penambahan domain usia sedikit memperlebar disparitas dan menurunkan recall Black Females (310 → 305). Temuan ini tidak dibahas.
+
+Saran: sebut metrik ini “class-wise recall disparity (EOD-style)”. Laporkan nilainya untuk ketiga konfigurasi, dan bahas penurunan recall Black Females. Ganti frasa “prediction stability” di Abstract dan Conclusion: gap 9,72 pp bukan “stabil”. Pertimbangkan pula paragraf etika singkat tentang klasifikasi ras/gender otomatis (risiko penyalahgunaan, gender biner, kategori ras makro), karena naskah memotivasi aplikasi forensik dan kontrol akses.
+
+Isu minor dan inkonsistensi pada manuskrip
+Semua butir di bawah bisa diperbaiki tanpa eksperimen baru, kecuali yang ditandai “cek ulang”.
+
+| # | Lokasi | Masalah | Perbaikan |
+| --- | --- | --- | --- |
+| m1 | Sec. IV-A ¶6, Abstract respons R1#5 & R2#8 | “1,027 times faster”: 4,6785 / 0,0046 = 1.017× | Tulis “≈1,017×” atau sebutkan bahwa rasio dihitung dari nilai tak-dibulatkan dan cantumkan nilainya |
+| m2 | Sec. IV-A ¶6, Tabel 12 | “LR 9.3× faster than SVM” membandingkan grid yang berbeda ukuran (480 vs 1.440 fit). Per fit: 6,85 s vs 21,3 s (≈3,1×) | Laporkan waktu per fit atau waktu satu refit final, selain total grid search |
+| m3 | Tabel 12 | Kolom “RAM Consumption” bernilai sama (18,98) untuk semua classifier; itu ukuran array uji, bukan memori model. 2.160×2.304×4 B = 18,98 MiB (19,9 MB) | Ganti judul kolom menjadi “Test feature array (MiB)” atau ukur peak memory classifier; seragamkan MB/MiB |
+| m4 | Sec. IV-A ¶6 | Cache 30,8 MB/domain tidak cocok dengan float32: 10.800×768×4 B = 33,2 MB (31,6 MiB) | Cek ulang format penyimpanan (npz terkompresi? float16?) dan nyatakan |
+| m5 | Sec. IV-B ¶2, IV-D ¶3 | p-value tertukar: teks "χ² = 7.10, p = 0.0073" dan "χ² = 0.12, p = 0.7343" memakai p binomial eksak; Tabel 14 McNemar = 0,0077 dan 0,7341. IV-D menyebut “McNemar’s test (p = 0.0073)” | Pasangkan χ² dengan p McNemar, atau tulis “exact binomial p” secara eksplisit |
+| m6 | Sec. IV-D ¶3 | Reduksi galat lintas-ras 185 → 165 dikaitkan dengan p = 0,0073, padahal uji itu untuk akurasi keseluruhan. “Declining significantly from 194” juga tanpa uji | Hapus atribusi p atau lakukan uji khusus; ganti “significantly” dengan “from 194 to 165” |
+| m7 | Sec. IV-B ¶1 | RF disebut “low-capacity model”; RF dengan depth=None dapat menghafal identitas. Selisih Stratified − Disjoint juga bercampur dengan perbedaan isi test set | Ganti dengan “models with smoother decision boundaries” atau hapus label kapasitas; sebutkan bahwa kedua test set berbeda |
+| m8 | Sec. IV-E ¶2 | “pseudo-optimism ... of 5.04 pp” membandingkan SVM-stratified (93,70) dengan LR-disjoint (88,66), lintas classifier | Hapus angka 5,04; cukup −4,07 pp (LR) dan −5,09 pp (SVM) |
+| m9 | Sec. IV-A ¶2 | GNB: “multivariate Gaussian distribution” keliru; GNB memakai Gaussian univariat per fitur. Semua konfigurasi GNB memakai PCA 0,75 (komponen tidak berkorelasi), jadi argumen “korelasi meningkat” lemah | Perbaiki istilah; lunakkan penjelasan menjadi hipotesis |
+| m10 | Sec. IV-A ¶1 | “orthogonal random tree splits” | “axis-aligned splits” |
+| m11 | Tabel 5 | “Regularization Strength 0.01–10”: di scikit-learn C adalah inverse regularization strength | “Inverse regularization strength C” |
+| m12 | Sec. I ¶4–5 | Kalimat ganda: “To bridge these gaps, this study proposes a tri-domain ViT fusion...” lalu paragraf berikut “To address these gaps, this study proposes...” | Hapus kalimat terakhir ¶4 |
+| m13 | Sec. II-A Eq. (1), II-B Eq. (2), II-C Eq. (4) | KELM tidak dipakai di studi ini; Eq. (2) = Eq. (5); Eq. (4) = Eq. (8). Persamaan ditambahkan hanya untuk memenuhi R1#2 | Pertahankan Eq. (3); ganti Eq. (1) dengan formulasi yang relevan (mis. SVM dual/kernel trick yang memang dipakai) atau hapus; rujuk Eq. (5) dan (8) alih-alih menduplikasi |
+| m14 | Gambar 1 | Urutan blok: ekstraksi & fusi fitur sebelum “Subject-Disjoint Split”, sedangkan teks Sec. III menyebut split dilakukan lebih dahulu. Blok evaluasi tidak memuat McNemar, Wilson CI, EOD | Samakan urutan atau beri catatan bahwa ekstraksi frozen tidak bergantung split; tambahkan uji statistik & EOD |
+| m15 | Gambar 3 | Satu jalur patch-embedding tampak bercabang ke tiga ViT, padahal teks menyatakan tahap 1–4 berjalan terpisah per backbone. Encoder 12 layer tidak terlihat | Tambahkan label “×3, per backbone” pada tahap 1–4 dan blok “12× Transformer encoder” |
+| m16 | Sec. III-B, III Overview | Embedding disebut memuat “craniofacial geometry”, “biological aging morphology” — interpretasi isi embedding yang tidak diuji (relevan dengan R2#9) | “identity-oriented / expression-oriented / age-oriented representations” |
+| m17 | Abstract, III Overview, IV-C, V | Bahasa berlebih: “proves”, “objectively and without bias”, “prediction stability”, “ultra-lightweight”, “real-world scenarios” (DemogPairs adalah citra terkurasi) | Netralkan |
+| m18 | Referensi | Rujukan kanonik tidak ada: ViT (Dosovitskiy et al., 2021), Transformer (Vaswani et al., 2017), RF (Breiman, 2001), SVM (Cortes & Vapnik, 1995), McNemar (1947)/Edwards (1948), Wilson (1927), EOD (Hardt et al., 2016), Gender Shades (Buolamwini & Gebru, 2018), NIST FRVT (Grother et al., NISTIR 8280), VGGFace2, FER-2013, UTKFace, IMDB-WIKI, FairFace | Tambahkan |
+| m19 | Referensi | Banyak sitasi di luar domain untuk konsep generik: [33] intrusi sistem kontrol daya, [36] sensor MEMS, [37] anotasi sel, [49] supresi viral HIV, [44]/[47] metrik medis, [51] halaman web scikit-learn untuk kernel RBF. Klaim “NIST evaluations” didukung [3], [4] yang bukan laporan NIST | Ganti dengan rujukan kanonik (m18); IEEE Access peka terhadap citation padding |
+| m20 | Sec. IV-D | Akurasi per subgrup turun untuk Black Females dari dual ke tri (310 → 305) dan untuk Asian Females naik (304 → 312); narasi “consistent cumulative error reduction” hanya benar secara agregat | Tambahkan satu kalimat kualifikasi |
+| m21 | Gambar 2, 3 | Wajah selebritas yang dapat dikenali dipublikasikan; aturan penggunaan DemogPairs melarang reproduksi untuk tujuan komersial | Pastikan izin/kebijakan IEEE; pertimbangkan blur atau ilustrasi lain |
+| m22 | Sec. V ¶1 | “six intersectional classes from three macro-racial groups” tanpa “and two genders” | Lengkapi |
+| m23 | Sec. III-B | Detail di response letter (12 attention heads, interpolasi bilinear, rescale 1/255, tanpa detektor wajah) belum ada di naskah; batch size ekstraksi tidak dilaporkan (penting untuk 39,7 ms/citra) | Masukkan ke naskah |
+| m24 | Sec. IV-B | Angka 593/600 subjek overlap pada split lama (ada di respons R2#2) tidak tercantum di naskah | Tambahkan ke teks atau catatan Tabel 13 |
+| m25 | Tabel 13 | Kolom “Leakage Severity” (Low/Very Low/High (Corrected)) subjektif tanpa ambang | Hapus kolom atau definisikan ambangnya |
+| m26 | Index Terms | “face recognition” tidak tepat (tugasnya klasifikasi atribut) | “facial attribute classification”, “algorithmic fairness”, “subject-disjoint evaluation” |
+
+Angka berikut sudah diverifikasi benar dan tidak perlu diubah: total grid 912 = 288 + 96 + 288 + 240; 168 konfigurasi SVM efektif (24 + 48 + 96); 4.560 × 7 = 31.920 fit; waktu ekstraksi (124,50 ms; 1.344,64 s; 22 m 25 s); Wilson CI LR [87,25; 89,93]; jumlah χ² Edwards konsisten dengan selisih bersih (49, 53, 26, 4, 1 citra); seluruh baris Gambar 4 berjumlah 360; dekomposisi 194 / 185 / 165 galat lintas-ras intra-gender; precision, recall, F1, dan OvR accuracy di Tabel 15 cocok dengan Gambar 4(c).
+
+Koreksi Response to Reviewers
+Rujukan halaman di response letter sudah saya cocokkan satu per satu dengan PDF, dan semuanya tepat. Masalah utamanya: beberapa klaim di letter tidak ada di naskah, beberapa angka tidak cocok, dan beberapa respons belum menjawab inti komentar.
+
+Catatan umum
+Tambahkan paragraf pembuka singkat yang merangkum perubahan besar: protokol subject-disjoint baru, semua angka utama berubah, tabel dinomori ulang. Reviewer akan langsung tahu bahwa 93,70% kini hanya ablasi.
+Sebutkan penomoran ulang tabel. Reviewer #2 merujuk “Table 12” lama, yang sekarang menjadi Tabel 16.
+Prinsip penting: setiap detail teknis yang dijelaskan di letter harus juga ada di naskah. Reviewer meminta perbaikan pada paper, bukan hanya penjelasan di surat.
+Kalimat “we also kindly request the Editor to assign the same reviewers” boleh dipertahankan, tetapi keputusan ini sepenuhnya hak editor. Pertimbangkan versi yang lebih netral: “We would welcome the opportunity for the original reviewers to evaluate the revised manuscript.”
+
+Reviewer #1
+
+| Butir | Status | Koreksi |
+| --- | --- | --- |
+| R1#1 Intro | Cukup | Hapus frasa “strict discipline of at most two citations per sentence”; tidak relevan bagi reviewer. Sebutkan perkiraan pengurangan panjang (mis. “from X to Y words”). Perbaiki juga kalimat ganda di ¶4–5 (m12) sebelum mengklaim intro sudah diringkas |
+| R1#2 Related works | Perlu diperkuat | Eq. (1) KELM tidak dipakai, Eq. (2) dan (4) duplikat Eq. (5) dan (8) (m13). Reviewer bisa menilai ini sebagai kosmetik. Jelaskan relevansi tiap persamaan atau ganti |
+| R1#3 Gambar 3 | Cukup | Tambahkan bahwa tahap 1–4 direplikasi per backbone dan blok encoder kini terlihat (setelah gambar diperbaiki, m15) |
+| R1#4 Gambar 4 | Baik | Tambahkan satu kalimat tentang penurunan recall Black Females dari dual ke tri (m20) agar pembahasan tidak terkesan selektif |
+| R1#5 Dataset & waktu | Perlu koreksi angka | “1,027× (>1,000×)” → “≈1,017×” (m1). Sebutkan bahwa “9.3×” adalah waktu grid search total dengan jumlah fit berbeda, atau laporkan waktu per fit (m2) |
+| R1#6 Pembanding | Lemah | Inti permintaan (“more methods”) belum terpenuhi: 9 dari 12 baris adalah ablasi internal, dua sisanya karya sendiri. Tambahkan baseline eksternal pada split yang sama (M5). Seragamkan label: letter menyebut “our historical baseline”, tabel menyebut “Proposed Tri-Domain + SVM” |
+| R1#7 Conclusion | Cukup | Setelah M3/M7, perbarui kutipan kesimpulan di letter (“predictive parity”, “prediction stability”) agar identik dengan naskah final |
+
+Reviewer #2
+
+| Butir | Status | Koreksi |
+| --- | --- | --- |
+| R2#1 Novelty | Lemah | Belum ada pembeda eksplisit terhadap MD-ViT [20] karya sendiri. Tambahkan tabel/paragraf perbandingan [19] vs [20] vs studi ini (M6) dan kutip di letter. Hindari menyebut “5.09 pp” sebagai efek memorisasi murni (test set berbeda, m7) |
+| R2#2 Data leakage | Baik, tapi klaim berlebih | Masukkan angka 593/600 ke naskah (m24). Ganti “0% identity leakage” dengan “0% subject overlap between downstream partitions” dan akui potensi overlap backbone pre-training (M1). Reviewer #2 sangat mungkin mengangkat hal ini |
+| R2#3 Reproducibility | Perlu dipindah ke naskah | 12 heads, interpolasi bilinear, rescale 1/255 ke [−1, 1], tanpa face detector, dan batch size ekstraksi harus masuk Sec. III-B (m23). Akan lebih kuat jika kode dan indeks split subjek dirilis (GitHub/Zenodo); tambahkan ke Data Availability |
+| R2#4 Hyperparameter | Benar secara aritmetika | Letter mengklaim Sec. III-G menulis “totaling 31,920 cross-validation fits”, tetapi angka 31.920 tidak ada di naskah. Tambahkan ke III-G. Pertimbangkan juga menyebut bahwa 120 kombinasi SVM redundan tetap dieksekusi oleh GridSearchCV |
+| R2#5 Statistik | Perlu perbaikan | (a) Jawab langsung klaim lama: nyatakan bahwa klaim superioritas tri-domain SVM pada split lama (93,29 → 93,70; p = 0,3057) telah dicabut. (b) Uji Tri-SVM vs Face ⊕ Age (χ² = 6,82; p = 0,0086) ada di letter tetapi tidak di Tabel 14; tambahkan ke tabel atau hapus dari letter. (c) Laporkan b dan c untuk LR vs SVM; ganti “predictive parity” (M3). (d) Akui unit analisis per-citra dan tambahkan analisis level subjek (M2) |
+| R2#6 Fairness | Baik | Ganti nama metrik menjadi “class-wise recall disparity (EOD-style)” dan laporkan nilainya untuk ketiga konfigurasi (13,06 / 9,44 / 9,72 pp) (M7). Kalimat kualifikasi saat ini terlalu bertele-tele (“no overclaim of complete demographic fairness” dalam kurung); ringkas |
+| R2#7 Baseline comparison | Cukup | Tambahkan bahwa “Table 12” yang dirujuk reviewer kini Tabel 16. Ubah label baris stratified “Proposed” (M5) |
+| R2#8 Efisiensi | Perlu koreksi angka | 1.027× → ≈1.017×; 30,8 MB/domain tidak cocok dengan float32 (33,2 MB) — cek ulang; 18,98 adalah MiB. Letter menyebut Sec. V membahas kuantisasi “to the ViT backbones”, tetapi naskah tidak menyebut backbone; samakan. Kolom RAM di Tabel 12 adalah ukuran array uji, bukan memori classifier (m3) |
+| R2#9 Interpretasi | Belum tuntas | Letter mengklaim semua spekulasi dihapus, tetapi naskah masih memuat “craniofacial geometry”, “biological aging morphology”, “asymptotic saturation”, “Hilbert space”, “orthogonality”, dan atribusi p = 0,0073 ke reduksi galat lintas-ras (M4, m6, m16). Paragraf kualifikasi empat kalimat itu sendiri masih menyebut “resolving visual ambiguities” tanpa bukti. Revisi naskah dulu, lalu perbarui kutipan di letter |
+| R2#10 Limitations | Perlu diperluas | Tambahkan limitation: satu dataset dan citra terkurasi, gender biner dan tiga ras makro sebagai kategori label, potensi overlap pre-training backbone, satu split dengan analisis per-citra, dan tanpa validasi eksternal. Saat ini letter hanya mengutip dua limitation |
+
+Contoh teks pengganti (bahasa Inggris)
+Untuk R2#5 butir 3, ganti paragraf “Predictive Parity” dengan:
+3. LR vs. SVM: Tri-Domain LR (1,915 correct) and Tri-Domain SVM (1,914 correct) disagree on b + c = [X] test images (b = […], c = […]), yielding χ² = 0.00 and exact binomial p = 1.0000. We interpret this as statistically indistinguishable accuracy rather than formal equivalence, and we have replaced the term “predictive parity” throughout the manuscript to avoid confusion with the fairness criterion of the same name.
+Untuk R2#2, tambahkan:
+We note that subject disjointness applies to the downstream classifier partitions. Because DemogPairs was compiled from publicly available celebrity images, and two backbones were fine-tuned on celebrity corpora (VGGFace2 and IMDB-WIKI), some test identities may have been seen during backbone pre-training. We now state this explicitly as a limitation in Section V [and report an identity-overlap audit in Section IV-B].
+
+Checklist sebelum resubmission
+Urutan disusun dari yang paling berdampak. Butir 1–4 memerlukan analisis tambahan; sisanya hanya penyuntingan.
+☐ Audit overlap identitas DemogPairs vs VGGFace2/IMDB-WIKI, lalu lunakkan klaim “0% leakage” (M1)
+☐ Cluster bootstrap CI level subjek dan beberapa split subject-disjoint (M2)
+☐ Laporkan b dan c untuk LR vs SVM; ganti istilah “predictive parity” (M3)
+☐ Minimal dua baseline eksternal + reproduksi [19]/[20] pada split subject-disjoint (M5, M6)
+☐ Hapus atau ubah klaim mekanistik: saturation, orthogonality, craniofacial (M4, m16)
+☐ Ganti nama metrik fairness dan laporkan untuk tiga konfigurasi (M7)
+☐ Perbaiki angka: 1.017×, MiB, 30,8 MB, pasangan p-value, 5,04 pp (m1–m5, m8)
+☐ Tambahkan 31.920 fit, 593/600, dan detail preprocessing ke naskah (m23, m24, R2#4)
+☐ Bersihkan persamaan duplikat/tidak relevan dan referensi di luar domain; tambahkan rujukan kanonik (m13, m18, m19)
+☐ Perbaiki Gambar 1 dan 3 (m14, m15)
+☐ Perluas Limitations dan tambahkan paragraf etika (M7, R2#10)
+☐ Terakhir: samakan setiap kutipan di response letter dengan teks naskah final, kata per kata, dan cek ulang semua nomor halaman
