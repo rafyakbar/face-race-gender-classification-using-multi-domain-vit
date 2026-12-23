@@ -11,30 +11,37 @@ Legenda:
 URGENT (ANGKA, KLAIM, & FORMAT)
 
 1. [murni+claude | KOREKSI AUDIT]
+PDF: hlm. 10 (Sec. IV-A), hlm. 11 (Tabel 12), hlm. 14 (Sec. V: 0,0046 ms)
 Nilai 1.027× TERNYATA BENAR dari JSON mentah:
 4,678548 / 0,004554 = 1.027,41×.
 (1.017× muncul dari angka dibulatkan 4,6785 / 0,0046.)
 Cukup beri catatan "from unrounded values", jangan ubah ke 1.017×.
 
 2. [murni+claude]
+PDF: hlm. 11 (Sec. IV-B: 0,0073 & 0,7343), hlm. 12 (Tabel 14; Sec. IV-D: 0,0073 saja)
 p-value McNemar dan binomial eksak tertukar.
-Sec. IV-B & IV-D (0,0073 / 0,7343) vs Tabel 14 (0,0077 / 0,7341).
+Sec. IV-B (0,0073 / 0,7343) & IV-D (0,0073 saja) vs Tabel 14 (0,0077 / 0,7341).
 
 3. [murni+claude]
+PDF: belum eksplisit; target hlm. 7 (Sec. III-G: faktor 912×5×7 + 28 sudah ada), hlm. 10 (Sec. IV-B), hlm. 11 (Tabel 13)
 Angka 31.920 fit dan 593/600 subjek ada di letter, tapi belum ada di naskah.
 Tambahkan ke Sec. III-G & IV-B / Tabel 13.
 (Audit: rumusan tepat = 593 dari 600 subjek muncul di test, dan seluruh 593/593 = 100% juga ada di train.)
 
 4. [murni+claude]
+PDF: hlm. 10 (Sec. IV-A: 92,4 MB / 30,8 MB per domain)
 Cache 30,8 MB/domain tidak cocok dengan float32 (33,2 MB / 31,6 MiB).
 Audit: fitur disimpan pakai joblib compress=9, tetapi 30,8 ditulis hardcoded di 3.2_memory_consumption.md (file .pkl tidak ada di repo).
 Cek ukuran .pkl asli di PC lokal & sebutkan compress=9.
 
 5. [murni+claude]
+PDF: hlm. 1 (Abstract), hlm. 8 (Eq. 23), hlm. 11 (Sec. IV-C), hlm. 12 (Tabel 15, Sec. IV-D, rujukan Gambar 4), hlm. 13 (Gambar 4), hlm. 14 (Sec. V)
+(Catatan: 310→305 & 304→312 ada di gambar Gambar 4 hlm. 13, belum di teks/tabel; 13,06 & EOD 9,44 belum ada di PDF — 9,44% di hlm. 12 adalah FNR White Females.)
 Recall Black Females turun saat fitur usia ditambah (310 → 305).
-EOD melebar: 13,06 (single) → 9,44 (dual) → 9,72 pp (tri). Belum dibahas.
+EOD turun lalu naik: 13,06 (single) → 9,44 (dual) → 9,72 pp (tri). Belum dibahas.
 
 6. [murni]
+PDF: hlm. 1–16 (seluruh naskah; cek terhadap file .doc/.docx eksternal)
 Cek kesesuaian laporan/naskah .doc dengan PDF (file laporan .doc tidak ada di repo).
 Audit: Response-to-Reviewers .docx sudah identik dengan resubmission_upload/ & sesuai struktur template IEEE 6.26.23. Tinggal cocokkan dengan format kiriman dosen sebelumnya bila berbeda.
 
@@ -42,6 +49,8 @@ Audit: Response-to-Reviewers .docx sudah identik dengan resubmission_upload/ & s
 MASALAH MAYOR (R2 / EDITOR)
 
 7. [murni+claude]
+PDF: hlm. 1 (Abstract), hlm. 2 (Sec. I), hlm. 3 (Sec. II-C), hlm. 4 (Sec. III & III-A), hlm. 5 (Sec. III-B: VGGFace2/FER-2013/UTKFace/IMDB-WIKI; UTKFace juga hlm. 14), hlm. 7 (Sec. III-G), hlm. 13 (Sec. IV-E & V)
+(Catatan: guarantee/absolute di hlm. 8 & guarantee di hlm. 12 BUKAN terkait identity leakage.)
 Klaim "0% identity leakage" (M1) — TERBUKTI KERAS!
 Audit metadata DemogPairs:
 - CWF (CASIA-WebFace): 6.262 citra (57,98%, 357 subjek)
@@ -52,31 +61,48 @@ Ganti jadi "0% subject overlap between downstream training and test partitions".
 Hapus "guarantees/absolute/strictly independent", catat potensi overlap VGGFace2/IMDB-WIKI sebagai limitation.
 
 8. [murni+claude]
+PDF: hlm. 4 (Sec. III-A), hlm. 5 (Tabel 1), hlm. 8 (Sec. III-H: Eq. 21–22), hlm. 9 (Tabel 7–8: 95% CI), hlm. 10 (Tabel 9–10: 95% CI), hlm. 10–11 (Sec. IV-B), hlm. 12 (Tabel 14)
 Uji statistik per citra (M2).
 2.160 citra = 120 subjek × 18 citra (berkorelasi).
 Tambah cluster bootstrap CI level subjek, ulangi di beberapa split (mean ± SD), koreksi Holm–Bonferroni (Tabel 14), atau akui keterbatasannya.
 
 9. [murni+claude]
+PDF:
+- "predictive parity": hlm. 1, 2, 11, 14
+- "proves/proving/proof/proved": hlm. 1, 2 (juga "proof"), 10, 11, 14 ("proved optimal")
+- "single image / one sample": hlm. 9, 11, 14
+- "p = 1.0000": hlm. 1, 11, 12 (Tabel 14), 14
 "Predictive parity" & "single image discordance" (M3).
 p = 1,0000 bukan bukti setara; "predictive parity" istilah fairness baku.
 Audit JSON mentah LR Tri vs SVM Tri: b = 36, c = 35 (71 citra diskordan, bukan 1!).
 Ganti jadi "statistically indistinguishable accuracy" (atau uji TOST), dan "proves" → "indicates/supports".
 
 10. [claude]
+PDF:
+- "asymptotic": hlm. 2, 9, 11
+- "saturation": hlm. 2, 3, 9, 11
+- "orthogonal/ity": hlm. 3, 11 (hlm. 8 = tree splits)
+- "Hilbert": hlm. 9
 Klaim mekanistik tanpa bukti (M4).
 Hapus "asymptotic non-linear feature saturation", "orthogonality", dan "Hilbert space" (atau dukung dengan CKA/CCA & SVM linear).
 
 11. [murni+claude]
+PDF: hlm. 12–13 (awal Sec. IV-E di hlm. 12; Tabel 16 & isi Sec. IV-E di hlm. 13)
 Pembanding eksternal R1#6 (M5).
-Tabel 16: 9/12 baris ablasi internal, 2 karya sendiri (protokol bocor).
+Tabel 16: 10/12 baris internal (9 selain headline LR), 2 karya sendiri (protokol bocor).
 Tambah ≥2 baseline eksternal + reproduksi [19]/[20] di split subject-disjoint.
 Ganti label stratified "Proposed" jadi leaky protocol/ablation.
 
 12. [murni+claude]
+PDF: hlm. 2 (Sec. I: [19], [20]), hlm. 3 (Sec. II-C: [19], [20] dirujuk; target akhir Sec. II-C), hlm. 13 (Tabel 16), hlm. 14 (Ref [19]–[20])
 Novelty terhadap MD-ViT [20] (M6).
 Tambah paragraf/tabel perbandingan [19] vs [20] vs studi ini di akhir Sec. II-C.
 
 13. [claude]
+PDF:
+- EOD: hlm. 1, 8 (Eq. 23), 11, 14
+- "prediction stability": hlm. 1, 14
+- Responsible AI / etika: hlm. 12 (akhir Sec. IV-C), hlm. 14 (akhir Sec. V)
 Kerangka fairness & etika (M7).
 Ganti nama metrik jadi "class-wise recall disparity (EOD-style)".
 Laporkan untuk 3 konfigurasi, ganti "prediction stability", tambah paragraf etika singkat.
@@ -85,24 +111,35 @@ Laporkan untuk 3 konfigurasi, ganti "prediction stability", tambah paragraf etik
 MINOR & INKONSISTENSI NASKAH
 
 14. [claude]
+PDF: hlm. 10 (Sec. IV-A: 9,3×), hlm. 11 (Tabel 12); grid 480 vs 1.440 fit di hlm. 6–7 (Sec. III-E/F, Tabel 5–6)
 Sec. IV-A / Tabel 12: "9.3× faster" beda ukuran grid (480 vs 1.440 fit).
 Laporkan waktu per fit (6,85 s vs 21,3 s ≈ 3,1×).
 
 15. [claude]
+PDF: hlm. 10 (Sec. IV-A: 18,98 MB / 12,66 MB), hlm. 11 (Tabel 12: "RAM Consumption (MB)")
 Tabel 12: "RAM Consumption" (18,98) adalah ukuran array fitur uji (MiB), bukan memori model.
 Ganti label & seragamkan MB/MiB.
 
 16. [claude]
+PDF: hlm. 12 (Sec. IV-D: 194, 185→165, p = 0,0073)
 Sec. IV-D: hapus atribusi p = 0,0073 ke galat lintas-ras (185 → 165) dan "declining significantly from 194".
 Sebutkan Black Females (310 → 305) & Asian Females (304 → 312).
 
 17. [claude]
+PDF: hlm. 10 (Sec. IV-B: "low-capacity models")
 Sec. IV-B: RF bukan "low-capacity model" dan kedua test set berbeda.
 
 18. [claude]
+PDF: hlm. 13 (Sec. IV-E: "5.04 pp", 2×)
 Sec. IV-E: hapus pseudo-optimism 5,04 pp (lintas classifier).
 
 19. [claude]
+PDF:
+- GNB "multivariate Gaussian": hlm. 8
+- RF "orthogonal random tree splits": hlm. 8
+- Tabel 5 "Regularization Strength": hlm. 7 (teks: hlm. 6)
+- Sec. V tanpa "and two genders": hlm. 13 (Limitation: hlm. 14)
+- Index Terms "face recognition": hlm. 1
 Istilah teknis:
 - GNB univariat, bukan "multivariate Gaussian"
 - "orthogonal random tree splits" → "axis-aligned splits"
@@ -111,39 +148,60 @@ Istilah teknis:
 - Index Terms: ganti "face recognition"
 
 20. [claude]
-Sec. I ¶4–5: hapus kalimat ganda "To bridge these gaps...".
+PDF: hlm. 2 (Sec. I, akhir ¶4 & awal ¶5)
+Sec. I ¶4–5: hapus kalimat ganda ("To bridge..." / "To address these gaps...").
 
 21. [claude]
+PDF:
+- Eq. (1) KELM, Eq. (2), Eq. (4): hlm. 3 (Eq. 5 dirujuk hlm. 4, tercetak hlm. 5; Eq. 8 dirujuk & tercetak hlm. 6)
+- NIST [3], [4]: hlm. 1 (teks), hlm. 14 (daftar pustaka)
+- Ref luar domain [33,36,37,44,47,49,51]: hlm. 6–9 (teks), hlm. 15 (daftar pustaka)
 Persamaan & Referensi:
 - Bersihkan Eq. (1) KELM & duplikat Eq. (2)/(4)
 - Hapus sitasi luar domain & klaim NIST tanpa laporan NIST
 - Tambah rujukan kanonik (ViT, Transformer, RF, SVM, McNemar/Edwards, Wilson, EOD, Gender Shades, NIST FRVT, VGGFace2, FER-2013, UTKFace, IMDB-WIKI, FairFace)
 
 22. [claude]
+PDF: Gambar 1 hlm. 4 (rujukan hlm. 3); Gambar 2 & 3 hlm. 5 (rujukan hlm. 4)
 Gambar:
 - Gambar 1: selaraskan urutan split & evaluasi (McNemar, Wilson CI, EOD)
 - Gambar 3: beri label "×3, per backbone" & blok 12× encoder
 - Gambar 2–3: cek izin IEEE untuk wajah selebritas DemogPairs
 
 23. [claude]
+PDF: target preprocessing hlm. 5 (Sec. III-B); "Leakage Severity" hlm. 11 (Tabel 13)
 Pindahkan dari letter ke naskah:
 - Preprocessing (12 heads, bilinear, 1/255, tanpa face detector, batch size) → Sec. III-B
 - Tabel 13: hapus/definisikan ambang "Leakage Severity"
 
 24. [claude]
+PDF:
+- "craniofacial": hlm. 4, 5, 6
+- "biological aging": hlm. 1, 2, 4, 5, 12
+- "objectively and without bias": hlm. 4
+- "very/ultra-lightweight": hlm. 2, 14
+- "real-world scenarios": hlm. 13 (hlm. 15 hanya di bio penulis)
 Netralkan bahasa berlebih ("craniofacial geometry", "biological aging morphology", "objectively and without bias", "ultra-lightweight", "real-world scenarios").
 
 ---
 RESPONSE TO REVIEWERS
 
 25. [claude]
+PDF: di luar PDF (Response Letter); rujukan Tabel 16 di PDF hlm. 13
 Tambah paragraf pembuka ringkas perubahan besar (protokol baru, angka berubah, "Table 12" lama → Tabel 16).
 Lunakkan permintaan reviewer yang sama ke Editor.
 
 26. [murni+claude]
+PDF: target hlm. 5 (preproc), hlm. 7 (31.920 fit), hlm. 10–11 (593/600); "quantization" baru ada di future work hlm. 14 (Sec. V ¶3, bukan ¶2!)
 Semua detail teknis di letter wajib ada di naskah (31.920 fit, 593/600, preprocessing, kuantisasi backbone di Sec. V).
 
 27. [claude]
+PDF (rujukan di naskah):
+- R1#1: di luar PDF (letter)
+- R1#2 (Eq. 1, 2, 4): hlm. 3
+- R1#5 (1.027×, waktu/fit): hlm. 10–11, 14
+- R1#6 (Tabel 16): hlm. 13
+- R1#7 (Sec. V): hlm. 13–14
 Perbaikan R1:
 - R1#1: hapus "strict discipline of at most two citations per sentence" & cantumkan pengurangan jumlah kata
 - R1#2: perbaiki Eq. (1),(2),(4)
@@ -152,23 +210,27 @@ Perbaikan R1:
 - R1#7: sinkronkan kutipan kesimpulan
 
 28. [claude]
+PDF: klaim lama (93,29→93,70; p=0,3057) tidak ada di PDF (hanya 93,70% di hlm. 1, 10, 11, 13); target Tabel 14 hlm. 12 & Sec. IV-B hlm. 11
 Perbaikan R2#5:
 - Nyatakan klaim lama (93,29 → 93,70; p = 0,3057) dicabut
 - Uji Tri-SVM vs Face ⊕ Age (χ² = 6,82; p_binom = 0,0086; p_mcnemar = 0,0090 — benar dari JSON) masuk Tabel 14 atau hapus dari letter
 - Laporkan b dan c untuk LR vs SVM
 
 29. [claude]
+PDF: R2#9 ("resolving visual ambiguities") hlm. 12 (Sec. IV-D); R2#10 ("two primary limitations") hlm. 14 (Sec. V)
 Perbaikan R2#9 & R2#10:
 - Revisi spekulasi di naskah dulu, baru perbarui kutipan di letter
 - Perluas Limitations (single curated dataset, binary gender/macro race, backbone overlap, single split/per-image, tanpa validasi eksternal)
 
 30. [claude]
+PDF: hlm. 1–16 (seluruh PDF final; catatan: letter R2#8 tulis Sec. V ¶2 → seharusnya ¶3; 22,41 min hlm. 10 vs 22m 25s Tabel 11 hlm. 11)
 Terakhir: cocokkan semua kutipan dan nomor halaman Response Letter dengan PDF final.
 
 ---
 TEMUAN BARU AUDIT REPO
 
 31. [audit]
+PDF: hlm. 10 (Sec. IV-B: -1,85 pp), hlm. 11 (Tabel 13: 86,85% vs 85,00%)
 Tabel 13 (Random Forest) tidak apples-to-apples!
 Di archive/results_old/:
 - RF Dual (Emo+Face) = 86,85%
@@ -177,5 +239,6 @@ Tabel 13 membandingkan 86,85% (Dual) vs 85,00% (Tri) = -1,85 pp.
 Koreksi: Tri vs Tri = 86,20% → 85,00% (-1,20 pp), atau Dual vs Dual = 86,85% → 84,86% (-1,99 pp).
 
 32. [audit]
-paper_reviews_ieee/README.md (baris 114) masih tertulis 108 konfigurasi unik efektif SVM.
+PDF: di luar PDF (README.md); di PDF hlm. 6 (Sec. III-F) sudah benar 168
+paper_reviews_ieee/README.md (baris 97) masih tertulis 108 konfigurasi unik efektif SVM.
 Yang benar = 168 (2×3×4×(1+2+4)), sudah sesuai dengan naskah & Response Letter.
