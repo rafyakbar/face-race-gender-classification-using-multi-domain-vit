@@ -1,0 +1,13 @@
+1) nilai 1.027x perlu dicek lagi, apa bukan 1.017x?
+2) p-value McNemar dan p-value binomial tertukar?
+3) Total 31.920 fit dan angka 593/600 subjek disebut di letter, tetapi tidak ada di naskah.
+4) Ukuran cache 30,8 MB per domain tidak cocok dengan perhitungan float32 (33,2 MB). Ini perlu dicek ulang.
+5) Ada juga satu temuan baru dari Gambar 4. Saat fitur usia ditambahkan, recall Black Females turun (310 → 305 citra benar). Selisih recall terbesar–terkecil (EOD) sedikit melebar, dari 9,44 pp di konfigurasi dua domain menjadi 9,72 pp. Ini belum dibahas di naskah.
+
+Ada empat masalah yang kemungkinan besar akan ditanyakan lagi oleh Reviewer #2:
+1) Klaim "0% identity leakage". ViT-Face di-fine-tune pada VGGFace2 dan ViT-Age pada IMDB-WIKI. Keduanya kumpulan foto selebritas, dan DhemogPairs juga berisi foto selebritas. Jadi sebagian orang di data uji mungkin sudah pernah dilihat model saat pre-training. Saya belum bisa memastikan dataset sumber DemogPairs dari pencarian web, jadi tolong cek langsung di makalah aslinya [25]. Spertinya perlu hati-hati juga ya dalam mengklaim 0% ini ya.
+2) Uji statistik per citra. Uji statistik memperlakukan 2.160 citra sebagai sampel independen, padahal isinya hanya 120 subjek × 18 citra. Akibatnya CI dan p-value terlihat lebih meyakinkan dari yang sebenarnya.
+3) Istilah "predictive parity". Istilah ini disimpulkan dari p = 1,0000, padahal tidak signifikan tidak berarti setara. "Predictive parity" juga nama kriteria fairness yang sudah baku. Selain itu, kalimat "discordance of only a single image" salah: selisih bersih 1 citra belum tentu berarti kedua model hanya berbeda prediksi pada 1 citra.
+4) Pembanding untuk R1#6 dan novelty terhadap MD-ViT [20]. Keduanya belum terjawab. Belum ada metode eksternal yang diuji pada split subject-disjoint.
+
+sepertinya yang urgent yang penghitungan angka, klaim 0%, sama kesesuaian di laporan doc dengan yang tertulis di pdf ya? lalu format response letter yang doc apakah sudah sesuai dg yang sempat kuikirm dulu ya?

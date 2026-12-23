@@ -1,13 +1,181 @@
-1) nilai 1.027x perlu dicek lagi, apa bukan 1.017x?
-2) p-value McNemar dan p-value binomial tertukar?
-3) Total 31.920 fit dan angka 593/600 subjek disebut di letter, tetapi tidak ada di naskah.
-4) Ukuran cache 30,8 MB per domain tidak cocok dengan perhitungan float32 (33,2 MB). Ini perlu dicek ulang.
-5) Ada juga satu temuan baru dari Gambar 4. Saat fitur usia ditambahkan, recall Black Females turun (310 → 305 citra benar). Selisih recall terbesar–terkecil (EOD) sedikit melebar, dari 9,44 pp di konfigurasi dua domain menjadi 9,72 pp. Ini belum dibahas di naskah.
+CATATAN REVISI DOSEN
+Access-2026-50857 (Resubmission)
 
-Ada empat masalah yang kemungkinan besar akan ditanyakan lagi oleh Reviewer #2:
-1) Klaim "0% identity leakage". ViT-Face di-fine-tune pada VGGFace2 dan ViT-Age pada IMDB-WIKI. Keduanya kumpulan foto selebritas, dan DhemogPairs juga berisi foto selebritas. Jadi sebagian orang di data uji mungkin sudah pernah dilihat model saat pre-training. Saya belum bisa memastikan dataset sumber DemogPairs dari pencarian web, jadi tolong cek langsung di makalah aslinya [25]. Spertinya perlu hati-hati juga ya dalam mengklaim 0% ini ya.
-2) Uji statistik per citra. Uji statistik memperlakukan 2.160 citra sebagai sampel independen, padahal isinya hanya 120 subjek × 18 citra. Akibatnya CI dan p-value terlihat lebih meyakinkan dari yang sebenarnya.
-3) Istilah "predictive parity". Istilah ini disimpulkan dari p = 1,0000, padahal tidak signifikan tidak berarti setara. "Predictive parity" juga nama kriteria fairness yang sudah baku. Selain itu, kalimat "discordance of only a single image" salah: selisih bersih 1 citra belum tentu berarti kedua model hanya berbeda prediksi pada 1 citra.
-4) Pembanding untuk R1#6 dan novelty terhadap MD-ViT [20]. Keduanya belum terjawab. Belum ada metode eksternal yang diuji pada split subject-disjoint.
+Legenda:
+[murni] = catatan dosen
+[claude] = laporan claude
+[murni+claude] = keduanya
+[audit] = temuan verifikasi repo
 
-sepertinya yang urgent yang penghitungan angka, klaim 0%, sama kesesuaian di laporan doc dengan yang tertulis di pdf ya? lalu format response letter yang doc apakah sudah sesuai dg yang sempat kuikirm dulu ya?
+---
+URGENT (ANGKA, KLAIM, & FORMAT)
+
+1. [murni+claude | KOREKSI AUDIT]
+Nilai 1.027× TERNYATA BENAR dari JSON mentah:
+4,678548 / 0,004554 = 1.027,41×.
+(1.017× muncul dari angka dibulatkan 4,6785 / 0,0046.)
+Cukup beri catatan "from unrounded values", jangan ubah ke 1.017×.
+
+2. [murni+claude]
+p-value McNemar dan binomial eksak tertukar.
+Sec. IV-B & IV-D (0,0073 / 0,7343) vs Tabel 14 (0,0077 / 0,7341).
+
+3. [murni+claude]
+Angka 31.920 fit dan 593/600 subjek ada di letter, tapi belum ada di naskah.
+Tambahkan ke Sec. III-G & IV-B / Tabel 13.
+(Audit: rumusan tepat = 593 dari 600 subjek muncul di test, dan seluruh 593/593 = 100% juga ada di train.)
+
+4. [murni+claude]
+Cache 30,8 MB/domain tidak cocok dengan float32 (33,2 MB / 31,6 MiB).
+Audit: fitur disimpan pakai joblib compress=9, tetapi 30,8 ditulis hardcoded di 3.2_memory_consumption.md (file .pkl tidak ada di repo).
+Cek ukuran .pkl asli di PC lokal & sebutkan compress=9.
+
+5. [murni+claude]
+Recall Black Females turun saat fitur usia ditambah (310 → 305).
+EOD melebar: 13,06 (single) → 9,44 (dual) → 9,72 pp (tri). Belum dibahas.
+
+6. [murni]
+Cek kesesuaian laporan/naskah .doc dengan PDF (file laporan .doc tidak ada di repo).
+Audit: Response-to-Reviewers .docx sudah identik dengan resubmission_upload/ & sesuai struktur template IEEE 6.26.23. Tinggal cocokkan dengan format kiriman dosen sebelumnya bila berbeda.
+
+---
+MASALAH MAYOR (R2 / EDITOR)
+
+7. [murni+claude]
+Klaim "0% identity leakage" (M1) — TERBUKTI KERAS!
+Audit metadata DemogPairs:
+- CWF (CASIA-WebFace): 6.262 citra (57,98%, 357 subjek)
+- VGGFace2: 4.204 citra (38,93%, 235 subjek)
+- VGGFace: 334 citra (3,09%, 19 subjek)
+Sebaran VGGFace2 timpang: AF 68,8%, BM 66,9%, AM 51,4%, BF 45,3%, WF 1,0%, WM 0,0%.
+Ganti jadi "0% subject overlap between downstream training and test partitions".
+Hapus "guarantees/absolute/strictly independent", catat potensi overlap VGGFace2/IMDB-WIKI sebagai limitation.
+
+8. [murni+claude]
+Uji statistik per citra (M2).
+2.160 citra = 120 subjek × 18 citra (berkorelasi).
+Tambah cluster bootstrap CI level subjek, ulangi di beberapa split (mean ± SD), koreksi Holm–Bonferroni (Tabel 14), atau akui keterbatasannya.
+
+9. [murni+claude]
+"Predictive parity" & "single image discordance" (M3).
+p = 1,0000 bukan bukti setara; "predictive parity" istilah fairness baku.
+Audit JSON mentah LR Tri vs SVM Tri: b = 36, c = 35 (71 citra diskordan, bukan 1!).
+Ganti jadi "statistically indistinguishable accuracy" (atau uji TOST), dan "proves" → "indicates/supports".
+
+10. [claude]
+Klaim mekanistik tanpa bukti (M4).
+Hapus "asymptotic non-linear feature saturation", "orthogonality", dan "Hilbert space" (atau dukung dengan CKA/CCA & SVM linear).
+
+11. [murni+claude]
+Pembanding eksternal R1#6 (M5).
+Tabel 16: 9/12 baris ablasi internal, 2 karya sendiri (protokol bocor).
+Tambah ≥2 baseline eksternal + reproduksi [19]/[20] di split subject-disjoint.
+Ganti label stratified "Proposed" jadi leaky protocol/ablation.
+
+12. [murni+claude]
+Novelty terhadap MD-ViT [20] (M6).
+Tambah paragraf/tabel perbandingan [19] vs [20] vs studi ini di akhir Sec. II-C.
+
+13. [claude]
+Kerangka fairness & etika (M7).
+Ganti nama metrik jadi "class-wise recall disparity (EOD-style)".
+Laporkan untuk 3 konfigurasi, ganti "prediction stability", tambah paragraf etika singkat.
+
+---
+MINOR & INKONSISTENSI NASKAH
+
+14. [claude]
+Sec. IV-A / Tabel 12: "9.3× faster" beda ukuran grid (480 vs 1.440 fit).
+Laporkan waktu per fit (6,85 s vs 21,3 s ≈ 3,1×).
+
+15. [claude]
+Tabel 12: "RAM Consumption" (18,98) adalah ukuran array fitur uji (MiB), bukan memori model.
+Ganti label & seragamkan MB/MiB.
+
+16. [claude]
+Sec. IV-D: hapus atribusi p = 0,0073 ke galat lintas-ras (185 → 165) dan "declining significantly from 194".
+Sebutkan Black Females (310 → 305) & Asian Females (304 → 312).
+
+17. [claude]
+Sec. IV-B: RF bukan "low-capacity model" dan kedua test set berbeda.
+
+18. [claude]
+Sec. IV-E: hapus pseudo-optimism 5,04 pp (lintas classifier).
+
+19. [claude]
+Istilah teknis:
+- GNB univariat, bukan "multivariate Gaussian"
+- "orthogonal random tree splits" → "axis-aligned splits"
+- Tabel 5: C = "inverse regularization strength"
+- Sec. V: lengkapi "and two genders"
+- Index Terms: ganti "face recognition"
+
+20. [claude]
+Sec. I ¶4–5: hapus kalimat ganda "To bridge these gaps...".
+
+21. [claude]
+Persamaan & Referensi:
+- Bersihkan Eq. (1) KELM & duplikat Eq. (2)/(4)
+- Hapus sitasi luar domain & klaim NIST tanpa laporan NIST
+- Tambah rujukan kanonik (ViT, Transformer, RF, SVM, McNemar/Edwards, Wilson, EOD, Gender Shades, NIST FRVT, VGGFace2, FER-2013, UTKFace, IMDB-WIKI, FairFace)
+
+22. [claude]
+Gambar:
+- Gambar 1: selaraskan urutan split & evaluasi (McNemar, Wilson CI, EOD)
+- Gambar 3: beri label "×3, per backbone" & blok 12× encoder
+- Gambar 2–3: cek izin IEEE untuk wajah selebritas DemogPairs
+
+23. [claude]
+Pindahkan dari letter ke naskah:
+- Preprocessing (12 heads, bilinear, 1/255, tanpa face detector, batch size) → Sec. III-B
+- Tabel 13: hapus/definisikan ambang "Leakage Severity"
+
+24. [claude]
+Netralkan bahasa berlebih ("craniofacial geometry", "biological aging morphology", "objectively and without bias", "ultra-lightweight", "real-world scenarios").
+
+---
+RESPONSE TO REVIEWERS
+
+25. [claude]
+Tambah paragraf pembuka ringkas perubahan besar (protokol baru, angka berubah, "Table 12" lama → Tabel 16).
+Lunakkan permintaan reviewer yang sama ke Editor.
+
+26. [murni+claude]
+Semua detail teknis di letter wajib ada di naskah (31.920 fit, 593/600, preprocessing, kuantisasi backbone di Sec. V).
+
+27. [claude]
+Perbaikan R1:
+- R1#1: hapus "strict discipline of at most two citations per sentence" & cantumkan pengurangan jumlah kata
+- R1#2: perbaiki Eq. (1),(2),(4)
+- R1#5: jelaskan 1.027× dihitung dari nilai mentah (lihat #1) & laporkan waktu per fit
+- R1#6: perkuat baseline & seragamkan label
+- R1#7: sinkronkan kutipan kesimpulan
+
+28. [claude]
+Perbaikan R2#5:
+- Nyatakan klaim lama (93,29 → 93,70; p = 0,3057) dicabut
+- Uji Tri-SVM vs Face ⊕ Age (χ² = 6,82; p_binom = 0,0086; p_mcnemar = 0,0090 — benar dari JSON) masuk Tabel 14 atau hapus dari letter
+- Laporkan b dan c untuk LR vs SVM
+
+29. [claude]
+Perbaikan R2#9 & R2#10:
+- Revisi spekulasi di naskah dulu, baru perbarui kutipan di letter
+- Perluas Limitations (single curated dataset, binary gender/macro race, backbone overlap, single split/per-image, tanpa validasi eksternal)
+
+30. [claude]
+Terakhir: cocokkan semua kutipan dan nomor halaman Response Letter dengan PDF final.
+
+---
+TEMUAN BARU AUDIT REPO
+
+31. [audit]
+Tabel 13 (Random Forest) tidak apples-to-apples!
+Di archive/results_old/:
+- RF Dual (Emo+Face) = 86,85%
+- RF Tri (Face+Emo+Age) = 86,20%
+Tabel 13 membandingkan 86,85% (Dual) vs 85,00% (Tri) = -1,85 pp.
+Koreksi: Tri vs Tri = 86,20% → 85,00% (-1,20 pp), atau Dual vs Dual = 86,85% → 84,86% (-1,99 pp).
+
+32. [audit]
+paper_reviews_ieee/README.md (baris 114) masih tertulis 108 konfigurasi unik efektif SVM.
+Yang benar = 168 (2×3×4×(1+2+4)), sudah sesuai dengan naskah & Response Letter.
