@@ -57,6 +57,22 @@ tolong siapkan folder resubmission_upload/:
 # DAFTAR RIWAYAT PROMPT (PROMPT TERBARU / AKTIF DI BAWAH INI):
 # ==============================================================================
 
+coba cek:
+- "D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\revisi_2\catatan-dosen-claude.txt"
+- "D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\revisi_2\catatan-dosen-murni.txt"
+kemudian buat "D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\revisi_2\catatan-dosen.txt" yang isinya adalah gabungan dari kedua file tersebut.
+buat menjadi format nomor.
+
+sekarang pahami dan cek:
+- "D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\paper_v2"
+- "D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\paper_latex_id_v2"
+- "D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\paper_latex_en_v2_literal"
+- "D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\paper_reviews_ieee" (hasil response/review dari reviewer ieee access)
+apakah isi dari paper_v2, paper_latex_id_v2, dan paper_latex_en_v2_literal sudah sama? (delegasikan ke subagent)
+apakah revisi dari dosen saya ("D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\revisi_2") bertabrakan dengan hasil response/review dari reviewer ieee access? (delegasikan ke subagent)
+
+coba cek apakah isi dari "D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\revisi_2\Laporan reviewer — Access-2026-50857 (resubmission).docx" dengan "D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\revisi_2\laporan-reviewer-50857.txt" sudah sama persis atau belum!
+
 fokus pada folder /3_fitur, tolong cek kesesuaian antara:
 - D:/Research/face-race-gender-classification-using-multi-domain-vit/3_fitur/paper_v2 (ini adalah hasil revisi dari reviewer ieee) dan yg akan diupload ulang ada pada D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\resubmission_upload
 - D:/Research/face-race-gender-classification-using-multi-domain-vit/3_fitur/paper_reviews_ieee (ini adalah hasil review dari ieee)
