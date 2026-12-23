@@ -57,6 +57,8 @@ tolong siapkan folder resubmission_upload/:
 # DAFTAR RIWAYAT PROMPT (PROMPT TERBARU / AKTIF DI BAWAH INI):
 # ==============================================================================
 
+tolong berikan nomor halaman pdf dari "D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\resubmission_upload\Multi-Domain_Vision_Transformer_Fusion_for_Intersectional_Demographic_Classification_from_Facial_Images.pdf"/"D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\paper_latex_en_v2_literal\access.pdf" di setiap nomor pada "D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\revisi_2\catatan-dosen.txt". lakukan dengan sangat amat teliti.
+
 coba cek:
 - "D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\revisi_2\catatan-dosen-claude.txt"
 - "D:\Research\face-race-gender-classification-using-multi-domain-vit\3_fitur\revisi_2\catatan-dosen-murni.txt"
