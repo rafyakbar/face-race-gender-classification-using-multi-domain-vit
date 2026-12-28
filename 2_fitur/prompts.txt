@@ -1,3 +1,26 @@
+"D:\Research\face-race-gender-multi-vit\2_fitur\manuskrip\jeeemi\Draft ID v1.3.0.docx" sudah ada yg saya ubah sedikit. perhatikan:
+- ketika sitasi pada paragraf diklik, seharusnya mengarah ke yang sesuai.
+- terdapat tambahan nama author ke 5 "Shukor Sanim Mohd Fauzi" (Faculty of Computer and Mathematical Sciences, Universiti Teknologi MARA Perlis Branch, 02600 Arau, Perlis, Malaysia | shukorsanim@uitm.edu.my)
+- perbarui AUTHOR CONTRIBUTIONS
+- DATA AVAILABILITY: datasetnya ada pada https://ihupont.github.io/publications/2019-05-16-demogpairs (bagian dataset download https://drive.google.com/file/d/1f_ez-ll6wxDXScrG4ceStZRuLT_K8Uy8/view?usp=sharing)
+- CODE AVAILABILITY: bisa menghubungi author jika available from the corresponding author upon reasonable request. 
+- Declaration of Generative Artificial Intelligence and AI-Assisted Technologies: yg intinya: menggunakan Gemini Neon untuk Koreksi tata bahasa dan penyempurnaan bahasa. dan kita telah meninjau, memverifikasi, dan menyetujui manuskrip akhir, termasuk konten ilmiah, metodologi, formulasi matematis, hasil eksperimen, referensi, dan kesimpulan.
+jangan menghapus sebelumnya, letakkan ke dalam "D:\Research\face-race-gender-multi-vit\2_fitur\manuskrip\jeeemi\Draft ID v1.3.1.docx"
+
+untuk "MD-ViT: Multidomain Vision Transformer Fusion for Fair Demographic Attribute Recognition" jangan dihilangkan. buat sitasinya agar di rentang 55-65. hilangkan saja yg tidak relevan atau tidak terindeks scopus. harus diperhatikan juga kalimat dalam paragraf. copy "Draft ID v1.1.docx" dan letakkan ke dalam "Draft ID v1.2.docx". kemudian baru perbarui. harus dilakukan dengan sangat amat teliti. apakah ada yg ditanyakan sebelum eksekusi?
+
+Tolong update "D:\Research\face-race-gender-multi-vit\2_fitur\manuskrip\jeeemi\Draft ID v1.0.docx" agar:
+- menggunakan font Arial
+- sitasi pada paragraf (misal "[1]") harus berwarna "Blue, Accent 1, Darker 25%"
+- sitasi tabel pada paragraf (misal "Table 1") harus berwarna "Blue, Accent 1, Darker 25%"
+- sitasi figure pada paragraf (misal "Fig. 1") harus berwarna "Blue, Accent 1, Darker 25%"
+- label pada figure harus bold semua dan nomor figure (misal "Fig. 1. ") harus berwarna "Blue, Accent 1, Darker 25%"
+- sitasi equation pada paragraf (misal "Eq. (1)") harus berwarna "Blue, Accent 1, Darker 25%"
+perhatikan:
+- jangan menimpa file lama
+- copy "D:\Research\face-race-gender-multi-vit\2_fitur\manuskrip\jeeemi\Draft ID v1.0.docx" ke "D:\Research\face-race-gender-multi-vit\2_fitur\manuskrip\jeeemi\Draft ID v1.1.docx"
+- kemudian baru update "D:\Research\face-race-gender-multi-vit\2_fitur\manuskrip\jeeemi\Draft ID v1.1.docx"
+
 Judul: Pendekatan Multi-Domain Semantic Fusion Berbasis Vision Transformer untuk Pengenalan Ras dan Gender Berdasarkan Citra Wajah
 Ketua: Dr. Ir. Ricky Eka Putra, M.Kom.
 Angota 1: Dr. Yuni Yamasari, M.Kom.
