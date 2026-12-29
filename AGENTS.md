@@ -27,21 +27,26 @@ face-race-gender-classification-using-multi-domain-vit/
 ├── .gitignore                       # Ignores *.pkl, datasets, models/, features/, *.7z/*.zip, resubmission_upload/
 ├── .agents/skills/                  # Local academic skills: ar-paper-reviewer, ar-paper-revision, ar-paper-revision-coach
 ├── 2_fitur/
-│   ├── README.md                    # Track metrics, JEEEMI migration status, authors
+│   ├── README.md                    # Track metrics, JEEEMI formatting status, authors
+│   ├── biografi.md                  # 5-author Indonesian biographies for JEEEMI
 │   ├── prompts.txt                  # Chronological prompt & audit log
-│   ├── manuskrip/                   # jeeemi/ (EN v1.0, EN v2.0, ID v1.0) & jrc/ (EN & ID)
+│   ├── images/                      # 5 author portrait photos (author_*.jpg)
+│   ├── manuskrip/                   # jeeemi/ (Draft ID - JEEEMI v1.0–v1.3, Draft ID/EN v1.x, template-JEEEMI2027.docx,
+│   │                                #   aturan.txt, aturan_penulisan_jeeemi.txt, Proposed Method v1.2.*, referensi/, backup/) & jrc/
 │   ├── luaran_bima/                 # BIMA 2026 progress report, poster PPTX, PDP/PPS proposal
 │   ├── logbook/
 │   │   ├── generate_logbook.py      # Builds Logbook Rezky 2 Fitur.xlsx
 │   │   ├── generate_logbook_docx_pdf.py  # Builds Logbook .docx + SS-*.docx/pdf (Word COM)
 │   │   ├── Logbook Rezky 2 Fitur.{docx,xlsx}
 │   │   ├── scripts/                 # SS-02..SS-07, SS-09, SS-10 (*.py; no SS-01/SS-08 scripts)
-│   │   ├── model/                   # clf_demogpairs_svm_vit-emotion-age_SVC.pkl (gitignored, ~36.5 MB)
-│   │   └── lampiran/                # 37 evidence files (SS-01..SS-10 .{png,docx,pdf}, SS-10_Percobaan_*)
+│   │   ├── ss/                      # Cached clf_demogpairs_svm_vit-emotion-age_SVC.pkl (gitignored; SS-09 expects logbook/model/)
+│   │   └── lampiran/                # 39 evidence files (DOC-01..02, SS-01..SS-10 .{png,docx,pdf}, SS-10_Percobaan_*)
 │   ├── video_profil/                # Official rules & guides only (videos/scripts not stored here)
 │   ├── sessions/                    # Track session logs (session_2026-12-13*.md)
 │   ├── chat/                        # Internal communication (chat.txt, sslogbook.jpeg)
-│   └── archive/                     # referensi/ (Scopus audit), template/ (official templates)
+│   ├── backup/                      # Secondary backup of Draft ID - JEEEMI v1.0.docx
+│   ├── paper/                       # Empty placeholder directory
+│   └── archive/                     # template/ (official BIMA/poster templates & legacy 3-feature report)
 └── 3_fitur/                         # DO NOT restructure without full cross-reference audit
     ├── README.md, WORKFLOW.md
     ├── paper_outline_v1.0.md        # Archived pre-revision (subject-overlap)
@@ -153,7 +158,7 @@ Fairness gap (EOD = Max − Min Recall) for both LR and SVM Tri (subject-disjoin
 
 1. **Cross-track cell/line coupling (`2_fitur/` → `3_fitur/`):** `SS-04`..`SS-07` read exact lines (`extraction.py` lines 53–77) and exact notebook cell indices (`cells[3]`, `cells[5]`, `cells[8]`, `cells[9]`) inside `3_fitur/experiment/code/`. Do not reorder those cells or lines without updating `2_fitur/logbook/scripts/`.
 2. **Wrong HF model names in `generate_logbook_docx_pdf.py`:** `SS_EXPLANATIONS["SS-05_..."]` (~line 45) still says `trpakov/vit-face-expression` and `nateraw/vit-age-classifier`; the actual models used by `README.md`, `SS-05`, and `SS-09` are `dima806/facial_emotions_image_detection` and `dima806/facial_age_image_detection`.
-3. **Corrupted `Draft EN - JEEEMI ... v1.0.docx`:** Per `2_fitur/README.md`, `v1.0.docx` triggers Word recovery due to duplicate bookmark ID `0`. `v2.0.docx` opens cleanly but currently has a stub body.
+3. **Model cache path mismatch in `2_fitur/logbook/`:** `SS-09_Antarmuka_Sistem_Gradio_2_Fitur.py` line 22 points to `logbook/model/clf_demogpairs_svm_vit-emotion-age_SVC.pkl`, but on disk the `.pkl` currently sits in `logbook/ss/` (`logbook/model/` does not exist). (Previously noted `Draft EN - JEEEMI v1.0/v2.0.docx` are no longer present; active formatted draft is `Draft ID - JEEEMI ... v1.3.docx`.)
 4. **Hardcoded Windows paths:**
    - `2_fitur/logbook/scripts/SS-02,03,09,10` hardcode `D:\Rafy\Research\Face Race Gender v4`, `C:\Windows\Fonts\*.ttf`, and `C:\Program Files\Google\Chrome\Application\chrome.exe`.
    - `3_fitur/experiment/code/scripts/*.py` and `*.bat` hardcode `C:\Users\Rafy\miniconda3\envs\torch-gpu\python.exe` (Python scripts fall back to `sys.executable`).

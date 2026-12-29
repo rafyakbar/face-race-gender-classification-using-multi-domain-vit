@@ -5,8 +5,8 @@ Workspace for the **dual-domain Vision Transformer (ViT) + SVM** facial demograp
 [Overview](#overview) · [Method & Results](#method--results) · [Workspace Structure](#workspace-structure) · [Common Commands](#common-commands) · [JEEEMI Migration Status](#jeeemi-migration-status) · [Authors](#authors)
 
 > [!IMPORTANT]
-> **Active Milestone — JRC to JEEEMI Migration:**  
-> The primary journal manuscript is transitioning from the earlier JRC format ([`manuskrip/jrc/`](manuskrip/jrc/)) to [`archive/template/template-JEEEMI2027.docx`](archive/template/template-JEEEMI2027.docx). The **BIMA 2026 progress report** and **research poster** are complete and synchronized with `Draft ID - JRC v2.0`.
+> **Active Milestone — JEEEMI 2027 Manuscript Formatting:**  
+> The primary Indonesian journal manuscript has been migrated from the earlier JRC format ([`manuskrip/jrc/`](manuskrip/jrc/)) into [`manuskrip/jeeemi/template-JEEEMI2027.docx`](manuskrip/jeeemi/template-JEEEMI2027.docx), with the latest verified draft at [`Draft ID - JEEEMI ... v1.3.docx`](manuskrip/jeeemi/Draft%20ID%20-%20JEEEMI%20-%20Cross-Domain%20Feature%20Fusion%20of%20Emotion%20and%20Age%20Representations%20Using%20ViT%20for%20Race%20and%20Gender%20Classification%20-%20v1.3.docx) following [`aturan_penulisan_jeeemi.txt`](manuskrip/jeeemi/aturan_penulisan_jeeemi.txt). The **BIMA 2026 progress report** and **research poster** are complete and synchronized with `Draft ID - JRC v2.0`.
 
 ---
 
@@ -60,9 +60,14 @@ Best configuration: `SVC(kernel="rbf", C=10, gamma="scale", degree=2, tol=0.001,
 ```text
 2_fitur/
 ├── README.md                  # Track documentation (this file)
+├── biografi.md                # 5-author Indonesian biographies for JEEEMI Author Biography section
 ├── prompts.txt                # Chronological prompt & audit decision log
+├── images/                    # Author portrait photos (author_*.jpg, 5 files)
 ├── manuskrip/                 # Active manuscript drafts
-│   ├── jeeemi/                # JEEEMI drafts (EN v1.0, EN v2.0, ID v1.0)
+│   ├── jeeemi/                # JEEEMI drafts (Draft ID - JEEEMI v1.0–v1.3, Draft ID/EN v1.x),
+│   │   │                      #   template-JEEEMI2027.docx, aturan.txt, aturan_penulisan_jeeemi.txt,
+│   │   │                      #   Proposed Method v1.2.{0,1,2}.{png,pptx}, backup/
+│   │   └── referensi/         # references.txt & audit_references.md (86-ref Scopus audit)
 │   └── jrc/                   # Validated JRC v2.0 source manuscripts (EN & ID)
 ├── luaran_bima/               # BIMA 2026 progress report, poster PPTX, PDP/PPS proposal
 ├── logbook/
@@ -70,25 +75,28 @@ Best configuration: `SVC(kernel="rbf", C=10, gamma="scale", degree=2, tol=0.001,
 │   ├── generate_logbook_docx_pdf.py  # Builds Logbook .docx + SS-*.docx/pdf (Word COM)
 │   ├── Logbook Rezky 2 Fitur.{docx,xlsx}
 │   ├── scripts/               # SS-02..SS-07, SS-09, SS-10 Python generators & Gradio demo
-│   ├── model/                 # clf_demogpairs_svm_vit-emotion-age_SVC.pkl (gitignored)
-│   └── lampiran/              # 37 evidence files (SS-01..SS-10 .{png,docx,pdf}, SS-10_Percobaan_*)
+│   ├── ss/                    # Cached model clf_demogpairs_svm_vit-emotion-age_SVC.pkl (gitignored)
+│   └── lampiran/              # 39 evidence files (DOC-01..02, SS-01..SS-10, SS-10_Percobaan_*)
 ├── video_profil/              # Official video rules, guides, and prompts
 ├── sessions/                  # Session logs for the 2-feature track
 ├── chat/                      # Internal notes and logbook screenshot reference
+├── backup/                    # Secondary backup copy of Draft ID - JEEEMI v1.0.docx
+├── paper/                     # Empty placeholder directory
 └── archive/
-    ├── referensi/             # references.txt & audit_references.txt (86-ref Scopus audit)
-    └── template/              # Official Word/PPTX templates & legacy 3-feature report
+    └── template/              # Official BIMA/poster templates & legacy 3-feature report
 ```
 
 ### Key Deliverables
 
 | Artifact | Status / Notes | Path |
 | :--- | :--- | :--- |
+| **JEEEMI Manuscript (ID)** | Latest formatted draft (`13` pages, `template-JEEEMI2027.docx`, 5-author bios + photos, 10 pt Cambria Math, booktabs tables, 10–12w captions) | [`manuskrip/jeeemi/Draft ID - JEEEMI ... v1.3.docx`](manuskrip/jeeemi/Draft%20ID%20-%20JEEEMI%20-%20Cross-Domain%20Feature%20Fusion%20of%20Emotion%20and%20Age%20Representations%20Using%20ViT%20for%20Race%20and%20Gender%20Classification%20-%20v1.3.docx) |
+| **JEEEMI Writing Checklist** | Compact Indonesian summary of formatting rules distilled from `aturan.txt`, `template-JEEEMI2027.docx`, and `v1.3` | [`manuskrip/jeeemi/aturan_penulisan_jeeemi.txt`](manuskrip/jeeemi/aturan_penulisan_jeeemi.txt) |
 | **BIMA Progress Report** | Final Indonesian report synced with `Draft ID v2.0` (9 verified `[1]`–`[9]` refs) | [`luaran_bima/Laporan Kemajuan 2026 2 fitur - Rezky.docx`](luaran_bima/Laporan%20Kemajuan%202026%202%20fitur%20-%20Rezky.docx) |
 | **Research Poster** | Two-slide A4 UNESA/BIMA poster (*Penelitian Tesis Magister*, TKT 3) | [`luaran_bima/Poster 2 fitur - Rezky.pptx`](luaran_bima/Poster%202%20fitur%20-%20Rezky.pptx) |
 | **JRC Source Drafts (EN / ID)** | Validated 2-feature manuscripts (`8` equations, `6` tables, `3` figures, `86` refs) | [`manuskrip/jrc/`](manuskrip/jrc/) |
-| **Scopus Reference Audit** | Indexes/DOIs/CrossRef check for `86` entries in `references.txt` | [`archive/referensi/audit_references.txt`](archive/referensi/audit_references.txt) |
-| **BIMA Logbook & Evidence** | Excel/Word logbook + `SS-01`–`SS-10` attachments | [`logbook/Logbook Rezky 2 Fitur.docx`](logbook/Logbook%20Rezky%202%20Fitur.docx) |
+| **Scopus Reference Audit** | CrossRef/OpenAlex/Scopus audit for `86` entries in `references.txt` | [`manuskrip/jeeemi/referensi/audit_references.md`](manuskrip/jeeemi/referensi/audit_references.md) |
+| **BIMA Logbook & Evidence** | Excel/Word logbook + `SS-01`–`SS-10` & `DOC-01`–`DOC-02` attachments | [`logbook/Logbook Rezky 2 Fitur.docx`](logbook/Logbook%20Rezky%202%20Fitur.docx) |
 
 ---
 
@@ -120,22 +128,18 @@ The underlying extraction and archived `92.08%` image-level split notebooks live
 
 ## JEEEMI Migration Status
 
-> [!WARNING]
-> **Known Draft Issues:**
-> - [`manuskrip/jeeemi/Draft EN - JEEEMI ... v1.0.docx`](manuskrip/jeeemi/Draft%20EN%20-%20JEEEMI%20-%20Cross-Domain%20Feature%20Fusion%20of%20Emotion%20and%20Age%20Representations%20Using%20ViT%20for%20Race%20and%20Gender%20Classification%20-%20v1.0.docx) contains the migrated content, but triggers Word recovery due to duplicate bookmark ID `0` and copied XML/drawing wrappers.
-> - [`manuskrip/jeeemi/Draft EN - JEEEMI ... v2.0.docx`](manuskrip/jeeemi/Draft%20EN%20-%20JEEEMI%20-%20Cross-Domain%20Feature%20Fusion%20of%20Emotion%20and%20Age%20Representations%20Using%20ViT%20for%20Race%20and%20Gender%20Classification%20-%20v2.0.docx) opens cleanly, but its body currently remains a template stub.
+> [!NOTE]
+> **Indonesian Draft (`v1.3`) Verified:** [`manuskrip/jeeemi/Draft ID - JEEEMI ... v1.3.docx`](manuskrip/jeeemi/Draft%20ID%20-%20JEEEMI%20-%20Cross-Domain%20Feature%20Fusion%20of%20Emotion%20and%20Age%20Representations%20Using%20ViT%20for%20Race%20and%20Gender%20Classification%20-%20v1.3.docx) (`13` pages) exports cleanly via Microsoft Word COM with no repair prompts. Prior drafts (`v1.0`–`v1.2`) are preserved untouched in the same directory. The earlier `Draft EN - JEEEMI ... v1.0/v2.0.docx` files are no longer present in `manuskrip/jeeemi/` (source EN drafts remain at `Draft EN v1.3.2–v1.3.3.docx`).
 
-Summary of the `8` editor comments embedded in [`archive/template/template-JEEEMI2027.docx`](archive/template/template-JEEEMI2027.docx):
+Summary of alignment with [`manuskrip/jeeemi/template-JEEEMI2027.docx`](manuskrip/jeeemi/template-JEEEMI2027.docx), [`aturan.txt`](manuskrip/jeeemi/aturan.txt), and [`audit_references.md`](manuskrip/jeeemi/referensi/audit_references.md):
 
-| Requirement | Template Rule | Current Gap (`v1.0`) |
+| Requirement | Template Rule | Current Status (`Draft ID - JEEEMI v1.3`) |
 | :--- | :--- | :--- |
-| **XML & Layout** | Preserve headers/footers/margins; remove editor comments | Bookmark ID collision triggers Word recovery dialog |
-| **Introduction** | Problem, SOTA, gap, aim, **4 contributions**, **paper structure** | Only 3 contribution bullets; missing paper structure |
-| **Objects & Links** | Max `2` figs/tables per page; Dark Blue bookmark links (no underline) | Dark Blue `[X]` text lacks internal bookmark hyperlinks; Eq. `(2)`–`(5)` stacked |
-| **Discussion** | At least **2 pages** (interpretation, SOTA, limitations, implications) | ~`511` words (~0.5 page); limitations placed in Conclusion |
-| **Conclusion** | **Single paragraph** (aim, numeric findings, future work) | Currently 3 paragraphs including limitations |
-| **References** | >= `50` active Scopus journals (<= 5 years), complete DOIs | `8` non-Scopus/discontinued/404-DOI entries and `12` metadata anomalies flagged |
-| **Biographies & Cover** | Official photos + >= `100`-word bios; `660 x 295 px` cover | Bios (`100`–`110` words) and photos present; cover image pending |
+| **XML & Layout** | Preserve headers/footers/margins; 1-col → 2-col → 1-col; `Enter 1` before chapters & end sections | **Done** — Verified OOXML + clean 13-page PDF export; `Enter 1` before all H1 (`I.`–`V.`) and 11 end sections |
+| **Typography & Equations** | Arial body (`0.5 cm` indent after 1st paragraph); Word OMML `Cambria Math` 10 pt non-bold; black eq. numbers | **Done** — Ruler/indents matched, numbered contributions `1.`–`4.`, all `11` equations `Cambria Math` 10 pt non-bold |
+| **Objects & Links** | Max `2` figs/tables per page; Text Box for wide objects; justify 10–12w EN captions; blue labels/links, black citation commas | **Done** — All `9` captions justified (11–12 EN words), `0.5 pt` booktabs tables, `Table 4` unclipped, active blue URLs in `Data Availability` |
+| **Author Biographies** | Separate 1-column section with portrait photos and bios | **Done** — All 5 authors from [`biografi.md`](biografi.md) & [`images/author_*.jpg`](images/) aligned on Page 13 |
+| **References (`86` entries)** | >= `50` active Scopus journals (<= 5 years), complete DOIs | **Pending Cleanup** — Per [`audit_references.md`](manuskrip/jeeemi/referensi/audit_references.md) (audited on `Draft ID v1.1`): `28` Priority-1 issues (`[17]` discontinued, `[18]`/`[40]` non-Scopus, `[66]` dead DOI, `5` pre-2022, `20` irrelevant), `82/86` missing page/article numbers; only `23` fully clean |
 
 ---
 
