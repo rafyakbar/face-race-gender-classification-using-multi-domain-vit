@@ -1,0 +1,188 @@
+Important note: 
+1.	Author must use this template to write the paper (do not change the header, footer and margin)
+2.	The author must use Mendeley application for reference management.
+3.	Research paper: minimum 40 references
+4.	Review paper: minimum 120 references
+5.	The maximum number of figures and tables permitted on each page is 2. Example: 1 page consists of only 1 figure and 1 table, or 2 figures or 2 tables.
+6.	Author must use a TEXT BOX for wider image/table
+7.	Author must use Bookmark and Link (in the Insert Menu) for object: Figure, Table, Eq. (x), Algorithm, Reference to connect between text and object. Remove underline in the Link: Home-Style-remove underline. (This part will be processed by copy editor/authors after accepted)
+
+
+ABSTRACT:
+ARIAL 10, BOLD
+Abstract: at least 250 words (250-300 words)
+1.	PROBLEM
+2.	AIM
+3.	MAIN Contribution
+4.	METHOD
+5.	RESULT (with data/value/performance)
+6.	CONCLUSION
+
+
+INTRODUCTION
+1.	PROBLEM
+2.	STATE OF THE ART METHOD
+3.	RESEARCH GAP
+4.	PROPOSED METHOD
+5.	RE-STATE THE AIM
+6.	CONTRIBUTION POINTS (4 POINTS)
+7.	PAPER STRUCTURE
+
+First paragraph: no indentation
+Next paragraph: Provide indentation: 3 characters for the next paragraph (0.5 cm)
+
+MATERIAL AND METHODS
+1.	DATASET
+2.	DATA COLLECTION
+3.	DATA PROCESSING
+4.	STATISTICAL ANALYSIS
+
+Notes:
+Every figures/ tables/ algorithms/ references must be called in the text, and color it as Dark Blue.
+
+RESULT
+1.	MAIN FINDING
+2.	SUPPORTING FINDING
+3.	USE A TEXT BOX (GOTO INSERT-TEXTBOX) FOR WIDER IMAGE OR TABLE
+4.	GRAPHICS MUST BE EDITABLE, SUCH AS FROM EXCEL
+5.	TABLE: DO NOT PRESENT RAW DATA
+
+Note:
+1.	Every equation must be called in the TEXT and color it as dark blue.
+2.	Equation must use Equation tool (do not screen capture image)
+
+DISCUSSION:
+THERE IS NO NEW RESULT, but WRITE for (at least 2 pages)
+1.	DEEP INTERPRETATION FOR YOUR RESULTS
+2.	COMPARE YOUR RESULT TO OTHER SIMILAR STUDIES, usually presented as TABLE or narrated as paragraph
+3.	LIMITATION/ WEAKNESSES
+4.	IMPLICATION OF YOUR STUDY
+
+CONCLUSION:
+Single paragraph which consist of:
+1.	RE-STATE THE AIM
+2.	FINDING (with number: error, accuracy, etc.)
+3.	FUTURE WORKS
+
+REFERENCES:
+1.	AT LEAST 50 REFERENCES
+2.	CAME FROM SCOPUS INDEXED JOURNAL, 5 YEARS OLD
+3.	Use Mendeley Application
+4.	All references must have DOI
+
+
+================================================================================
+ATURAN TEKNIS & FORMATTING (HASIL AUDIT MENDALAM template-JEEEMI2027.docx)
+================================================================================
+
+1. HALAMAN, MARGIN, KOLOM, & HEADER/FOOTER
+- Ukuran kertas: A4 (21,0 x 29,7 cm).
+- Margin template (JANGAN DIUBAH):
+  - Bagian awal (1 kolom: Banner, Judul, Penulis, Afiliasi, Abstract): Atas 1,26 cm, Bawah 2,0 cm, Kiri 1,3 cm, Kanan 1,3 cm, Header 0,50 cm, Footer 0,51 cm.
+  - Bagian isi utama (2 kolom: I. Introduction s.d. AUTHOR BIOGRAPHY): Atas 1,02 cm, Bawah 2,0 cm, Kiri 1,3 cm, Kanan 1,3 cm, Header 0,79 cm, Footer 0,60 cm; jarak antarkolom (gutter/spacing) 0,59 cm.
+- Header & Footer (JANGAN DIHAPUS/DIUBAH):
+  - Header: Nama jurnal Arial 10 pt Bold hitam; info Homepage/Vol/No/pp/e-ISSN Arial 8 pt.
+  - Footer: Info tanggal/DOI/Copyright Arial 8 pt (label "DOI:" dan "Copyright" Bold), nomor halaman rata kanan Arial 8 pt.
+- Banner atas halaman 1: "RESEARCH PAPER" (Arial 8 pt Bold, Dark Blue #2F5496) di kiri; kotak hijau (#538135) "OPEN ACCES" (Arial 8 pt Bold, putih #FFFFFF) di kanan.
+- Wajib hapus seluruh Comments (komentar editor) dan highlight kuning instruksi template sebelum submit.
+
+2. FONT, UKURAN FONT, SPASI, & INDENTASI
+- Font utama seluruh dokumen: Arial (kecuali rumus matematika menggunakan Cambria Math).
+- Judul Artikel (Title): Arial 22 pt, Bold, Justify, warna Dark Blue (#2F5496), spasi 1.0 (Before 1 pt / After 1 pt).
+- Nama Penulis (Authors): Arial 11 pt Bold hitam (template note: Arial 11, BOLD), superscript angka afiliasi (1, 2, 3), dilengkapi ikon ORCID (0,32 x 0,32 cm) dengan hyperlink aktif ke profil ORCID masing-masing penulis.
+- Afiliasi (Affiliations): Arial 10 pt Bold hitam, format superscript angka + Departemen, Institusi, Kota, Negara (city, country), spasi 1.0 (baris afiliasi terakhir After 6 pt).
+- Corresponding Author & Email: Arial 10 pt, Justify. Label "Corresponding author" Bold Dark Blue (#2F5496); label "Author(s) Email" Bold hitam; isi nama & email Regular hitam.
+- Kotak Abstract & Keyword (tabel 1 kolom, shading biru muda #DEEAF6):
+  - Label "Abstract" & "Keyword": Arial 10 pt, Bold, Dark Blue (#2F5496).
+  - Isi Abstract (Structured: Background, Aims, Methods, Results, Conclusion): Arial 10 pt, Justify, hitam, spasi 1.0 (Before 2,4 pt / After 2,4 pt). Pada template 2027, label sub-bagian (Background:, Aims:, Methods:, Results:, Conclusion:) Bold hitam dan teks isinya Regular hitam (catatan komentar editor juga menyebut "ARIAL 10, BOLD", ikuti konsistensi template aktual).
+  - Isi Keyword: Arial 10 pt Regular hitam, dipisahkan titik koma (;).
+- Heading Bab Utama / H1 (I. Introduction, II. Materials and Method, III. Results, IV. Discussion, V. Conclusion):
+  - Penomoran Romawi besar (I., II., III., IV., V.), Arial 10 pt, Bold, Dark Blue (#2F5496), spasi 1.0 (Before 2,4 pt / After 2,4 pt).
+  - Indentasi ruler mengikuti template (left ~0,50-0,635 cm, hanging ~0,13-0,385 cm).
+  - Wajib ada 1 baris kosong (Enter 1) sebelum setiap Heading Bab Utama (H1) dan setiap Heading Bagian Akhir (End Sections).
+- Heading Sub-bab / H2 (A., B., C., ...):
+  - Penomoran huruf kapital (A., B., C., ...), Arial 10 pt, Bold, hitam (BUKAN biru), indentasi left 0,635 cm, spasi 1.0 (Before 2,4 pt / After 2,4 pt). Tidak perlu Enter kosong sebelum H2.
+- Heading Sub-sub-bab / H3 (1., 2., ...):
+  - Penomoran angka desimal (1., 2., ...), Arial 10 pt, Bold hitam (atau Regular sesuai template), indentasi left 0,50 cm, hanging 0,50 cm.
+- Paragraf Isi (Body Text):
+  - Arial 10 pt, Regular, hitam, Justify, spasi baris 1.0 (single), Before 2,4 pt / After 2,4 pt.
+  - Paragraf pertama setelah heading bab/sub-bab: tanpa indentasi (first line 0 cm).
+  - Paragraf kedua dan seterusnya: indentasi baris pertama 0,48-0,50 cm (~3 karakter).
+  - Daftar kontribusi pada Introduction: gunakan penomoran (1., 2., 3., 4. atau 1) ... 2) ...), bukan bullet point.
+
+3. DAFTAR ELEMEN YANG WAJIB BERWARNA BIRU (DAN YANG TETAP HITAM)
+- Warna Biru Tua / Dark Blue (#2F5496, Theme accent1 shade 25%):
+  1. Label banner "RESEARCH PAPER".
+  2. Judul Artikel (Title).
+  3. Label "Corresponding author".
+  4. Label "Abstract" dan "Keyword".
+  5. Seluruh Heading Bab Utama (H1: I. s.d. V.).
+  6. Seluruh Heading Bagian Akhir (End Sections: Acknowledgment, Funding, Author Contributions, Data Availability, Code Availability, Ethical Approval, Consent To Participate, Consent for Publication, Competing Interests, Declaration of Generative AI, References, dan AUTHOR BIOGRAPHY).
+  7. Label awal caption objek: "Fig. X.", "Table X.", "Algorithm X." (teks deskripsi caption setelahnya tetap HITAM Bold).
+  8. Pemanggilan objek dan sitasi di dalam paragraf: "Fig. X", "Table X", "Algorithm X", "Eq. (X)", dan nomor sitasi "[X]".
+- Warna Biru Hyperlink (#0563C1, Style Hyperlink, TANPA garis bawah / underline dihapus):
+  - Otomatis dipakai pada Bookmark & Link internal (Fig., Table, Eq., Algorithm, [X]) serta URL eksternal aktif (link dataset di Data Availability, link GitHub di Code Availability, DOI, dan ikon ORCID).
+- Elemen yang WAJIB TETAP HITAM (jangan dibirukan):
+  - Sub-bab (H2: A., B., C., ...) dan sub-sub-bab (H3).
+  - Teks deskripsi caption setelah label "Fig. X." / "Table X." / "Algorithm X.".
+  - Koma dan spasi pemisah antarsitasi di dalam paragraf (misal ", " di antara [1], [2]) serta tanda baca akhir kalimat di luar link.
+  - Nomor persamaan "(1)", "(2)", dst. di sisi kanan baris rumus (hanya pemanggilan "Eq. (1)" di paragraf yang berwarna biru).
+
+4. TABEL (TABLE)
+- Posisi caption: di ATAS tabel.
+- Caption Tabel: Arial 10 pt, Bold, Justify, bahasa Inggris minimal 10 kata (disarankan 10-14 kata). Label "Table X." warna Dark Blue (#2F5496) Bold; judul tabel warna hitam Bold.
+- Font isi tabel: Arial 10 pt (berlaku untuk header maupun seluruh baris data, baik tabel 1 kolom maupun 2 kolom).
+- Ketebalan teks dalam tabel: Header kolom Bold (rata tengah/center); baris data Regular (TIDAK bold), hitam, spasi 1.0 (Before 2,4 pt / After 2,4 pt).
+- Gaya border & shading (booktabs/garis horizontal):
+  - Tanpa garis vertikal (left, right, insideV = none).
+  - Tanpa shading/warna latar (polos putih).
+  - Hanya garis horizontal tipis (0,5 pt / tidak tebal; di Table 2 template garis header 1,5 pt, namun disarankan seragam tipis 0,5 pt agar rapi).
+- Pembungkusan Text Box: Tabel (khususnya tabel lebar 2 kolom; di template tabel 1 kolom pun dibungkus Text Box) wajib ditempatkan dalam Text Box (Insert -> Text Box) dan pastikan tidak ada baris yang terpotong.
+- Jangan menyajikan data mentah (raw data) di dalam tabel.
+
+5. GAMBAR (FIGURE) & ALGORITMA (ALGORITHM)
+- Posisi caption gambar: di BAWAH gambar.
+- Caption Gambar: Arial 10 pt, Bold, Justify, bahasa Inggris minimal 10 kata (disarankan 10-14 kata; tertulis eksplisit pada template: "Arial 10, Bold, min 10 words, justify"). Label "Fig. X." warna Dark Blue (#2F5496) Bold; deskripsi warna hitam Bold.
+- Pembungkusan Text Box: Gambar (terutama gambar lebar 2 kolom) wajib ditempatkan di dalam Text Box (Insert -> Text Box).
+- Grafik harus tajam dan editable (misal dari Excel/vektor), bukan screenshot buram.
+- Maksimal 2 objek (Figure dan/atau Table) per halaman.
+- Jika memuat Algorithm: dibungkus Text Box 1 kolom (~9,1 cm), caption "Algorithm X." (Arial 10 pt Bold Dark Blue) + judul (hitam Bold, non-italic), garis horizontal atas & bawah 0,5 pt tanpa garis vertikal, isi pseudocode Arial 10 pt dengan nomor baris (1), (2), dst. dan kata kunci (Input:, Output:, DO, FOR, END FOR, While) Bold.
+
+6. RUMUS / PERSAMAAN (EQUATION)
+- Wajib dibuat menggunakan MS Word Equation Tool (OMML), DILARANG berupa gambar/screenshot.
+- Font rumus: Cambria Math, ukuran 10 pt, TIDAK bold (variabel italic standar; nama fungsi/operator dan subskrip deskriptif tegak). Berlaku juga untuk variabel matematika inline di dalam paragraf.
+- Penomoran persamaan: "(1)", "(2)", dst. rata kanan dengan Tab, font Arial 10 pt Regular warna HITAM (bukan biru).
+- Pemanggilan di dalam paragraf: wajib memakai format "Eq. (1)" warna Dark Blue (#2F5496) / Hyperlink tanpa underline.
+
+7. BAGIAN AKHIR WAJIB (END SECTIONS — SETELAH CONCLUSION)
+- Seluruh heading End Sections: Arial 10 pt, Bold, Dark Blue (#2F5496), tanpa penomoran, didahului 1 baris kosong (Enter 1).
+- Seluruh paragraf isi End Sections: Arial 10 pt, Regular, hitam, Justify, TANPA indentasi baris pertama (first line 0 cm), spasi 1.0 (Before 2,4 pt / After 2,4 pt).
+- Urutan resmi sesuai template-JEEEMI2027.docx:
+  1. Acknowledgment
+  2. Funding
+  3. Author Contributions
+  4. Data Availability (URL dataset wajib biru, aktif/bisa diklik, tanpa underline)
+  5. Code Availability (URL kode wajib biru, aktif/bisa diklik, sertakan commit hash & tanggal akses jika publik)
+  6. Ethical Approval
+  7. Consent To Participate
+  8. Consent for Publication
+  9. Competing Interests
+  10. Declaration of Generative Artificial Intelligence and AI-Assisted Technologies (pilih salah satu: Option A tidak pakai AI / Option B language editing / Option C coding & manuscript preparation)
+  11. References
+
+8. FORMAT DAFTAR PUSTAKA (REFERENCES)
+- Gaya sitasi: IEEE bernomor [1], [2], dst., dikelola dengan Mendeley.
+- Font: Arial 10 pt, Regular, hitam, Justify, spasi 1.0 (Before 2,4 pt / After 2,4 pt).
+- Indentasi: Hanging indent 1,0 cm (nomor [1] di tepi kiri diikuti Tab).
+- Nama jurnal/prosiding dicetak miring (Italic); semua referensi wajib mencantumkan DOI dan berasal dari jurnal terindeks Scopus 5 tahun terakhir.
+
+9. BIOGRAFI PENULIS (AUTHOR BIOGRAPHY) & COVER IMAGE
+- Heading: "AUTHOR BIOGRAPHY" (huruf kapital semua, Arial 10 pt, Bold, Dark Blue #2F5496).
+- Isi biografi tiap penulis: Arial 10 pt, Justify, spasi 1.0 (Before 2,4 pt / After 2,4 pt), MINIMAL 100 kata per penulis.
+- Nama lengkap penulis di awal paragraf dicetak Bold hitam; biodata setelahnya Regular hitam.
+- Foto penulis: wajib foto resmi potret penulis di sisi kiri paragraf (Text Wrapping: Through/Square), ukuran ~2,1-2,3 cm x 2,1-2,4 cm (seragam untuk semua penulis).
+- Cover Image (wajib disediakan setiap penulis/naskah di JEEEMI 2027):
+  - Ukuran: 660 x 295 px
+  - Orientasi: Landscape
+  - Resolusi: minimal 300 dpi
+  - Format file: JPG atau PNG
