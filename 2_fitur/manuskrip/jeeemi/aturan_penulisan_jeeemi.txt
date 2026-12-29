@@ -2,7 +2,7 @@ ATURAN PENULISAN MANUSKRIP JEEEMI 2027
 
 Umum & Tata Letak:
 - Wajib menggunakan template `template-JEEEMI2027.docx`; jangan ubah header, footer, banner atas, dan margin bawaan.
-- Font utama: Arial 10 pt (kecuali judul 22 pt Bold, caption & isi tabel 9 pt, dan rumus Cambria Math 10 pt).
+- Font utama: Arial 10 pt (termasuk nama/caption tabel & isi tabel 10 pt; kecuali judul 22 pt Bold, caption Figure 9 pt Bold, dan rumus Cambria Math 10 pt).
 - Paragraf pertama setelah judul bab/sub-bab tanpa indentasi; paragraf kedua dan seterusnya pakai indentasi baris pertama 0,5 cm (~3 karakter), rata kanan-kiri (Justify).
 - Sebelum setiap bab utama (I., II., III., IV., V.) dan setiap bagian akhir (Acknowledgment s.d. References) wajib ada 1 baris kosong (Enter 1); sebelum sub-bab (A., B., C., D.) tidak perlu Enter kosong.
 - Ruler/indentasi heading bab (I.–V.) dan sub-bab (A.–D.) mengikuti template JEEEMI.
@@ -11,10 +11,10 @@ Umum & Tata Letak:
 Figure & Table:
 - Maksimal 2 objek (Figure dan/atau Table) dalam 1 halaman (misal 1 Figure + 1 Table, 2 Figure, atau 2 Table).
 - Gambar atau tabel yang lebar (2 kolom) wajib dimasukkan ke dalam Text Box (`Insert -> Text Box`) dan tidak boleh terpotong.
-- Nama/caption Figure dan Table wajib rata kanan-kiri (Justify), berbahasa Inggris minimal 10 kata (baiknya 10–14 kata), Arial 9 pt Bold.
+- Nama/caption Figure dan Table wajib rata kanan-kiri (Justify), berbahasa Inggris minimal 10 kata (baiknya 10–14 kata), Bold (Figure 9 pt, Table 10 pt).
 - Bagian label `Fig. X.` / `Table X.` (beserta nomor dan titiknya) berwarna biru tua (Dark Blue) Bold; teks deskripsinya berwarna hitam Bold.
 - Grafik/diagram harus tajam dan editable (bukan gambar buram); tabel tidak boleh menyajikan data mentah (raw data).
-- Gaya tabel mengikuti template (booktabs): tanpa garis vertikal, tanpa shading latar, semua garis horizontal tipis (0,5 pt, tidak tebal), header Bold.
+- Gaya tabel mengikuti template (booktabs): Arial 10 pt, tanpa garis vertikal, tanpa shading latar, semua garis horizontal tipis (0,5 pt, tidak tebal), header Bold.
 
 Rumus / Equation:
 - Wajib dibuat dengan fitur Equation MS Word (bukan screenshot/gambar).
