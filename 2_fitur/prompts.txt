@@ -1,3 +1,11 @@
+coba cek, apakah author contribution pada "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\Draft EN - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.3.docx" sudah sesuai dengan "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\luaran_bima\document_common_Isian_Substansi_Proposal_Penelitian_Dasar_(PDP_Affirmasi_PDP_PPS)__e013dff8_Rezky_0501.docx"? cek dulu saja, jangan merubah apapun.
+
+sekarang tolong buat "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\Draft EN - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.3.docx" berdasarkan "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\Draft ID - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.3.docx" dan perhatikan:
+- terjemahkan secara literal (seperti google translate). karena pernah menerjemahkan tidak secara literal malahan terdeteksi buatan AI di atas 30%.
+- perhatikan grammarnya.
+- lakukan dengan sangat amat teliti.
+- jika sudah selesai maka delegasikan subagent untuk cek.
+
 perbarui lagi:
 - ukuran font rumus seharusnya 10. dan tidak bold.
 - sebelum bab, seharusnya ada enter 1, misal sebelum "IV.	Results and Discussion" seharusnya ada enter 1.
