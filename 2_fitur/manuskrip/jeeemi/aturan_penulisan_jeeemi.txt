@@ -1,0 +1,38 @@
+ATURAN PENULISAN MANUSKRIP JEEEMI 2027
+
+Umum & Tata Letak:
+- Wajib menggunakan template `template-JEEEMI2027.docx`; jangan ubah header, footer, banner atas, dan margin bawaan.
+- Font utama: Arial 10 pt (kecuali judul 22 pt Bold, caption & isi tabel 9 pt, dan rumus Cambria Math 10 pt).
+- Paragraf pertama setelah judul bab/sub-bab tanpa indentasi; paragraf kedua dan seterusnya pakai indentasi baris pertama 0,5 cm (~3 karakter), rata kanan-kiri (Justify).
+- Sebelum setiap bab utama (I., II., III., IV., V.) dan setiap bagian akhir (Acknowledgment s.d. References) wajib ada 1 baris kosong (Enter 1); sebelum sub-bab (A., B., C., D.) tidak perlu Enter kosong.
+- Ruler/indentasi heading bab (I.–V.) dan sub-bab (A.–D.) mengikuti template JEEEMI.
+- Daftar poin kontribusi pada Introduction wajib pakai penomoran (1., 2., 3., 4.), bukan bullet point.
+
+Figure & Table:
+- Maksimal 2 objek (Figure dan/atau Table) dalam 1 halaman (misal 1 Figure + 1 Table, 2 Figure, atau 2 Table).
+- Gambar atau tabel yang lebar (2 kolom) wajib dimasukkan ke dalam Text Box (`Insert -> Text Box`) dan tidak boleh terpotong.
+- Nama/caption Figure dan Table wajib rata kanan-kiri (Justify), berbahasa Inggris minimal 10 kata (baiknya 10–14 kata), Arial 9 pt Bold.
+- Bagian label `Fig. X.` / `Table X.` (beserta nomor dan titiknya) berwarna biru tua (Dark Blue) Bold; teks deskripsinya berwarna hitam Bold.
+- Grafik/diagram harus tajam dan editable (bukan gambar buram); tabel tidak boleh menyajikan data mentah (raw data).
+- Gaya tabel mengikuti template (booktabs): tanpa garis vertikal, tanpa shading latar, semua garis horizontal tipis (0,5 pt, tidak tebal), header Bold.
+
+Rumus / Equation:
+- Wajib dibuat dengan fitur Equation MS Word (bukan screenshot/gambar).
+- Font rumus wajib Cambria Math ukuran 10 pt dan tidak bold (variabel italic standar, nama fungsi/operator dan subskrip deskriptif tegak).
+- Nomor equation `(1)`, `(2)`, dst. di sisi kanan berwarna hitam (tidak biru).
+- Hanya pemanggilan equation di dalam paragraf (misal `Eq. (1)`) yang berwarna biru tua.
+
+Sitasi, Cross-Reference, & Hyperlink:
+- Manajemen referensi wajib menggunakan Mendeley; minimal 40 referensi (disarankan minimal 50) untuk research paper atau 120 untuk review paper, dari jurnal terindeks Scopus 5 tahun terakhir dan semuanya memiliki DOI.
+- Nomor sitasi di dalam paragraf (misal `[1]`, `[2]`) berwarna biru tua, sedangkan koma pemisah antarsitasi (`, `) tetap berwarna hitam.
+- Setiap Figure, Table, Algorithm, dan Equation wajib dipanggil di dalam teks dengan warna biru tua, terhubung lewat Bookmark & Link, dan tanpa garis bawah (underline dihapus).
+- Semua URL (misal pada bagian Data Availability) wajib berwarna biru, bisa diklik (hyperlink aktif), tanpa garis bawah, dan tanda baca akhir kalimat di luar link.
+
+Struktur Konten & Biografi:
+- Abstract: Arial 10 pt Bold, 250–300 kata, memuat Problem, Aim, Main Contribution, Method, Result (dengan angka), dan Conclusion.
+- Introduction: memuat Problem, State of the Art, Research Gap, Proposed Method, Re-state Aim, 4 Poin Kontribusi (bernomor), dan Paper Structure.
+- Material and Methods: memuat Dataset, Data Collection, Data Processing, dan Statistical/Evaluation Analysis.
+- Results & Discussion: Results berisi temuan utama & pendukung; Discussion minimal 2 halaman (tanpa hasil baru) berisi interpretasi mendalam, perbandingan studi serupa, keterbatasan (limitation), dan implikasi.
+- Conclusion: ditulis dalam 1 paragraf tunggal berisi Re-state Aim, temuan utama beserta angka, dan Future Works.
+- End Sections (setelah Conclusion): Acknowledgment, Funding, Author Contributions, Data Availability, Code Availability, Ethical Approval, Consent to Participate, Consent for Publication, Competing Interests, Declaration of Generative AI, dan References.
+- Author Biography: ditempatkan di bagian akhir (1 kolom), nama penulis Bold diikuti biodata Regular (Justify), dilengkapi foto potret penulis berukuran seragam di sisi kiri paragraf.
