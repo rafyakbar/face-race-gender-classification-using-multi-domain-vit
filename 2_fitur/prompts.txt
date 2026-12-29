@@ -1,3 +1,42 @@
+perbarui lagi:
+- ukuran font rumus seharusnya 10. dan tidak bold.
+- sebelum bab, seharusnya ada enter 1, misal sebelum "IV.	Results and Discussion" seharusnya ada enter 1.
+- lakukan dengan sangat amat teliti.
+ada pertanyaan sebelum eksekusi?
+
+"D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\Draft ID - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.1.docx" sudah saya perbaiki tata letak gambar dll, tapi ada bagian yg perlu diperbaiki lagi:
+- nama figure/table haruslah justify dan minimal 10 kata dalam bahasa inggris.
+- nomor equation tidak perlu warna biru (kecuali sitasi eq yg di dalam paragraf).
+- baris table tidak tebal.
+- url pada "Data Availability" harus biru dan bisa diklik.
+- font equation/rumus harus menggunakan Cambria Math.
+perhatikan:
+- copy dulu "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\Draft ID - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.1.docx" ke "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\Draft ID - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.2.docx" agar tidak tertimpa, kemudian baru perbaiki.
+- lakukan dengan sangat amat teliti.
+
+perhatikan kesesuaian antara "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\Draft ID - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.0.docx" dengan "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\template-JEEEMI2027.docx":
+- saya cek pada ruler ms office word, ada perbedaan, misal pada "I.	Introduction".
+- daftar kontribusi seharusnya menggunakan nomor, bukan bullet poin.
+- koma untuk pemisah sitasi dalam paragraf seharusnya tetap hitam.
+- untuk figure, eq, table, dan sebangsanya seharusnya warna biru, misal "Fig. 1. Overall pipeline of the proposed method ...", "Fig. 1." itu warna biru.
+- style table belum sama dengan template.
+- untuk biografi ada pada "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\biografi.md".
+- foto author ada pada "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\images".
+perhatikan:
+- copy dulu "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\Draft ID - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.0.docx" ke "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\Draft ID - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.1.docx" agar tidak tertimpa, kemudian baru perbaiki.
+- lakukan dengan sangat amat teliti.
+
+perbarui "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\Draft ID - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.0.docx" agar isinya sama dengan "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\Draft ID v1.3.3.docx". perhatikan:
+- harus dikerjakan dengan sangat amat teliti.
+- terutama figure, table, equation, dll.
+- harus teliti juga terkait inden dll.
+- template dari jeeemi ada pada "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\template-JEEEMI2027.docx".
+- perhatikan juga aturan template "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\aturan.txt" (hiraukan bagian sitasi, karena sudah dibetulkan, fokus pada aturan penulisan).
+- biarkan abstraknya.
+ada yg ditanyakan sebelum eksekusi?
+
+coba cek "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\Draft ID v1.3.4.docx", awalnya sitasi pada paragraf berwarna "Blue, Accent 1, Darker 25%", namun ketika saya membuka plugin mendeley pada ms word, warna nya jadi hilang.
+
 "D:\Research\face-race-gender-multi-vit\2_fitur\manuskrip\jeeemi\Draft ID v1.3.0.docx" sudah ada yg saya ubah sedikit. perhatikan:
 - ketika sitasi pada paragraf diklik, seharusnya mengarah ke yang sesuai.
 - terdapat tambahan nama author ke 5 "Shukor Sanim Mohd Fauzi" (Faculty of Computer and Mathematical Sciences, Universiti Teknologi MARA Perlis Branch, 02600 Arau, Perlis, Malaysia | shukorsanim@uitm.edu.my)
