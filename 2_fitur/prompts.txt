@@ -1,3 +1,80 @@
+pada "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\Draft EN - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.3.docx" terdapat 27% plagiasi, kalimat-kalimat tersebut ada di bawah ini:
+- Abstract:
+  * "... is widely used in various applications, including security systems, surveillance, and ..."
+  * "This study proposes a classification method based on cross-domain feature fusion ..."
+  * "... then classified using the Support Vector Machine (SVM) algorithm. Model performance evaluation is conducted using the DemogPairs dataset, which consists of ..."
+  * "... 5-Fold Cross-Validation method and GridSearchCV to obtain the best hyperparameter combination."
+- I. Introduction:
+  * "... the use of facial information has become increasingly relevant in ..."
+  * "In the context of Human-Robot Interaction, these conditions have ..."
+  * "... that is able to integrate dynamic and structural information simultaneously so that ..."
+  * "... models have also been proposed to maintain the spatial relationships of ..."
+  * "... the model's ability to face real-world condition variations such as ..."
+  * "... this study proposes a race and gender classification approach based on multidomain feature fusion by ..."
+  * "... its ability to handle high-dimensional data ..."
+  * "... The main contributions of this study are as follows ..."
+- II. Related Works:
+  * "... with the development of deep learning-based methods ..."
+  * "... On the other hand, a hybrid approach based on CNN and ..."
+  * "... these various studies, it can be concluded that ..."
+- III. Methods:
+  * "... the overall pipeline of the proposed method for performing race and gender ..."
+  * "... images from the DemogPairs dataset as input, and then ..."
+  * "... to 224 x 224 pixels to match the input size required by the ViT model. Next, features from the processed images are ..."
+  * "... into training data and testing data using an 80:20 ..."
+  * "... data using Stratified 5-Fold Cross-Validation, so that each fold takes turns acting as validation data, while the other folds are used as training ..."
+  * "Principal Component Analysis (PCA) as dimensionality resulting in a balanced data distribution without the reduction (optional), and SVM as the classification model."
+  * "... evaluated using accuracy, precision, recall, F1-score, and confusion matrix metrics to measure the model's ability to ..."
+  * A. Dataset:
+    - "... images across six classes in the DemogPairs dataset." (nama Table 1.)
+	- "This study uses the DemogPairs dataset, which ..."
+	- "images divided into six classes, namely Asian_Females, Asian_Males, Black_Females, Black_Males, White_Females, and White_Males." (karena ini nama class, mungkin bisa dihilangkan underscore nya _. ini juga terjadi pada Table 2 pada isi dari kolom class)
+	- "... the number of images in each class is ..."
+	- "... resized to 224 x 224 pixels, according to the standard input size of the pretrained model, and then ..."
+	- "... the dataset is divided into training data and testing data using an 80:20 ratio through a stratified ..."
+	- "... to maintain the proportion of each class in both data subsets ..."
+	- "... consists of 1,440 images for training and 360 images for ..."
+  * B. Feature Extraction using ViT:
+    - "... is a transformer-based architecture that adapts the self-attention mechanism for image processing by dividing the input into fixed-size patches and then ..."
+	- "... procesed through multi-head self-attention to capture global relationships between parts of the image. Mathematically, the self-attentn mechanism can be formulated as ... where Q, K, and V respectively represent the query, key, and value matrices, and d denotes the dimension of the key vector."
+	- "... allows the model to understand global especially radss and gender. This dataset consists of context more effectively compared to ..."
+	- "... then each patch is converted into a one-dimensional vector (flattened) and projected into a 768-dimensional feature space through a linear ..."
+	- "... to preserve the position 5ormation of each patch, while a CLS token is inserted as agobal representation of the image ..."
+	- "... token sequence is then processed by a series of Transformer Encoders consisting of a multi-head self-attention ..."
+	- "... the self-attention mechanism, the model is able to learn relationships between patches simultaneously so that t can capture long-range dependencies and global image context ..."
+	- "... image clas sification, object detection, segmentation, image retrieval, video analysis, and ..."
+  * C. SVM:
+    - "... to find an optimal hyperplane that maximizes the distance between classes in the ..."
+	- "... in this study because of its ability to ..."
+	- "... is the kernel function, and b is the bias ..."
+	- "... binary decomposition approaches, such as One-vs-One (OvO) or One-VS-Rest(OvR) ..."
+	- "... a binary classifier for each pair of classes. The final prediction is determined based on the ..."
+  * D. Experimental Setup:
+    - "Model performance evaluation is conducted using accuracy, precision, recall, and F1-score metrics ..." hingga "... the grid search method to find the best parameter combination"
+- IV. Results and Discussion:
+  * "... was conducted to measure the model's performance ..."
+  * "... 5-fold cross-validation scheme on the training data as well as testing on the test data. Model performance was measured using accuracy, precision, recall, and F1-score metrics. The evaluation results are then presented and analyzed in ..."
+  * A. Classification Performance:
+    - "... using 5-fold cross-validation on the training data, the ..."
+	- "... achieved an average accuracy of ..."
+	- "... Black_Males, White_Females, and White_Males ..."
+	- pada Table 4 kolom Params banyak terdeteksi plagiasi
+- Acknowledgment: 1 paragraf terdeteksi plagiasi
+- Funding: BIMA nya jangan dijadikan bahasa inggris
+- Code Availability: 1 kalimat terdeteksi plagiasi
+- Consent to Participate: 1 kalimat terdeteksi plagiasi
+- Competing Interests: 1 kalimat terdeteksi plagiasi
+- Declaration of Generative Artificial Intelligence and AI-Assisted Technologies: 1 paragraf terdeteksi plagiasi
+perbaiki draft nya, perhatikan:
+- copy dulu "Draft EN - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.3.docx" ke "Draft EN - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.4.docx", kemudian baru perbaiki.
+- biasanya memperbaikinya bisa dengan:
+  * menerjemahkan dari bahasa indonesia secara literal
+  * melakukan parafrase
+  * dll
+- jangan mengubah selain yg ada dalam daftar kalimat
+- jangan mengubah sitasi, equation, dll
+- lakukan dengan sangat amat teliti
+
 saat ini "D:\Research\face-race-gender-multi-vit\2_fitur\manuskrip\jeeemi\Draft ID - JEEEMI - Cross-Domain Feature Fusion of Emotion and Age Representations Using ViT for Race and Gender Classification - v1.3.docx" belum memiliki sitasi dari jeeemi sama sekali, tolong audit kalimat-kalimat yg membutuhkan sitasi tapi belum ada sitasinya. cari 2 kalimat yg membutuhkan dan cari sitasi dari https://jeeemi.org/index.php/jeeemi/issue/archive. lakukan dengan sangat amat teliti, delegasikan ke banyak subagent. laporkan dulu, jangan langsung edit. ada pertanyaan sebelum eksekusi?
 
 coba cek "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\template-JEEEMI2027.docx" sedalam-dalamnya. kemudian tambahkan aturan penulisan seperti font, ukuran font, font pada tabel, apa yg harus berwarna biru dll ke dalam "D:\Research\face-race-gender-classification-using-multi-domain-vit\2_fitur\manuskrip\jeeemi\aturan_jeeemi.txt"
