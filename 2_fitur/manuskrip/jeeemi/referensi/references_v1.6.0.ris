@@ -1,0 +1,1191 @@
+TY  - JOUR
+ID  - REF_01
+AU  - Mahdi, Soha Sadat
+AU  - Nauwelaers, Nele
+AU  - Joris, Philip
+AU  - Bouritsas, Giorgos
+AU  - Gong, Shunwang
+AU  - Walsh, Susan
+AU  - Shriver, Mark D.
+AU  - Bronstein, Michael
+AU  - Claes, Peter
+TI  - Matching 3D Facial Shape to Demographic Properties by Geometric Metric Learning: A Part-Based Approach
+JO  - IEEE Trans. Biom. Behav. Identity Sci.
+T2  - IEEE Transactions on Biometrics, Behavior, and Identity Science
+VL  - 4
+IS  - 2
+SP  - 163
+EP  - 172
+PY  - 2022
+DA  - 2022/Apr.
+DO  - 10.1109/TBIOM.2021.3092564
+UR  - https://doi.org/10.1109/TBIOM.2021.3092564
+N1  - Manuscript Citation [1]
+ER  - 
+
+TY  - JOUR
+ID  - REF_02
+AU  - Ghrban, Zahraa
+AU  - EL Abbadi, Nidhal
+TI  - Gender and Age Estimation from Human Faces Based on Deep Learning Techniques: A Review
+JO  - Int. J. Comput. Digit. Syst.
+T2  - International Journal of Computing and Digital Systems
+VL  - 14
+IS  - 1
+SP  - 201
+EP  - 220
+PY  - 2023
+DA  - 2023/Jul.
+DO  - 10.12785/ijcds/140118
+UR  - https://doi.org/10.12785/ijcds/140118
+N1  - Manuscript Citation [2]
+ER  - 
+
+TY  - JOUR
+ID  - REF_03
+AU  - Chan, Jeremy Jia Hao
+AU  - Leung, Pak Wing
+AU  - Kilgour, Helena
+AU  - Dervenis, Panagiotis
+TI  - Facial artificial intelligence in ophthalmology and medicine: fundamental and transformative applications
+JO  - Ther. Adv. Ophthalmol.
+T2  - Therapeutic Advances in Ophthalmology
+VL  - 16
+SP  - 25158414241302871
+PY  - 2024
+DA  - 2024/Dec.
+DO  - 10.1177/25158414241302871
+UR  - https://doi.org/10.1177/25158414241302871
+N1  - Manuscript Citation [3]
+ER  - 
+
+TY  - JOUR
+ID  - REF_04
+AU  - Aboujaoude, Elias
+AU  - Light, Janice
+AU  - Brown, Julia E. H.
+AU  - Boscardin, W. John
+AU  - Hallgrímsson, Benedikt
+AU  - Klein, Ophir D.
+TI  - Privacy, bias and the clinical use of facial recognition technology: A survey of genetics professionals
+JO  - Am. J. Med. Genet. C Semin. Med. Genet.
+T2  - American Journal of Medical Genetics Part C: Seminars in Medical Genetics
+VL  - 193
+IS  - 3
+SP  - e32035
+PY  - 2023
+DA  - 2023/Sep.
+DO  - 10.1002/ajmg.c.32035
+UR  - https://doi.org/10.1002/ajmg.c.32035
+N1  - Manuscript Citation [4]
+ER  - 
+
+TY  - JOUR
+ID  - REF_05
+AU  - Gururaj, H. L.
+AU  - Soundarya, B. C.
+AU  - Priya, S.
+AU  - Shreyas, J.
+AU  - Flammini, Francesco
+TI  - A Comprehensive Review of Face Recognition Techniques, Trends, and Challenges
+JO  - IEEE Access
+T2  - IEEE Access
+VL  - 12
+SP  - 107903
+EP  - 107926
+PY  - 2024
+DO  - 10.1109/ACCESS.2024.3424933
+UR  - https://doi.org/10.1109/ACCESS.2024.3424933
+N1  - Manuscript Citation [5]
+ER  - 
+
+TY  - JOUR
+ID  - REF_06
+AU  - Rusia, Mayank Kumar
+AU  - Singh, Dushyant Kumar
+TI  - A comprehensive survey on techniques to handle face identity threats: challenges and opportunities
+JO  - Multimed. Tools Appl.
+T2  - Multimedia Tools and Applications
+VL  - 82
+IS  - 2
+SP  - 1669
+EP  - 1748
+PY  - 2023
+DA  - 2023/Jan.
+DO  - 10.1007/s11042-022-13248-6
+UR  - https://doi.org/10.1007/s11042-022-13248-6
+N1  - Manuscript Citation [6]
+ER  - 
+
+TY  - JOUR
+ID  - REF_07
+AU  - Raj, Ravi
+AU  - Demirkol, Ilker
+TI  - An improved facial emotion recognition system using convolutional neural network for the optimization of human robot interaction
+JO  - Sci. Rep.
+T2  - Scientific Reports
+VL  - 15
+IS  - 1
+SP  - 38940
+PY  - 2025
+DA  - 2025/Nov.
+DO  - 10.1038/s41598-025-22835-0
+UR  - https://doi.org/10.1038/s41598-025-22835-0
+N1  - Manuscript Citation [7]
+ER  - 
+
+TY  - JOUR
+ID  - REF_08
+AU  - Robinson, Nicole
+AU  - Tidd, Brendan
+AU  - Campbell, Dylan
+AU  - Kulić, Dana
+AU  - Corke, Peter
+TI  - Robotic Vision for Human-Robot Interaction and Collaboration: A Survey and Systematic Review
+JO  - ACM Trans. Hum.-Robot Interact.
+T2  - ACM Transactions on Human-Robot Interaction
+VL  - 12
+IS  - 1
+SP  - 1
+EP  - 66
+PY  - 2023
+DA  - 2023/Mar.
+DO  - 10.1145/3570731
+UR  - https://doi.org/10.1145/3570731
+N1  - Manuscript Citation [8]
+ER  - 
+
+TY  - JOUR
+ID  - REF_09
+AU  - Estiri, Hossein
+AU  - Strasser, Zachary H
+AU  - Rashidian, Sina
+AU  - Klann, Jeffrey G
+AU  - Wagholikar, Kavishwar B
+AU  - McCoy, Thomas H
+AU  - Murphy, Shawn N
+TI  - An objective framework for evaluating unrecognized bias in medical AI models predicting COVID-19 outcomes
+JO  - J. Am. Med. Inform. Assoc.
+T2  - Journal of the American Medical Informatics Association
+VL  - 29
+IS  - 8
+SP  - 1334
+EP  - 1341
+PY  - 2022
+DA  - 2022/Jul.
+DO  - 10.1093/jamia/ocac070
+UR  - https://doi.org/10.1093/jamia/ocac070
+N1  - Manuscript Citation [9]
+ER  - 
+
+TY  - JOUR
+ID  - REF_10
+AU  - Kotwal, Ketan
+AU  - Marcel, Sebastien
+TI  - Review of Demographic Fairness in Face Recognition
+JO  - IEEE Trans. Biom. Behav. Identity Sci.
+T2  - IEEE Transactions on Biometrics, Behavior, and Identity Science
+VL  - 8
+IS  - 1
+SP  - 20
+EP  - 45
+PY  - 2026
+DA  - 2026/Jan.
+DO  - 10.1109/TBIOM.2025.3601217
+UR  - https://doi.org/10.1109/TBIOM.2025.3601217
+N1  - Manuscript Citation [10]
+ER  - 
+
+TY  - JOUR
+ID  - REF_11
+AU  - Safavi, Farshad
+AU  - Olikkal, Parthan
+AU  - Pei, Dingyi
+AU  - Kamal, Sadia
+AU  - Meyerson, Helen
+AU  - Penumalee, Varsha
+AU  - Vinjamuri, Ramana
+TI  - Emerging Frontiers in Human–Robot Interaction
+JO  - J. Intell. Robot. Syst.
+T2  - Journal of Intelligent & Robotic Systems
+VL  - 110
+IS  - 2
+SP  - 45
+PY  - 2024
+DA  - 2024/Mar.
+DO  - 10.1007/s10846-024-02074-7
+UR  - https://doi.org/10.1007/s10846-024-02074-7
+N1  - Manuscript Citation [11]
+ER  - 
+
+TY  - JOUR
+ID  - REF_12
+AU  - Yucer, Seyma
+AU  - Tektas, Furkan
+AU  - Al Moubayed, Noura
+AU  - Breckon, Toby
+TI  - Racial Bias within Face Recognition: A Survey
+JO  - ACM Comput. Surv.
+T2  - ACM Computing Surveys
+VL  - 57
+IS  - 4
+SP  - 1
+EP  - 39
+PY  - 2025
+DA  - 2025/Apr.
+DO  - 10.1145/3705295
+UR  - https://doi.org/10.1145/3705295
+N1  - Manuscript Citation [12]
+ER  - 
+
+TY  - JOUR
+ID  - REF_13
+AU  - Robinson, Joseph P.
+AU  - Qin, Can
+AU  - Henon, Yann
+AU  - Timoner, Samson
+AU  - Fu, Yun
+TI  - Balancing Biases and Preserving Privacy on Balanced Faces in the Wild
+JO  - IEEE Trans. Image Process.
+T2  - IEEE Transactions on Image Processing
+VL  - 32
+SP  - 4365
+EP  - 4377
+PY  - 2023
+DO  - 10.1109/TIP.2023.3282837
+UR  - https://doi.org/10.1109/TIP.2023.3282837
+N1  - Manuscript Citation [13]
+ER  - 
+
+TY  - JOUR
+ID  - REF_14
+AU  - Dominguez-Catena, Iris
+AU  - Paternain, Daniel
+AU  - Galar, Mikel
+TI  - Metrics for Dataset Demographic Bias: A Case Study on Facial Expression Recognition
+JO  - IEEE Trans. Pattern Anal. Mach. Intell.
+T2  - IEEE Transactions on Pattern Analysis and Machine Intelligence
+VL  - 46
+IS  - 8
+SP  - 5209
+EP  - 5226
+PY  - 2024
+DA  - 2024/Aug.
+DO  - 10.1109/TPAMI.2024.3361979
+UR  - https://doi.org/10.1109/TPAMI.2024.3361979
+N1  - Manuscript Citation [14]
+ER  - 
+
+TY  - JOUR
+ID  - REF_15
+AU  - Terhorst, Philipp
+AU  - Kolf, Jan Niklas
+AU  - Huber, Marco
+AU  - Kirchbuchner, Florian
+AU  - Damer, Naser
+AU  - Moreno, Aythami Morales
+AU  - Fierrez, Julian
+AU  - Kuijper, Arjan
+TI  - A Comprehensive Study on Face Recognition Biases Beyond Demographics
+JO  - IEEE Trans. Technol. Soc.
+T2  - IEEE Transactions on Technology and Society
+VL  - 3
+IS  - 1
+SP  - 16
+EP  - 30
+PY  - 2022
+DA  - 2022/Mar.
+DO  - 10.1109/TTS.2021.3111823
+UR  - https://doi.org/10.1109/TTS.2021.3111823
+N1  - Manuscript Citation [15]
+ER  - 
+
+TY  - JOUR
+ID  - REF_16
+AU  - Londoño, Laura
+AU  - Valeria Hurtado, Juana
+AU  - Hertz, Nora
+AU  - Kellmeyer, Philipp
+AU  - Voeneky, Silja
+AU  - Valada, Abhinav
+TI  - Fairness and Bias in Robot Learning
+JO  - Proc. IEEE
+T2  - Proceedings of the IEEE
+VL  - 112
+IS  - 4
+SP  - 305
+EP  - 330
+PY  - 2024
+DA  - 2024/Apr.
+DO  - 10.1109/JPROC.2024.3403898
+UR  - https://doi.org/10.1109/JPROC.2024.3403898
+N1  - Manuscript Citation [16]
+ER  - 
+
+TY  - JOUR
+ID  - REF_17
+AU  - Indriyani, I.
+AU  - Giriantari, Ida Ayu Dwi
+AU  - Sudarma, Made
+AU  - Widyantara, I Made Oka
+TI  - Facial Skin Type Detection for Race Classification using Convolutional Neural Network and Haar Cascade Method
+JO  - J. Wirel. Mob. Netw. Ubiquitous Comput. Dependable Appl.
+T2  - Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+VL  - 14
+IS  - 2
+SP  - 41
+EP  - 58
+PY  - 2023
+DA  - 2023/Jun.
+DO  - 10.58346/JOWUA.2023.I2.004
+UR  - https://doi.org/10.58346/JOWUA.2023.I2.004
+N1  - Manuscript Citation [17]
+ER  - 
+
+TY  - JOUR
+ID  - REF_18
+AU  - Belcar, David
+AU  - Grd, Petra
+AU  - Tomičić, Igor
+TI  - Automatic Ethnicity Classification from Middle Part of the Face Using Convolutional Neural Networks
+JO  - Informatics
+T2  - Informatics
+VL  - 9
+IS  - 1
+SP  - 18
+PY  - 2022
+DA  - 2022/Feb.
+DO  - 10.3390/informatics9010018
+UR  - https://doi.org/10.3390/informatics9010018
+N1  - Manuscript Citation [18]
+ER  - 
+
+TY  - JOUR
+ID  - REF_19
+AU  - Abdulwahid, Abdulwahid Al
+TI  - Classification of Ethnicity Using Efficient CNN Models on MORPH and FERET Datasets Based on Face Biometrics
+JO  - Appl. Sci.
+T2  - Applied Sciences
+VL  - 13
+IS  - 12
+SP  - 7288
+PY  - 2023
+DA  - 2023/Jun.
+DO  - 10.3390/app13127288
+UR  - https://doi.org/10.3390/app13127288
+N1  - Manuscript Citation [19]
+ER  - 
+
+TY  - JOUR
+ID  - REF_20
+AU  - Soudbakhsh, Hasti
+AU  - Das, Sonjoy Ranjon
+AU  - Hassan, Bilal
+AU  - Wasiq, Muhammad Farooq
+TI  - Transfer Learning-Based Ethnicity Recognition Using Arbitrary Images Captured Through Diverse Imaging Sensors
+JO  - Sensors
+T2  - Sensors
+VL  - 26
+IS  - 3
+SP  - 886
+PY  - 2026
+DA  - 2026/Jan.
+DO  - 10.3390/s26030886
+UR  - https://doi.org/10.3390/s26030886
+N1  - Manuscript Citation [20]
+ER  - 
+
+TY  - JOUR
+ID  - REF_21
+AU  - Bashaa, Manar Hamza
+AU  - Munahy, Ghosoon K.
+AU  - Hadi, Wasan Mueti
+AU  - Al-Sendi, Zahraa K.
+AU  - Tuma, Fatimah
+TI  - Race Classification by Facial Features Using Convolutional Neural Networks and Capsule Networks: A Study on a Multi-Ethnic Dataset
+JO  - Ing. Syst. Inf.
+T2  - Ingénierie des systèmes d information
+VL  - 30
+IS  - 12
+SP  - 3171
+EP  - 3177
+PY  - 2025
+DA  - 2025/Dec.
+DO  - 10.18280/isi.301209
+UR  - https://doi.org/10.18280/isi.301209
+N1  - Manuscript Citation [21]
+ER  - 
+
+TY  - JOUR
+ID  - REF_22
+AU  - Makinist, Semiha
+AU  - Aydin, Galip
+TI  - Gender Classification Using Face Vectors: A Deep Learning Approach Without Classical Models
+JO  - Information
+T2  - Information
+VL  - 16
+IS  - 7
+SP  - 531
+PY  - 2025
+DA  - 2025/Jun.
+DO  - 10.3390/info16070531
+UR  - https://doi.org/10.3390/info16070531
+N1  - Manuscript Citation [22]
+ER  - 
+
+TY  - JOUR
+ID  - REF_23
+AU  - Liao, Haibin
+AU  - Yuan, Li
+AU  - Wu, Mou
+AU  - Zhong, Liangji
+AU  - Jin, Guonian
+AU  - Xiong, Neal
+TI  - Face Gender and Age Classification Based on Multi-Task, Multi-Instance and Multi-Scale Learning
+JO  - Appl. Sci.
+T2  - Applied Sciences
+VL  - 12
+IS  - 23
+SP  - 12432
+PY  - 2022
+DA  - 2022/Dec.
+DO  - 10.3390/app122312432
+UR  - https://doi.org/10.3390/app122312432
+N1  - Manuscript Citation [23]
+ER  - 
+
+TY  - JOUR
+ID  - REF_24
+AU  - Rodrigo, Marcos
+AU  - Cuevas, Carlos
+AU  - García, Narciso
+TI  - Comprehensive comparison between vision transformers and convolutional neural networks for face recognition tasks
+JO  - Sci. Rep.
+T2  - Scientific Reports
+VL  - 14
+IS  - 1
+SP  - 21392
+PY  - 2024
+DA  - 2024/Sep.
+DO  - 10.1038/s41598-024-72254-w
+UR  - https://doi.org/10.1038/s41598-024-72254-w
+N1  - Manuscript Citation [24]
+ER  - 
+
+TY  - JOUR
+ID  - REF_25
+AU  - Han, Kai
+AU  - Wang, Yunhe
+AU  - Chen, Hanting
+AU  - Chen, Xinghao
+AU  - Guo, Jianyuan
+AU  - Liu, Zhenhua
+AU  - Tang, Yehui
+AU  - Xiao, An
+AU  - Xu, Chunjing
+AU  - Xu, Yixing
+AU  - Yang, Zhaohui
+AU  - Zhang, Yiman
+AU  - Tao, Dacheng
+TI  - A Survey on Vision Transformer
+JO  - IEEE Trans. Pattern Anal. Mach. Intell.
+T2  - IEEE Transactions on Pattern Analysis and Machine Intelligence
+VL  - 45
+IS  - 1
+SP  - 87
+EP  - 110
+PY  - 2023
+DA  - 2023/Jan.
+DO  - 10.1109/TPAMI.2022.3152247
+UR  - https://doi.org/10.1109/TPAMI.2022.3152247
+N1  - Manuscript Citation [25]
+ER  - 
+
+TY  - JOUR
+ID  - REF_26
+AU  - Wang, Yaoli
+AU  - Deng, Yaojun
+AU  - Zheng, Yuanjin
+AU  - Chattopadhyay, Pratik
+AU  - Wang, Lipo
+TI  - Vision Transformers for Image Classification: A Comparative Survey
+JO  - Technologies
+T2  - Technologies
+VL  - 13
+IS  - 1
+SP  - 32
+PY  - 2025
+DA  - 2025/Jan.
+DO  - 10.3390/technologies13010032
+UR  - https://doi.org/10.3390/technologies13010032
+N1  - Manuscript Citation [26]
+ER  - 
+
+TY  - JOUR
+ID  - REF_27
+AU  - Putri, Rezky Arisanti
+AU  - Putra, Ricky Eka
+AU  - Yamasari, Yuni
+TI  - MD-ViT: Multidomain Vision Transformer Fusion for Fair Demographic Attribute Recognition
+JO  - J. Inf. Eng. Educ. Technol.
+T2  - Journal of Information Engineering and Educational Technology
+VL  - 9
+IS  - 2
+SP  - 64
+EP  - 79
+PY  - 2025
+DA  - 2025/Dec.
+DO  - 10.26740/jieet.v9n2.p64-79
+UR  - https://doi.org/10.26740/jieet.v9n2.p64-79
+N1  - Manuscript Citation [27]
+ER  - 
+
+TY  - JOUR
+ID  - REF_28
+AU  - Sarıateş, Sümeyye
+AU  - Özbay, Erdal
+TI  - Transformer-Based Multi-Task Learning with a Task-Aware Weighted Ensemble for Simultaneous Age Estimation and Gender Classification from Facial Images
+JO  - Sensors
+T2  - Sensors
+VL  - 26
+IS  - 18
+SP  - 5982
+PY  - 2026
+DA  - 2026/Sep.
+DO  - 10.3390/s26185982
+UR  - https://doi.org/10.3390/s26185982
+N1  - Manuscript Citation [28]
+ER  - 
+
+TY  - JOUR
+ID  - REF_29
+AU  - AlDahoul, Nouar
+AU  - Tan, Myles Joshua Toledo
+AU  - Kasireddy, Harishwar Reddy
+AU  - Zaki, Yasir
+TI  - FaceScanPaliGemma multi-agent vision language models for facial attribute recognition
+JO  - Sci. Rep.
+T2  - Scientific Reports
+VL  - 16
+IS  - 1
+SP  - 10246
+PY  - 2026
+DA  - 2026/Feb.
+DO  - 10.1038/s41598-026-39584-3
+UR  - https://doi.org/10.1038/s41598-026-39584-3
+N1  - Manuscript Citation [29]
+ER  - 
+
+TY  - JOUR
+ID  - REF_30
+AU  - Li, Huihui
+AU  - Xiao, Xiangling
+AU  - Liu, Xiaoyong
+AU  - Wen, Guihua
+AU  - Liu, Lianqi
+TI  - Learning Cognitive Features as Complementary for Facial Expression Recognition
+JO  - Int. J. Intell. Syst.
+T2  - International Journal of Intelligent Systems
+VL  - 2024
+IS  - 1
+SP  - 7321175
+PY  - 2024
+DA  - 2024/Jan.
+DO  - 10.1155/2024/7321175
+UR  - https://doi.org/10.1155/2024/7321175
+N1  - Manuscript Citation [30]
+ER  - 
+
+TY  - JOUR
+ID  - REF_31
+AU  - Liu, Hanwei
+AU  - Cai, Huiling
+AU  - Lin, Qingcheng
+AU  - Li, Xuefeng
+AU  - Xiao, Hui
+TI  - Adaptive Multilayer Perceptual Attention Network for Facial Expression Recognition
+JO  - IEEE Trans. Circuits Syst. Video Technol.
+T2  - IEEE Transactions on Circuits and Systems for Video Technology
+VL  - 32
+IS  - 9
+SP  - 6253
+EP  - 6266
+PY  - 2022
+DA  - 2022/Sep.
+DO  - 10.1109/TCSVT.2022.3165321
+UR  - https://doi.org/10.1109/TCSVT.2022.3165321
+N1  - Manuscript Citation [31]
+ER  - 
+
+TY  - JOUR
+ID  - REF_32
+AU  - Tian, Chunwei
+AU  - Xie, Jingyuan
+AU  - Li, Lingjun
+AU  - Zuo, Wangmeng
+AU  - Zhang, Yanning
+AU  - Zhang, David
+TI  - A Perception CNN for Facial Expression Recognition
+JO  - IEEE Trans. Image Process.
+T2  - IEEE Transactions on Image Processing
+VL  - 34
+SP  - 8101
+EP  - 8113
+PY  - 2025
+DO  - 10.1109/TIP.2025.3637715
+UR  - https://doi.org/10.1109/TIP.2025.3637715
+N1  - Manuscript Citation [32]
+ER  - 
+
+TY  - JOUR
+ID  - REF_33
+AU  - Guntinas-Lichius, Orlando
+AU  - Trentzsch, Vanessa
+AU  - Mueller, Nadiya
+AU  - Heinrich, Martin
+AU  - Kuttenreich, Anna-Maria
+AU  - Dobel, Christian
+AU  - Volk, Gerd Fabian
+AU  - Graßme, Roland
+AU  - Anders, Christoph
+TI  - High-resolution surface electromyographic activities of facial muscles during the six basic emotional expressions in healthy adults: a prospective observational study
+JO  - Sci. Rep.
+T2  - Scientific Reports
+VL  - 13
+IS  - 1
+SP  - 19214
+PY  - 2023
+DA  - 2023/Nov.
+DO  - 10.1038/s41598-023-45779-9
+UR  - https://doi.org/10.1038/s41598-023-45779-9
+N1  - Manuscript Citation [33]
+ER  - 
+
+TY  - JOUR
+ID  - REF_34
+AU  - Shi, Chaojun
+AU  - Zhao, Shiwei
+AU  - Zhang, Ke
+AU  - Feng, Xiaohan
+TI  - Multi-task multi-scale attention learning-based facial age estimation
+JO  - IET Signal Process.
+T2  - IET Signal Processing
+VL  - 17
+IS  - 2
+SP  - e12190
+PY  - 2023
+DA  - 2023/Feb.
+DO  - 10.1049/sil2.12190
+UR  - https://doi.org/10.1049/sil2.12190
+N1  - Manuscript Citation [34]
+ER  - 
+
+TY  - JOUR
+ID  - REF_35
+AU  - Velemínská, Jana
+AU  - Jaklová, Lenka Kožejová
+AU  - Kočandrlová, Karolina
+AU  - Hoffmannová, Eva
+AU  - Koudelová, Jana
+AU  - Suchá, Barbora
+AU  - Dupej, Ján
+TI  - Three-dimensional analysis of modeled facial aging and sexual dimorphism from juvenile to elderly age
+JO  - Sci. Rep.
+T2  - Scientific Reports
+VL  - 12
+IS  - 1
+SP  - 21821
+PY  - 2022
+DA  - 2022/Dec.
+DO  - 10.1038/s41598-022-26376-8
+UR  - https://doi.org/10.1038/s41598-022-26376-8
+N1  - Manuscript Citation [35]
+ER  - 
+
+TY  - JOUR
+ID  - REF_36
+AU  - Nemavhola, Andisani
+AU  - Viriri, Serestina
+AU  - Chibaya, Colin
+TI  - Statistically grounded evaluation of demographic bias in deep facial representations using FairFace and UTKFace
+JO  - Sci. Rep.
+T2  - Scientific Reports
+VL  - 16
+IS  - 1
+SP  - 29489
+PY  - 2026
+DA  - 2026/Sep.
+DO  - 10.1038/s41598-026-71795-6
+UR  - https://doi.org/10.1038/s41598-026-71795-6
+N1  - Manuscript Citation [36]
+ER  - 
+
+TY  - JOUR
+ID  - REF_37
+AU  - Qin, Lixiong
+AU  - Wang, Mei
+AU  - Deng, Chao
+AU  - Wang, Ke
+AU  - Chen, Xi
+AU  - Hu, Jiani
+AU  - Deng, Weihong
+TI  - SwinFace: A Multi-Task Transformer for Face Recognition, Expression Recognition, Age Estimation and Attribute Estimation
+JO  - IEEE Trans. Circuits Syst. Video Technol.
+T2  - IEEE Transactions on Circuits and Systems for Video Technology
+VL  - 34
+IS  - 4
+SP  - 2223
+EP  - 2234
+PY  - 2024
+DA  - 2024/Apr.
+DO  - 10.1109/TCSVT.2023.3304724
+UR  - https://doi.org/10.1109/TCSVT.2023.3304724
+N1  - Manuscript Citation [37]
+ER  - 
+
+TY  - JOUR
+ID  - REF_38
+AU  - Xue, Fanglei
+AU  - Wang, Qiangchang
+AU  - Tan, Zichang
+AU  - Ma, Zhongsong
+AU  - Guo, Guodong
+TI  - Vision Transformer With Attentive Pooling for Robust Facial Expression Recognition
+JO  - IEEE Trans. Affect. Comput.
+T2  - IEEE Transactions on Affective Computing
+VL  - 14
+IS  - 4
+SP  - 3244
+EP  - 3256
+PY  - 2023
+DA  - 2023/Oct.
+DO  - 10.1109/TAFFC.2022.3226473
+UR  - https://doi.org/10.1109/TAFFC.2022.3226473
+N1  - Manuscript Citation [38]
+ER  - 
+
+TY  - JOUR
+ID  - REF_39
+AU  - Sun, Xiao
+AU  - Wang, Rui
+AU  - Chen, Shaokai
+AU  - Wang, Meng
+TI  - Facial Expression Recognition With Vision Transformer Using Fused Shifted Windows
+JO  - IEEE Trans. Affect. Comput.
+T2  - IEEE Transactions on Affective Computing
+VL  - 16
+IS  - 3
+SP  - 1406
+EP  - 1418
+PY  - 2025
+DA  - 2025/Jul.
+DO  - 10.1109/TAFFC.2024.3511628
+UR  - https://doi.org/10.1109/TAFFC.2024.3511628
+N1  - Manuscript Citation [39]
+ER  - 
+
+TY  - JOUR
+ID  - REF_40
+AU  - Maroun, G.
+AU  - Bekhouche, S.E.
+AU  - Charafeddine, J.
+AU  - Dornaika, F.
+TI  - Integrating ConvNeXt and vision transformers for enhancing facial age estimation
+JO  - Comput. Vis. Image Underst.
+T2  - Computer Vision and Image Understanding
+VL  - 262
+SP  - 104542
+PY  - 2025
+DA  - 2025/Dec.
+DO  - 10.1016/j.cviu.2025.104542
+UR  - https://doi.org/10.1016/j.cviu.2025.104542
+N1  - Manuscript Citation [40]
+ER  - 
+
+TY  - JOUR
+ID  - REF_41
+AU  - Shi, Chaojun
+AU  - Zhao, Shiwei
+AU  - Zhang, Ke
+AU  - Wang, Yibo
+AU  - Liang, Longping
+TI  - Face-based age estimation using improved Swin Transformer with attention-based convolution
+JO  - Front. Neurosci.
+T2  - Frontiers in Neuroscience
+VL  - 17
+SP  - 1136934
+PY  - 2023
+DA  - 2023/Apr.
+DO  - 10.3389/fnins.2023.1136934
+UR  - https://doi.org/10.3389/fnins.2023.1136934
+N1  - Manuscript Citation [41]
+ER  - 
+
+TY  - JOUR
+ID  - REF_42
+AU  - Maroun, G.
+AU  - Bekhouche, S. E.
+AU  - Charafeddine, J.
+AU  - Dornaika, F.
+TI  - A Global-Context Vision Transformer for Facial Age Estimation
+JO  - Cogn. Comput.
+T2  - Cognitive Computation
+VL  - 18
+IS  - 1
+SP  - 72
+PY  - 2026
+DA  - 2026/Dec.
+DO  - 10.1007/s12559-026-10605-7
+UR  - https://doi.org/10.1007/s12559-026-10605-7
+N1  - Manuscript Citation [42]
+ER  - 
+
+TY  - JOUR
+ID  - REF_43
+AU  - Xu, Peng
+AU  - Zhu, Xiatian
+AU  - Clifton, David A.
+TI  - Multimodal Learning With Transformers: A Survey
+JO  - IEEE Trans. Pattern Anal. Mach. Intell.
+T2  - IEEE Transactions on Pattern Analysis and Machine Intelligence
+VL  - 45
+IS  - 10
+SP  - 12113
+EP  - 12132
+PY  - 2023
+DA  - 2023/Oct.
+DO  - 10.1109/TPAMI.2023.3275156
+UR  - https://doi.org/10.1109/TPAMI.2023.3275156
+N1  - Manuscript Citation [43]
+ER  - 
+
+TY  - JOUR
+ID  - REF_44
+AU  - Gao, Yuefang
+AU  - Xie, Yuhao
+AU  - Hu, Zeke Zexi
+AU  - Chen, Tianshui
+AU  - Lin, Liang
+TI  - Adaptive Global-Local Representation Learning and Selection for Cross-Domain Facial Expression Recognition
+JO  - IEEE Trans. Multimedia
+T2  - IEEE Transactions on Multimedia
+VL  - 26
+SP  - 6676
+EP  - 6688
+PY  - 2024
+DO  - 10.1109/TMM.2024.3355637
+UR  - https://doi.org/10.1109/TMM.2024.3355637
+N1  - Manuscript Citation [44]
+ER  - 
+
+TY  - JOUR
+ID  - REF_45
+AU  - Shu, Katherine Lin
+AU  - Wang, Mu-Jiang-Shan
+TI  - Multi-Domain Feature Fusion Transformer with Cross-Domain Robustness for Facial Expression Recognition
+JO  - Symmetry
+T2  - Symmetry
+VL  - 18
+IS  - 1
+SP  - 15
+PY  - 2025
+DA  - 2025/Dec.
+DO  - 10.3390/sym18010015
+UR  - https://doi.org/10.3390/sym18010015
+N1  - Manuscript Citation [45]
+ER  - 
+
+TY  - JOUR
+ID  - REF_46
+AU  - Elharrouss, Omar
+AU  - Himeur, Yassine
+AU  - Mahmood, Yasir
+AU  - Alrabaee, Saed
+AU  - Ouamane, Abdelmalik
+AU  - Bensaali, Faycal
+AU  - Bechqito, Yassine
+AU  - Chouchane, Ammar
+TI  - ViTs as backbones: Leveraging vision transformers for feature extraction
+JO  - Inf. Fusion
+T2  - Information Fusion
+VL  - 118
+SP  - 102951
+PY  - 2025
+DA  - 2025/Jun.
+DO  - 10.1016/j.inffus.2025.102951
+UR  - https://doi.org/10.1016/j.inffus.2025.102951
+N1  - Manuscript Citation [46]
+ER  - 
+
+TY  - JOUR
+ID  - REF_47
+AU  - Wang, Boxiang
+AU  - Zhou, Le
+AU  - Gu, Yuwen
+AU  - Zou, Hui
+TI  - Density-Convoluted Support Vector Machines for High-Dimensional Classification
+JO  - IEEE Trans. Inf. Theory
+T2  - IEEE Transactions on Information Theory
+VL  - 69
+IS  - 4
+SP  - 2523
+EP  - 2536
+PY  - 2023
+DA  - 2023/Apr.
+DO  - 10.1109/TIT.2022.3222767
+UR  - https://doi.org/10.1109/TIT.2022.3222767
+N1  - Manuscript Citation [47]
+ER  - 
+
+TY  - JOUR
+ID  - REF_48
+AU  - Du, Ke-Lin
+AU  - Jiang, Bingchun
+AU  - Lu, Jiabin
+AU  - Hua, Jingyu
+AU  - Swamy, M. N. S.
+TI  - Exploring Kernel Machines and Support Vector Machines: Principles, Techniques, and Future Directions
+JO  - Mathematics
+T2  - Mathematics
+VL  - 12
+IS  - 24
+SP  - 3935
+PY  - 2024
+DA  - 2024/Dec.
+DO  - 10.3390/math12243935
+UR  - https://doi.org/10.3390/math12243935
+N1  - Manuscript Citation [48]
+ER  - 
+
+TY  - JOUR
+ID  - REF_49
+AU  - Lai, Zhihui
+AU  - Chen, Xi
+AU  - Zhang, Junhong
+AU  - Kong, Heng
+AU  - Wen, Jiajun
+TI  - Maximal Margin Support Vector Machine for Feature Representation and Classification
+JO  - IEEE Trans. Cybern.
+T2  - IEEE Transactions on Cybernetics
+VL  - 53
+IS  - 10
+SP  - 6700
+EP  - 6713
+PY  - 2023
+DA  - 2023/Oct.
+DO  - 10.1109/TCYB.2022.3232800
+UR  - https://doi.org/10.1109/TCYB.2022.3232800
+N1  - Manuscript Citation [49]
+ER  - 
+
+TY  - JOUR
+ID  - REF_50
+AU  - Liu, Chang
+AU  - Hirota, Kaoru
+AU  - Dai, Yaping
+TI  - Patch attention convolutional vision transformer for facial expression recognition with occlusion
+JO  - Inf. Sci.
+T2  - Information Sciences
+VL  - 619
+SP  - 781
+EP  - 794
+PY  - 2023
+DA  - 2023/Jan.
+DO  - 10.1016/j.ins.2022.11.068
+UR  - https://doi.org/10.1016/j.ins.2022.11.068
+N1  - Manuscript Citation [50]
+ER  - 
+
+TY  - JOUR
+ID  - REF_51
+AU  - Pazandeh, Ali Mohammad
+AU  - Fatemizadeh, Emad
+TI  - Enhancing Vision Transformers for Facial Expression Recognition
+JO  - IEEE Access
+T2  - IEEE Access
+VL  - 13
+SP  - 144689
+EP  - 144698
+PY  - 2025
+DO  - 10.1109/ACCESS.2025.3598917
+UR  - https://doi.org/10.1109/ACCESS.2025.3598917
+N1  - Manuscript Citation [51]
+ER  - 
+
+TY  - JOUR
+ID  - REF_52
+AU  - Kapoor, Sayash
+AU  - Narayanan, Arvind
+TI  - Leakage and the reproducibility crisis in machine-learning-based science
+JO  - Patterns
+T2  - Patterns
+VL  - 4
+IS  - 9
+SP  - 100804
+PY  - 2023
+DA  - 2023/Sep.
+DO  - 10.1016/j.patter.2023.100804
+UR  - https://doi.org/10.1016/j.patter.2023.100804
+N1  - Manuscript Citation [52]
+ER  - 
+
+TY  - JOUR
+ID  - REF_53
+AU  - Ali, Yasser
+AU  - Awwad, Emad
+AU  - Al-Razgan, Muna
+AU  - Maarouf, Ali
+TI  - Hyperparameter Search for Machine Learning Algorithms for Optimizing the Computational Complexity
+JO  - Processes
+T2  - Processes
+VL  - 11
+IS  - 2
+SP  - 349
+PY  - 2023
+DA  - 2023/Jan.
+DO  - 10.3390/pr11020349
+UR  - https://doi.org/10.3390/pr11020349
+N1  - Manuscript Citation [53]
+ER  - 
+
+TY  - JOUR
+ID  - REF_54
+AU  - Buatoom, Uraiwan
+AU  - Jamil, Muhammad Usman
+TI  - Improving Classification Performance with Statistically Weighted Dimensions and Dimensionality Reduction
+JO  - Appl. Sci.
+T2  - Applied Sciences
+VL  - 13
+IS  - 3
+SP  - 2005
+PY  - 2023
+DA  - 2023/Feb.
+DO  - 10.3390/app13032005
+UR  - https://doi.org/10.3390/app13032005
+N1  - Manuscript Citation [54]
+ER  - 
+
+TY  - JOUR
+ID  - REF_55
+AU  - Rainio, Oona
+AU  - Teuho, Jarmo
+AU  - Klén, Riku
+TI  - Evaluation metrics and statistical tests for machine learning
+JO  - Sci. Rep.
+T2  - Scientific Reports
+VL  - 14
+IS  - 1
+SP  - 6086
+PY  - 2024
+DA  - 2024/Mar.
+DO  - 10.1038/s41598-024-56706-x
+UR  - https://doi.org/10.1038/s41598-024-56706-x
+N1  - Manuscript Citation [55]
+ER  - 
+
+TY  - JOUR
+ID  - REF_56
+AU  - Li, Kunchang
+AU  - Wang, Yali
+AU  - Zhang, Junhao
+AU  - Gao, Peng
+AU  - Song, Guanglu
+AU  - Liu, Yu
+AU  - Li, Hongsheng
+AU  - Qiao, Yu
+TI  - UniFormer: Unifying Convolution and Self-Attention for Visual Recognition
+JO  - IEEE Trans. Pattern Anal. Mach. Intell.
+T2  - IEEE Transactions on Pattern Analysis and Machine Intelligence
+VL  - 45
+IS  - 10
+SP  - 12581
+EP  - 12600
+PY  - 2023
+DA  - 2023/Oct.
+DO  - 10.1109/TPAMI.2023.3282631
+UR  - https://doi.org/10.1109/TPAMI.2023.3282631
+N1  - Manuscript Citation [56]
+ER  - 
+
+TY  - JOUR
+ID  - REF_57
+AU  - Selva, Javier
+AU  - Johansen, Anders S.
+AU  - Escalera, Sergio
+AU  - Nasrollahi, Kamal
+AU  - Moeslund, Thomas B.
+AU  - Clapés, Albert
+TI  - Video Transformers: A Survey
+JO  - IEEE Trans. Pattern Anal. Mach. Intell.
+T2  - IEEE Transactions on Pattern Analysis and Machine Intelligence
+VL  - 45
+IS  - 11
+SP  - 12922
+EP  - 12943
+PY  - 2023
+DA  - 2023/Nov.
+DO  - 10.1109/TPAMI.2023.3243465
+UR  - https://doi.org/10.1109/TPAMI.2023.3243465
+N1  - Manuscript Citation [57]
+ER  - 
+
+TY  - JOUR
+ID  - REF_58
+AU  - Li, Xiangtai
+AU  - Ding, Henghui
+AU  - Yuan, Haobo
+AU  - Zhang, Wenwei
+AU  - Pang, Jiangmiao
+AU  - Cheng, Guangliang
+AU  - Chen, Kai
+AU  - Liu, Ziwei
+AU  - Loy, Chen Change
+TI  - Transformer-Based Visual Segmentation: A Survey
+JO  - IEEE Trans. Pattern Anal. Mach. Intell.
+T2  - IEEE Transactions on Pattern Analysis and Machine Intelligence
+VL  - 46
+IS  - 12
+SP  - 10138
+EP  - 10163
+PY  - 2024
+DA  - 2024/Dec.
+DO  - 10.1109/TPAMI.2024.3434373
+UR  - https://doi.org/10.1109/TPAMI.2024.3434373
+N1  - Manuscript Citation [58]
+ER  - 
+
+TY  - JOUR
+ID  - REF_59
+AU  - Chen, Si
+AU  - Lai, Xinyu
+AU  - Yan, Yan
+AU  - Wang, Da-Han
+AU  - Zhu, Shunzhi
+TI  - Learning an attention-aware parallel sharing network for facial attribute recognition
+JO  - J. Vis. Commun. Image Represent.
+T2  - Journal of Visual Communication and Image Representation
+VL  - 90
+SP  - 103745
+PY  - 2023
+DA  - 2023/Feb.
+DO  - 10.1016/j.jvcir.2022.103745
+UR  - https://doi.org/10.1016/j.jvcir.2022.103745
+N1  - Manuscript Citation [59]
+ER  - 
+
+TY  - JOUR
+ID  - REF_60
+AU  - Moral, Pablo Del
+AU  - Nowaczyk, Slawomir
+AU  - Pashami, Sepideh
+TI  - Why Is Multiclass Classification Hard?
+JO  - IEEE Access
+T2  - IEEE Access
+VL  - 10
+SP  - 80448
+EP  - 80462
+PY  - 2022
+DO  - 10.1109/ACCESS.2022.3192514
+UR  - https://doi.org/10.1109/ACCESS.2022.3192514
+N1  - Manuscript Citation [60]
+ER  - 
